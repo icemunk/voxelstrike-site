@@ -1,22 +1,22 @@
 {
  "build": {
-  "stamp": "built 2026-11-14",
-  "commit": ""
+  "stamp": "built 2026-11-27",
+  "commit": "1e715771"
  },
  "counts": {
   "vehicles": 66,
   "mechs": 14,
   "weapons": 104,
   "missions": 26,
-  "models": 477,
-  "props": 127,
+  "models": 729,
+  "props": 178,
   "biomes": 14,
   "presets": 26,
   "enemies": 60,
   "ordnance": 12,
   "flora": 30,
-  "scenery": 134,
-  "carded": 297
+  "scenery": 191,
+  "carded": 354
  },
  "clips": [
   {
@@ -4919,7 +4919,7 @@
     "facts": {
      "size": 4096,
      "relief": 870.0,
-     "props": 457,
+     "props": 462,
      "powerlines": 16
     }
    },
@@ -4930,8 +4930,8 @@
     "facts": {
      "size": 4096,
      "relief": 1647.2,
-     "props": 2793,
-     "trees": 2325,
+     "props": 2818,
+     "trees": 2336,
      "roads": 53,
      "bridges": 5,
      "powerlines": 10
@@ -4944,7 +4944,7 @@
     "facts": {
      "size": 4096,
      "relief": 371.8,
-     "props": 739,
+     "props": 756,
      "trees": 3413,
      "powerlines": 5
     }
@@ -4956,7 +4956,7 @@
     "facts": {
      "size": 4096,
      "relief": 672.6,
-     "props": 2516,
+     "props": 2510,
      "trees": 37,
      "roads": 14,
      "bridges": 4,
@@ -4970,7 +4970,7 @@
     "facts": {
      "size": 4096,
      "relief": 182.8,
-     "props": 196,
+     "props": 192,
      "trees": 3496,
      "powerlines": 1
     }
@@ -4982,7 +4982,7 @@
     "facts": {
      "size": 4096,
      "relief": 828.5,
-     "props": 3042,
+     "props": 3031,
      "trees": 1792,
      "roads": 86,
      "bridges": 8,
@@ -5010,7 +5010,7 @@
     "facts": {
      "size": 4096,
      "relief": 342.9,
-     "props": 1537,
+     "props": 1546,
      "trees": 2486,
      "roads": 1,
      "bridges": 2,
@@ -5038,7 +5038,7 @@
     "facts": {
      "size": 4096,
      "relief": 1164.0,
-     "props": 2639,
+     "props": 2644,
      "trees": 4102,
      "roads": 51,
      "bridges": 13,
@@ -5052,7 +5052,7 @@
     "facts": {
      "size": 4096,
      "relief": 1196.1,
-     "props": 976,
+     "props": 996,
      "trees": 4512,
      "roads": 5,
      "powerlines": 2
@@ -5065,7 +5065,7 @@
     "facts": {
      "size": 4096,
      "relief": 200.7,
-     "props": 2264,
+     "props": 2265,
      "trees": 3788,
      "roads": 21,
      "bridges": 13,
@@ -5079,8 +5079,8 @@
     "facts": {
      "size": 4096,
      "relief": 491.2,
-     "props": 2555,
-     "trees": 3075,
+     "props": 2565,
+     "trees": 3076,
      "roads": 37,
      "bridges": 15,
      "powerlines": 10
@@ -5093,7 +5093,7 @@
     "facts": {
      "size": 4096,
      "relief": 1299.0,
-     "props": 398,
+     "props": 411,
      "powerlines": 16
     }
    },
@@ -5104,7 +5104,7 @@
     "facts": {
      "size": 4096,
      "relief": 1213.2,
-     "props": 393,
+     "props": 399,
      "powerlines": 16
     }
    },
@@ -5115,7 +5115,7 @@
     "facts": {
      "size": 4096,
      "relief": 241.7,
-     "props": 3680,
+     "props": 3683,
      "trees": 984,
      "roads": 58,
      "bridges": 13,
@@ -5129,7 +5129,7 @@
     "facts": {
      "size": 4096,
      "relief": 1013.0,
-     "props": 423,
+     "props": 438,
      "powerlines": 16
     }
    },
@@ -5140,7 +5140,7 @@
     "facts": {
      "size": 4096,
      "relief": 938.3,
-     "props": 1420,
+     "props": 1468,
      "trees": 3569,
      "powerlines": 8
     }
@@ -5166,10 +5166,10 @@
     "facts": {
      "size": 4096,
      "relief": 1055.3,
-     "props": 3024,
-     "trees": 4587,
+     "props": 3055,
+     "trees": 4572,
      "roads": 81,
-     "bridges": 14,
+     "bridges": 13,
      "powerlines": 15
     }
    },
@@ -5180,7 +5180,7 @@
     "facts": {
      "size": 4096,
      "relief": 852.8,
-     "props": 2266,
+     "props": 2257,
      "trees": 1614,
      "roads": 32,
      "bridges": 8,
@@ -5194,7 +5194,7 @@
     "facts": {
      "size": 4096,
      "relief": 211.8,
-     "props": 2783,
+     "props": 2786,
      "trees": 3398,
      "roads": 38,
      "bridges": 7,
@@ -5208,7 +5208,7 @@
     "facts": {
      "size": 4096,
      "relief": 789.8,
-     "props": 2256,
+     "props": 2255,
      "trees": 2495,
      "roads": 23,
      "bridges": 8,
@@ -5222,7 +5222,7 @@
     "facts": {
      "size": 4096,
      "relief": 1010.1,
-     "props": 2914,
+     "props": 2913,
      "trees": 1245,
      "roads": 58,
      "bridges": 4,
@@ -5784,104 +5784,112 @@
      "key": "prop_bld_apartment",
      "name": "APARTMENT",
      "desc": "Apartment block, 7 storeys: balconies with railings, doors, pot plants and towels on the street faces, stone sills, a string course, a cornice, and a timber water tank on the roof.",
-     "media": "media/prop_bld_apartment.gif",
+     "media": "media/prop_bld_apartment_sheet.png",
      "tags": [
       "115 hp",
       "concrete",
       "topples",
       "5u hull",
-      "30u tall"
+      "30u tall",
+      "4 rolls shown"
      ]
     },
     {
      "key": "prop_bld_brick",
      "name": "BRICK",
      "desc": "Brick walk-up, 6 storeys. Each storey's piers are in their own shade of brick, with quoins, stone sills and string courses, a bracketed cornice, an iron fire escape, chimney stacks and a water tank.",
-     "media": "media/prop_bld_brick.gif",
+     "media": "media/prop_bld_brick_sheet.png",
      "tags": [
       "105 hp",
       "concrete",
       "topples",
       "4u hull",
-      "27u tall"
+      "27u tall",
+      "4 rolls shown"
      ]
     },
     {
      "key": "prop_bld_concrete",
      "name": "CONCRETE",
      "desc": "Concrete block, 7 storeys. Piers and spandrels stand proud of recessed windows, with a sill line on every floor, lit panes and blinds, a lobby, AC units and vents, and a stair bulkhead and a dish on the roof.",
-     "media": "media/prop_bld_concrete.gif",
+     "media": "media/prop_bld_concrete_sheet.png",
      "tags": [
       "150 hp",
       "concrete",
       "topples",
       "5u hull",
-      "27u tall"
+      "27u tall",
+      "4 rolls shown"
      ]
     },
     {
      "key": "prop_bld_glass",
      "name": "GLASS",
      "desc": "Glass tower, 19 storeys: a curtain wall on aluminium mullions and transoms, lit panes, and a glass lantern, helipad and comms mast on the roof. It is drawn stretched onto its city block, in the block's colour.",
-     "media": "media/prop_bld_glass.gif",
+     "media": "media/prop_bld_glass_sheet.png",
      "tags": [
       "135 hp",
       "concrete",
       "topples",
       "5u hull",
-      "75u tall"
+      "75u tall",
+      "4 rolls shown"
      ]
     },
     {
      "key": "prop_bld_office",
      "name": "OFFICE",
      "desc": "Office block, 8 storeys: a curtain wall of mullions, transoms and spandrel bands, a glazed lobby with columns under a canopy, and a louvred plant screen on the roof.",
-     "media": "media/prop_bld_office.gif",
+     "media": "media/prop_bld_office_sheet.png",
      "tags": [
       "128 hp",
       "concrete",
       "topples",
       "6u hull",
-      "31u tall"
+      "31u tall",
+      "4 rolls shown"
      ]
     },
     {
      "key": "prop_bld_retail",
      "name": "RETAIL",
      "desc": "Mixed-use block, 7 storeys. Shopfronts run along every side, each with glass, a stall riser, a fascia sign and a striped awning, and some are lit at night. Above them are flats with sills, and there is a water tank on the roof.",
-     "media": "media/prop_bld_retail.gif",
+     "media": "media/prop_bld_retail_sheet.png",
      "tags": [
       "88 hp",
       "metal",
       "topples",
       "9u hull",
-      "30u tall"
+      "30u tall",
+      "4 rolls shown"
      ]
     },
     {
      "key": "prop_bld_tower",
      "name": "TOWER",
      "desc": "Dark tower, 19 storeys: dark glass behind deep vertical fins, crown tiers with lit bands, and a needle spire with its beacon.",
-     "media": "media/prop_bld_tower.gif",
+     "media": "media/prop_bld_tower_sheet.png",
      "tags": [
       "160 hp",
       "concrete",
       "topples",
       "5u hull",
-      "87u tall"
+      "87u tall",
+      "4 rolls shown"
      ]
     },
     {
      "key": "prop_bld_warehouse",
      "name": "WAREHOUSE",
      "desc": "Warehouse: corrugated cladding, a clerestory band, three loading docks with roller shutters, bumpers and a canopy, an office corner, and turbine vents and roof lights on a ribbed roof.",
-     "media": "media/prop_bld_warehouse.gif",
+     "media": "media/prop_bld_warehouse_sheet.png",
      "tags": [
       "100 hp",
       "metal",
       "topples",
       "8u hull",
-      "22u tall"
+      "22u tall",
+      "4 rolls shown"
      ]
     }
    ]
@@ -5904,6 +5912,34 @@
      ]
     },
     {
+     "key": "prop_ammo_depot",
+     "name": "AMMO DEPOT",
+     "desc": "Ammunition depot, version 1: three igloo magazines.",
+     "media": "media/prop_ammo_depot_sheet.png",
+     "tags": [
+      "150 hp",
+      "concrete",
+      "pancakes",
+      "16u hull",
+      "6u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
+     "key": "prop_bank",
+     "name": "BANK",
+     "desc": "Bank, version 1: a classical temple front.",
+     "media": "media/prop_bank_sheet.png",
+     "tags": [
+      "230 hp",
+      "concrete",
+      "pancakes",
+      "12u hull",
+      "11u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
      "key": "prop_barn",
      "name": "BARN",
      "desc": "Farm barn: red board-and-batten on a stone footing, a gambrel roof, white-trimmed double doors with the X brace, a hayloft door under a hay hood, and a cupola. It pancakes or collapses when destroyed.",
@@ -5917,6 +5953,20 @@
      ]
     },
     {
+     "key": "prop_barracks",
+     "name": "BARRACKS",
+     "desc": "Barracks, version 1: two long pitched-roof huts round the parade square.",
+     "media": "media/prop_barracks_sheet.png",
+     "tags": [
+      "170 hp",
+      "concrete",
+      "pancakes",
+      "19u hull",
+      "9u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
      "key": "prop_billboard",
      "name": "BILLBOARD",
      "desc": "Roadside billboard: a double-faced poster (photo, product, headline, logo, brand stripe) on two braced I-beam columns, with a ladder, a railed catwalk and floodlights lit at night.",
@@ -5927,6 +5977,20 @@
       "topples",
       "6u hull",
       "17u tall"
+     ]
+    },
+    {
+     "key": "prop_campsite",
+     "name": "CAMPSITE",
+     "desc": "Campsite, version 1: a field of tents round a fire.",
+     "media": "media/prop_campsite_sheet.png",
+     "tags": [
+      "50 hp",
+      "wood",
+      "pancakes",
+      "17u hull",
+      "4u tall",
+      "4 rolls shown"
      ]
     },
     {
@@ -5944,6 +6008,20 @@
      ]
     },
     {
+     "key": "prop_cathedral",
+     "name": "CATHEDRAL",
+     "desc": "Cathedral, version 1: a central spire.",
+     "media": "media/prop_cathedral_sheet.png",
+     "tags": [
+      "320 hp",
+      "concrete",
+      "pancakes",
+      "21u hull",
+      "39u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
      "key": "prop_celltower",
      "name": "CELLTOWER",
      "desc": "Cell tower: a galvanised lattice on raked legs, a sector frame of white panel antennas with their radio units, a second carrier lower down, two round microwave dishes, a cable ladder, an aviation light lit at night, and equipment cabinets at the foot. It topples when destroyed.",
@@ -5957,16 +6035,31 @@
      ]
     },
     {
+     "key": "prop_cemetery",
+     "name": "CEMETERY",
+     "desc": "Cemetery, version 1: a churchyard round its chapel.",
+     "media": "media/prop_cemetery_sheet.png",
+     "tags": [
+      "80 hp",
+      "concrete",
+      "pancakes",
+      "17u hull",
+      "11u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
      "key": "prop_chimney",
      "name": "CHIMNEY",
      "desc": "Industrial smokestack, or chimney.",
-     "media": "media/prop_chimney.gif",
+     "media": "media/prop_chimney_sheet.png",
      "tags": [
       "70 hp",
       "concrete",
       "topples",
       "3u hull",
-      "34u tall"
+      "34u tall",
+      "4 rolls shown"
      ]
     },
     {
@@ -5980,6 +6073,34 @@
       "topples",
       "5u hull",
       "28u tall"
+     ]
+    },
+    {
+     "key": "prop_cinema",
+     "name": "CINEMA",
+     "desc": "Cinema, version 1: an art-deco picture palace.",
+     "media": "media/prop_cinema_sheet.png",
+     "tags": [
+      "170 hp",
+      "concrete",
+      "pancakes",
+      "15u hull",
+      "21u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
+     "key": "prop_command_bunker",
+     "name": "COMMAND BUNKER",
+     "desc": "Command bunker, version 1: one long bunker under its earth banks.",
+     "media": "media/prop_command_bunker_sheet.png",
+     "tags": [
+      "620 hp",
+      "concrete",
+      "pancakes",
+      "16u hull",
+      "12u tall",
+      "4 rolls shown"
      ]
     },
     {
@@ -5999,13 +6120,14 @@
      "key": "prop_cooling_tower",
      "name": "COOLING TOWER",
      "desc": "Power-station cooling tower: a hyperboloid concrete shell (narrow waist, flared lip) on a ring of raked inlet columns. It is the toughest scatter structure, and it pancakes straight down onto its own footprint.",
-     "media": "media/prop_cooling_tower.gif",
+     "media": "media/prop_cooling_tower_sheet.png",
      "tags": [
       "260 hp",
       "concrete",
       "pancakes",
       "17u hull",
-      "64u tall"
+      "64u tall",
+      "4 rolls shown"
      ]
     },
     {
@@ -6049,6 +6171,20 @@
      ]
     },
     {
+     "key": "prop_dairy_farm",
+     "name": "DAIRY FARM",
+     "desc": "Dairy farm, version 1: a family farm with red sheds.",
+     "media": "media/prop_dairy_farm_sheet.png",
+     "tags": [
+      "110 hp",
+      "wood",
+      "pancakes",
+      "19u hull",
+      "8u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
      "key": "prop_derrick",
      "name": "DERRICK",
      "desc": "Oil derrick: a braced lattice on its substructure and drill floor, a monkey board with racked pipe, the crown and travelling block, drawworks, a doghouse and a pipe ramp.",
@@ -6075,6 +6211,20 @@
      ]
     },
     {
+     "key": "prop_fairground",
+     "name": "FAIRGROUND",
+     "desc": "Fairground, version 1: a big wheel and a carousel.",
+     "media": "media/prop_fairground_sheet.png",
+     "tags": [
+      "90 hp",
+      "metal",
+      "pancakes",
+      "19u hull",
+      "25u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
      "key": "prop_farmhouse",
      "name": "FARMHOUSE",
      "desc": "Two-storey farmhouse: clapboard walls, a pitched roof, a porch, a chimney and lit windows. It collapses.",
@@ -6098,6 +6248,34 @@
       "wood",
       "shreds",
       "2u tall"
+     ]
+    },
+    {
+     "key": "prop_fire_lookout",
+     "name": "FIRE LOOKOUT",
+     "desc": "Fire lookout tower, version 1: a timber tower.",
+     "media": "media/prop_fire_lookout_sheet.png",
+     "tags": [
+      "50 hp",
+      "metal",
+      "pancakes",
+      "4u hull",
+      "24u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
+     "key": "prop_fuel_depot",
+     "name": "FUEL DEPOT",
+     "desc": "Fuel depot, version 1: six squat tanks.",
+     "media": "media/prop_fuel_depot_sheet.png",
+     "tags": [
+      "160 hp",
+      "metal",
+      "pancakes",
+      "23u hull",
+      "6u tall",
+      "4 rolls shown"
      ]
     },
     {
@@ -6143,13 +6321,28 @@
      "key": "prop_grain_elevator",
      "name": "GRAIN ELEVATOR",
      "desc": "Grain elevator: a bank of four concrete silos with a headhouse across the top and a conveyor gallery. It is taller than it is wide, so it topples.",
-     "media": "media/prop_grain_elevator.gif",
+     "media": "media/prop_grain_elevator_sheet.png",
      "tags": [
       "190 hp",
       "concrete",
       "topples",
       "16u hull",
-      "44u tall"
+      "44u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
+     "key": "prop_greenhouses",
+     "name": "GREENHOUSES",
+     "desc": "Greenhouse farm, version 1: four ridged glasshouses.",
+     "media": "media/prop_greenhouses_sheet.png",
+     "tags": [
+      "60 hp",
+      "metal",
+      "pancakes",
+      "19u hull",
+      "5u tall",
+      "4 rolls shown"
      ]
     },
     {
@@ -6179,16 +6372,45 @@
      ]
     },
     {
+     "key": "prop_hospital",
+     "name": "HOSPITAL",
+     "desc": "Hospital, version 1: five ward storeys over the podium.",
+     "media": "media/prop_hospital_sheet.png",
+     "tags": [
+      "230 hp",
+      "concrete",
+      "pancakes",
+      "18u hull",
+      "25u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
+     "key": "prop_hotel",
+     "name": "HOTEL",
+     "desc": "Hotel, version 1: a slim twelve-storey tower.",
+     "media": "media/prop_hotel_sheet.png",
+     "tags": [
+      "260 hp",
+      "concrete",
+      "pancakes",
+      "17u hull",
+      "45u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
      "key": "prop_lighthouse",
      "name": "LIGHTHOUSE",
      "desc": "Coastal lighthouse: a banded tapering tower, a gallery rail, a glazed lantern room and the keeper's building at the base. It is slim and tall, so it topples.",
-     "media": "media/prop_lighthouse.gif",
+     "media": "media/prop_lighthouse_sheet.png",
      "tags": [
       "140 hp",
       "concrete",
       "topples",
       "5u hull",
-      "39u tall"
+      "39u tall",
+      "4 rolls shown"
      ]
     },
     {
@@ -6209,13 +6431,28 @@
      "key": "prop_monument",
      "name": "MONUMENT",
      "desc": "Stone monument, or obelisk.",
-     "media": "media/prop_monument.gif",
+     "media": "media/prop_monument_sheet.png",
      "tags": [
       "95 hp",
       "concrete",
       "topples",
       "4u hull",
-      "23u tall"
+      "23u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
+     "key": "prop_museum",
+     "name": "MUSEUM",
+     "desc": "Museum, version 1: a classical gallery with a six-column portico.",
+     "media": "media/prop_museum_sheet.png",
+     "tags": [
+      "200 hp",
+      "concrete",
+      "pancakes",
+      "17u hull",
+      "11u tall",
+      "4 rolls shown"
      ]
     },
     {
@@ -6235,13 +6472,14 @@
      "key": "prop_parking_garage",
      "name": "PARKING GARAGE",
      "desc": "Multi-storey parking garage: open decks on columns, spandrel bands, a corner ramp and a stair core. It is mostly empty space, which is what makes it recognisable. It pancakes.",
-     "media": "media/prop_parking_garage.gif",
+     "media": "media/prop_parking_garage_sheet.png",
      "tags": [
       "210 hp",
       "concrete",
       "pancakes",
       "18u hull",
-      "28u tall"
+      "28u tall",
+      "4 rolls shown"
      ]
     },
     {
@@ -6259,6 +6497,62 @@
      ]
     },
     {
+     "key": "prop_police_station",
+     "name": "POLICE STATION",
+     "desc": "Police station, version 1: two storeys, a radio mast.",
+     "media": "media/prop_police_station_sheet.png",
+     "tags": [
+      "150 hp",
+      "concrete",
+      "pancakes",
+      "12u hull",
+      "15u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
+     "key": "prop_power_plant",
+     "name": "POWER PLANT",
+     "desc": "Power station, version 1: coal: two stacks and the coal heaps.",
+     "media": "media/prop_power_plant_sheet.png",
+     "tags": [
+      "260 hp",
+      "concrete",
+      "pancakes",
+      "24u hull",
+      "36u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
+     "key": "prop_prison",
+     "name": "PRISON",
+     "desc": "Prison, version 1: a Victorian radial prison behind its wall.",
+     "media": "media/prop_prison_sheet.png",
+     "tags": [
+      "280 hp",
+      "concrete",
+      "pancakes",
+      "21u hull",
+      "17u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
+     "key": "prop_pumping_station",
+     "name": "PUMPING STATION",
+     "desc": "Pumping station, version 1: Victorian engine house with its chimney and surge tower.",
+     "media": "media/prop_pumping_station_sheet.png",
+     "tags": [
+      "140 hp",
+      "concrete",
+      "pancakes",
+      "11u hull",
+      "20u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
      "key": "prop_pylon",
      "name": "PYLON",
      "desc": "Power pylon: a steel transmission tower that carries the power lines.",
@@ -6269,6 +6563,20 @@
       "topples",
       "5u hull",
       "27u tall"
+     ]
+    },
+    {
+     "key": "prop_quarry",
+     "name": "QUARRY",
+     "desc": "Quarry, version 1: grey stone.",
+     "media": "media/prop_quarry_sheet.png",
+     "tags": [
+      "120 hp",
+      "concrete",
+      "pancakes",
+      "21u hull",
+      "12u tall",
+      "4 rolls shown"
      ]
     },
     {
@@ -6285,6 +6593,20 @@
      ]
     },
     {
+     "key": "prop_radar_station",
+     "name": "RADAR STATION",
+     "desc": "Radar station, version 1: a radome on its lattice tower.",
+     "media": "media/prop_radar_station_sheet.png",
+     "tags": [
+      "110 hp",
+      "metal",
+      "pancakes",
+      "13u hull",
+      "17u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
      "key": "prop_radiotelescope",
      "name": "RADIOTELESCOPE",
      "desc": "Giant radio-telescope dish on a fork mount with a feed boom, placed as a science landmark.",
@@ -6298,6 +6620,20 @@
      ]
     },
     {
+     "key": "prop_refinery",
+     "name": "REFINERY",
+     "desc": "Oil refinery, version 1: two columns and four tanks.",
+     "media": "media/prop_refinery_sheet.png",
+     "tags": [
+      "210 hp",
+      "metal",
+      "pancakes",
+      "24u hull",
+      "23u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
      "key": "prop_rubble",
      "name": "RUBBLE",
      "desc": "Generic wreck or rubble pile, which is what a destroyed structure settles into.",
@@ -6305,6 +6641,34 @@
      "tags": [
       "scenery",
       "3u tall"
+     ]
+    },
+    {
+     "key": "prop_sawmill",
+     "name": "SAWMILL",
+     "desc": "Sawmill, version 1: a timber shed and a log crane.",
+     "media": "media/prop_sawmill_sheet.png",
+     "tags": [
+      "90 hp",
+      "wood",
+      "pancakes",
+      "19u hull",
+      "12u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
+     "key": "prop_school",
+     "name": "SCHOOL",
+     "desc": "School, version 1: an L of classrooms and the hall.",
+     "media": "media/prop_school_sheet.png",
+     "tags": [
+      "170 hp",
+      "concrete",
+      "pancakes",
+      "19u hull",
+      "9u tall",
+      "4 rolls shown"
      ]
     },
     {
@@ -6335,16 +6699,59 @@
      ]
     },
     {
+     "key": "prop_shopping_mall",
+     "name": "SHOPPING MALL",
+     "desc": "Shopping mall, version 1: a strip of units between two anchors.",
+     "media": "media/prop_shopping_mall_sheet.png",
+     "tags": [
+      "240 hp",
+      "concrete",
+      "pancakes",
+      "27u hull",
+      "7u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
      "key": "prop_silos",
      "name": "SILOS",
      "desc": "Grain silos: a cluster of cylindrical tanks.",
-     "media": "media/prop_silos.gif",
+     "media": "media/prop_silos_sheet.png",
      "tags": [
       "80 hp",
       "concrete",
       "topples",
       "7u hull",
-      "22u tall"
+      "22u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
+     "key": "prop_solar_farm",
+     "name": "SOLAR FARM",
+     "desc": "Solar farm, version 1: five rows.",
+     "media": "media/prop_solar_farm_sheet.png",
+     "tags": [
+      "70 hp",
+      "metal",
+      "pancakes",
+      "15u hull",
+      "6u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
+     "key": "prop_stadium",
+     "name": "STADIUM",
+     "desc": "Sports ground, version 1: football, two covered stands.",
+     "media": "media/prop_stadium_sheet.png",
+     "tags": [
+      "180 hp",
+      "concrete",
+      "pancakes",
+      "23u hull",
+      "18u tall",
+      "4 rolls shown"
      ]
     },
     {
@@ -6358,6 +6765,48 @@
       "pancakes",
       "4u hull",
       "12u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
+     "key": "prop_substation",
+     "name": "SUBSTATION",
+     "desc": "Electrical substation, version 1: two transformers, one gantry bay, an open busbar.",
+     "media": "media/prop_substation_sheet.png",
+     "tags": [
+      "90 hp",
+      "metal",
+      "pancakes",
+      "13u hull",
+      "9u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
+     "key": "prop_supermarket",
+     "name": "SUPERMARKET",
+     "desc": "Supermarket, version 1: a canopy store.",
+     "media": "media/prop_supermarket_sheet.png",
+     "tags": [
+      "150 hp",
+      "metal",
+      "pancakes",
+      "20u hull",
+      "7u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
+     "key": "prop_town_hall",
+     "name": "TOWN HALL",
+     "desc": "Town hall, version 1: a classical hall with its portico and dome.",
+     "media": "media/prop_town_hall_sheet.png",
+     "tags": [
+      "220 hp",
+      "concrete",
+      "pancakes",
+      "17u hull",
+      "17u tall",
       "4 rolls shown"
      ]
     },
@@ -6376,6 +6825,62 @@
      ]
     },
     {
+     "key": "prop_train_station",
+     "name": "TRAIN STATION",
+     "desc": "Railway station, version 1: Victorian brick under an arched train shed.",
+     "media": "media/prop_train_station_sheet.png",
+     "tags": [
+      "200 hp",
+      "concrete",
+      "pancakes",
+      "20u hull",
+      "17u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
+     "key": "prop_university",
+     "name": "UNIVERSITY",
+     "desc": "University, version 1: a sandstone quad with a gothic tower.",
+     "media": "media/prop_university_sheet.png",
+     "tags": [
+      "240 hp",
+      "concrete",
+      "pancakes",
+      "21u hull",
+      "22u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
+     "key": "prop_vineyard",
+     "name": "VINEYARD",
+     "desc": "Vineyard, version 1: a stone chateau with a tower.",
+     "media": "media/prop_vineyard_sheet.png",
+     "tags": [
+      "90 hp",
+      "wood",
+      "pancakes",
+      "19u hull",
+      "15u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
+     "key": "prop_warehouse",
+     "name": "WAREHOUSE",
+     "desc": "Warehouse, version 1: four docks, a barrel roof.",
+     "media": "media/prop_warehouse_sheet.png",
+     "tags": [
+      "140 hp",
+      "metal",
+      "pancakes",
+      "22u hull",
+      "11u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
      "key": "prop_water_well",
      "name": "WATER WELL",
      "desc": "Stone water well: a coursed round wall and cope, posts and braces, a windlass drum with its crank, a rope and a hooped bucket, and a shingled roof.",
@@ -6385,6 +6890,20 @@
       "wood",
       "shreds",
       "3u tall"
+     ]
+    },
+    {
+     "key": "prop_water_works",
+     "name": "WATER WORKS",
+     "desc": "Water treatment works, version 1: one settling tank, two filter beds, a water tower.",
+     "media": "media/prop_water_works_sheet.png",
+     "tags": [
+      "150 hp",
+      "concrete",
+      "pancakes",
+      "17u hull",
+      "13u tall",
+      "4 rolls shown"
      ]
     },
     {
@@ -6404,13 +6923,14 @@
      "key": "prop_watertower",
      "name": "WATERTOWER",
      "desc": "Water tower: a tank on legs.",
-     "media": "media/prop_watertower.gif",
+     "media": "media/prop_watertower_sheet.png",
      "tags": [
       "70 hp",
       "metal",
       "topples",
       "6u hull",
-      "20u tall"
+      "20u tall",
+      "4 rolls shown"
      ]
     },
     {
@@ -6444,6 +6964,26 @@
   {
    "group": "street",
    "cards": [
+    {
+     "key": "prop_ambulance",
+     "name": "AMBULANCE",
+     "desc": "",
+     "media": "media/prop_ambulance.png",
+     "tags": [
+      "scenery",
+      "3u tall"
+     ]
+    },
+    {
+     "key": "prop_ambulance_f",
+     "name": "AMBULANCE F",
+     "desc": "",
+     "media": "media/prop_ambulance_f.png",
+     "tags": [
+      "scenery",
+      "3u tall"
+     ]
+    },
     {
      "key": "prop_ammo_crate",
      "name": "AMMO CRATE",
@@ -6611,6 +7151,48 @@
      ]
     },
     {
+     "key": "prop_camper",
+     "name": "CAMPER",
+     "desc": "",
+     "media": "media/prop_camper_sheet.png",
+     "tags": [
+      "40 hp",
+      "metal",
+      "shreds",
+      "3u hull",
+      "3u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
+     "key": "prop_car_transporter",
+     "name": "CAR TRANSPORTER",
+     "desc": "",
+     "media": "media/prop_car_transporter_sheet.png",
+     "tags": [
+      "62 hp",
+      "metal",
+      "shreds",
+      "4u hull",
+      "4u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
+     "key": "prop_coach",
+     "name": "COACH",
+     "desc": "",
+     "media": "media/prop_coach_sheet.png",
+     "tags": [
+      "58 hp",
+      "metal",
+      "shreds",
+      "3u hull",
+      "5u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
      "key": "prop_combine",
      "name": "COMBINE",
      "desc": "Combine harvester: a tall glass cab, a grain tank, a side unloading auger and a wide cutting header.",
@@ -6634,6 +7216,20 @@
       "metal",
       "shreds",
       "0u tall"
+     ]
+    },
+    {
+     "key": "prop_delivery_van",
+     "name": "DELIVERY VAN",
+     "desc": "",
+     "media": "media/prop_delivery_van_sheet.png",
+     "tags": [
+      "36 hp",
+      "metal",
+      "shreds",
+      "2u hull",
+      "3u tall",
+      "4 rolls shown"
      ]
     },
     {
@@ -6702,6 +7298,20 @@
      ]
     },
     {
+     "key": "prop_farm_rig",
+     "name": "FARM RIG",
+     "desc": "",
+     "media": "media/prop_farm_rig_sheet.png",
+     "tags": [
+      "44 hp",
+      "metal",
+      "shreds",
+      "3u hull",
+      "3u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
      "key": "prop_fence_run",
      "name": "FENCE RUN",
      "desc": "Fence run, post and rail: pointed weathered posts, three plank rails to a bay, a brace, and grass at the feet.",
@@ -6711,6 +7321,26 @@
       "wood",
       "shreds",
       "1u tall"
+     ]
+    },
+    {
+     "key": "prop_fire_engine",
+     "name": "FIRE ENGINE",
+     "desc": "",
+     "media": "media/prop_fire_engine.png",
+     "tags": [
+      "scenery",
+      "3u tall"
+     ]
+    },
+    {
+     "key": "prop_fire_engine_f",
+     "name": "FIRE ENGINE F",
+     "desc": "",
+     "media": "media/prop_fire_engine_f.png",
+     "tags": [
+      "scenery",
+      "3u tall"
      ]
     },
     {
@@ -6749,6 +7379,20 @@
       "metal",
       "shreds",
       "8u tall"
+     ]
+    },
+    {
+     "key": "prop_food_van",
+     "name": "FOOD VAN",
+     "desc": "",
+     "media": "media/prop_food_van_sheet.png",
+     "tags": [
+      "34 hp",
+      "metal",
+      "shreds",
+      "2u hull",
+      "4u tall",
+      "4 rolls shown"
      ]
     },
     {
@@ -6896,6 +7540,20 @@
      ]
     },
     {
+     "key": "prop_logging_truck",
+     "name": "LOGGING TRUCK",
+     "desc": "",
+     "media": "media/prop_logging_truck_sheet.png",
+     "tags": [
+      "62 hp",
+      "metal",
+      "shreds",
+      "4u hull",
+      "3u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
      "key": "prop_mine",
      "name": "MINE",
      "desc": "",
@@ -6903,6 +7561,19 @@
      "tags": [
       "scenery",
       "0u tall"
+     ]
+    },
+    {
+     "key": "prop_monastery",
+     "name": "MONASTERY",
+     "desc": "",
+     "media": "media/prop_monastery.png",
+     "tags": [
+      "360 hp",
+      "concrete",
+      "pancakes",
+      "22u hull",
+      "38u tall"
      ]
     },
     {
@@ -6992,6 +7663,26 @@
      ]
     },
     {
+     "key": "prop_police_car",
+     "name": "POLICE CAR",
+     "desc": "",
+     "media": "media/prop_police_car.png",
+     "tags": [
+      "scenery",
+      "3u tall"
+     ]
+    },
+    {
+     "key": "prop_police_car_f",
+     "name": "POLICE CAR F",
+     "desc": "",
+     "media": "media/prop_police_car_f.png",
+     "tags": [
+      "scenery",
+      "3u tall"
+     ]
+    },
+    {
      "key": "prop_pressure_ridge",
      "name": "PRESSURE RIDGE",
      "desc": "Pressure ridge: a broken wall of ice thrown up where floes collide.",
@@ -7031,16 +7722,31 @@
      ]
     },
     {
+     "key": "prop_refuse_truck",
+     "name": "REFUSE TRUCK",
+     "desc": "",
+     "media": "media/prop_refuse_truck_sheet.png",
+     "tags": [
+      "56 hp",
+      "metal",
+      "shreds",
+      "3u hull",
+      "3u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
      "key": "prop_research_hut",
      "name": "RESEARCH HUT",
      "desc": "Polar research hut: a red prefab on stilts, with a weather mast and a fuel drum.",
-     "media": "media/prop_research_hut.png",
+     "media": "media/prop_research_hut_sheet.png",
      "tags": [
       "62 hp",
       "wood",
       "pancakes",
       "5u hull",
-      "8u tall"
+      "8u tall",
+      "4 rolls shown"
      ]
     },
     {
@@ -7071,6 +7777,19 @@
      ]
     },
     {
+     "key": "prop_ruined_castle",
+     "name": "RUINED CASTLE",
+     "desc": "",
+     "media": "media/prop_ruined_castle.png",
+     "tags": [
+      "520 hp",
+      "concrete",
+      "pancakes",
+      "30u hull",
+      "37u tall"
+     ]
+    },
+    {
      "key": "prop_sandbag_wall",
      "name": "SANDBAG WALL",
      "desc": "Sandbag wall, 6 u long and 1.2 high: three courses of bags in stretcher bond, each course set back. It makes a depot's or an outpost's perimeter, and a FARP's blast walls.",
@@ -7080,6 +7799,20 @@
       "organic",
       "shreds",
       "1u tall"
+     ]
+    },
+    {
+     "key": "prop_school_bus",
+     "name": "SCHOOL BUS",
+     "desc": "",
+     "media": "media/prop_school_bus_sheet.png",
+     "tags": [
+      "56 hp",
+      "metal",
+      "shreds",
+      "3u hull",
+      "3u tall",
+      "4 rolls shown"
      ]
     },
     {
@@ -7134,6 +7867,19 @@
      ]
     },
     {
+     "key": "prop_stone_circle",
+     "name": "STONE CIRCLE",
+     "desc": "",
+     "media": "media/prop_stone_circle.png",
+     "tags": [
+      "420 hp",
+      "concrete",
+      "topples",
+      "17u hull",
+      "11u tall"
+     ]
+    },
+    {
      "key": "prop_street_planter",
      "name": "STREET PLANTER",
      "desc": "Street planter: a stone-rimmed raised bed with a small leafy shrub.",
@@ -7143,6 +7889,20 @@
       "metal",
       "shreds",
       "1u tall"
+     ]
+    },
+    {
+     "key": "prop_suv",
+     "name": "SUV",
+     "desc": "",
+     "media": "media/prop_suv_sheet.png",
+     "tags": [
+      "32 hp",
+      "metal",
+      "shreds",
+      "2u hull",
+      "2u tall",
+      "4 rolls shown"
      ]
     },
     {
@@ -7169,6 +7929,20 @@
       "shreds",
       "3u hull",
       "4u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
+     "key": "prop_taxi",
+     "name": "TAXI",
+     "desc": "",
+     "media": "media/prop_taxi_sheet.png",
+     "tags": [
+      "30 hp",
+      "metal",
+      "shreds",
+      "2u hull",
+      "2u tall",
       "4 rolls shown"
      ]
     },
@@ -7257,6 +8031,20 @@
       "metal",
       "shreds",
       "6u tall"
+     ]
+    },
+    {
+     "key": "prop_works_truck",
+     "name": "WORKS TRUCK",
+     "desc": "",
+     "media": "media/prop_works_truck_sheet.png",
+     "tags": [
+      "60 hp",
+      "metal",
+      "shreds",
+      "3u hull",
+      "4u tall",
+      "4 rolls shown"
      ]
     },
     {
@@ -7676,8 +8464,8 @@
  ],
  "numbers": {
   "facts": {
-   "models": 477,
-   "props": 127,
+   "models": 729,
+   "props": 178,
    "vehicles": 66,
    "mechs": 14,
    "weapons": 104,
@@ -7686,14 +8474,69 @@
    "scenarios": 7,
    "biomes": 14,
    "presets": 26,
-   "engine_loc": 162252,
-   "modules": 95,
-   "lessons": 1728,
-   "log_lines": 38769,
+   "engine_loc": 176030,
+   "modules": 104,
    "checks": 1088,
    "checks_pass": 1086,
    "checks_secs": 7241.236816883087,
-   "checks_partial": false
+   "checks_partial": false,
+   "lessons": 1797,
+   "log_lines": 40917,
+   "perf": {
+    "terrain": {
+     "kernel_ms": 0.292,
+     "res": 230400
+    },
+    "stream_scroll": {
+     "gen_ms": 4.476,
+     "far_lod_ms": 1.126,
+     "scroll_ms": 5.601,
+     "buf": 2048,
+     "strip_cells": 16384
+    },
+    "billboard_draw": {
+     "draw_ms": 5.049,
+     "billboards": 9000,
+     "blits": 1046,
+     "tree_keys": 3,
+     "prop_keys": 3
+    },
+    "entity_fan": {
+     "render_ms": 1.231,
+     "math_ms": 0.903,
+     "draw_ms": 0.432,
+     "authored_voxels": 32004
+    },
+    "combat_update": {
+     "update_ms": 1.233,
+     "particles": 2917,
+     "enemies": 24,
+     "projectiles": 0
+    },
+    "combat_draw": {
+     "render_ms": 3.71,
+     "particles": 3062,
+     "enemies": 24,
+     "projectiles": 0
+    },
+    "particles_peak": {
+     "update_ms": 0.21,
+     "particles": 1916,
+     "cap": 3500
+    },
+    "warhead_spike": {
+     "worst_update_ms": 208.797,
+     "carve_cells": 78961,
+     "particles": 3457
+    },
+    "sustained_fire": {
+     "sustained_worst_ms": 31.093,
+     "sustained_mean_ms": 20.068,
+     "sustained_pair_tests": 2,
+     "sustained_scenery_calls": 62,
+     "sustained_rounds": 1542
+    }
+   }
   },
   "sample_checks": [
    "RWR means something",
@@ -7709,6 +8552,77 @@
    "model:viper",
    "the minimap's range rings are one layer, under every blip"
   ],
-  "work": []
+  "work": [
+   {
+    "sha": "1e715771",
+    "date": "2026-11-27",
+    "subject": "site rebuild: only the stale stages, then the data"
+   },
+   {
+    "sha": "97cd1512",
+    "date": "2026-11-27",
+    "subject": "grain elevator v2 under the voxel cap; a shorter LANDMARKS row label"
+   },
+   {
+    "sha": "460a3ac3",
+    "date": "2026-11-27",
+    "subject": "docs: the older one-offs in four versions"
+   },
+   {
+    "sha": "ef163074",
+    "date": "2026-11-27",
+    "subject": "inventory: the older one-offs' versions"
+   },
+   {
+    "sha": "b61ec518",
+    "date": "2026-11-27",
+    "subject": "versions pics: every version of a row, standing, on the GPU"
+   },
+   {
+    "sha": "20e316cf",
+    "date": "2026-11-27",
+    "subject": "the older one-offs in four versions: monument, lighthouse, chimney, silos, grain elevator, parking garage, cooling tower, research hut, water tower"
+   },
+   {
+    "sha": "f38cc829",
+    "date": "2026-11-27",
+    "subject": "the new kinds on the streamed world and in the showcase; two checks know a building falls in pieces"
+   },
+   {
+    "sha": "665bbc98",
+    "date": "2026-11-27",
+    "subject": "docs: every building comes down as itself; eight new kinds"
+   },
+   {
+    "sha": "bb782120",
+    "date": "2026-11-27",
+    "subject": "eight new buildings in four versions: barracks, command bunker, radar station, ammo depot (cooks off), refinery (burns), bank, cinema, mall; bases have their own; TEST RANGE row; check"
+   },
+   {
+    "sha": "d93732ae",
+    "date": "2026-11-27",
+    "subject": "witnesses: buildfall"
+   },
+   {
+    "sha": "0398453c",
+    "date": "2026-11-27",
+    "subject": "buildfall: a piece's tilt bounded by the building's height; pieces crush into the pile"
+   },
+   {
+    "sha": "a3d4493b",
+    "date": "2026-11-27",
+    "subject": "check: a building comes down in pieces of itself"
+   },
+   {
+    "sha": "0108fb5a",
+    "date": "2026-11-27",
+    "subject": "buildfall: broken pieces, a lower standing corner; the settled pieces are the heap (no bake)"
+   },
+   {
+    "sha": "dde855bd",
+    "date": "2026-11-27",
+    "subject": "buildfall pics: a map to start from"
+   }
+  ]
  }
 }

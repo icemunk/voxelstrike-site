@@ -4,7 +4,7 @@
 
 import {h} from "./ui.js";
 
-export function renderTrailer(frame, links, site, trailer) {
+export function renderTrailer(frame, links, site, trailer, label = "VoxelStrike trailer") {
   const yt = site.trailer && site.trailer.youtube;
   if (!yt && !(trailer && trailer.video)) {
     frame.closest("section").hidden = true;
@@ -23,7 +23,7 @@ export function renderTrailer(frame, links, site, trailer) {
     frame.append(btn);
   } else {
     frame.append(h("video", {src: trailer.video, poster: trailer.poster, controls: true, playsinline: true,
-      preload: "metadata", "aria-label": "VoxelStrike trailer"}));
+      preload: "metadata", "aria-label": label}));
   }
   if (site.trailer && site.trailer.youtube_url) {
     links.append(h("a", {href: site.trailer.youtube_url, rel: "noopener"}, "Watch in 1080p60 on YouTube"));

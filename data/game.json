@@ -1,28 +1,28 @@
 {
  "build": {
-  "stamp": "built 2026-10-04",
-  "commit": "cfcd561"
+  "stamp": "built 2026-11-14",
+  "commit": ""
  },
  "counts": {
   "vehicles": 66,
   "mechs": 14,
-  "weapons": 89,
+  "weapons": 104,
   "missions": 26,
-  "models": 451,
-  "props": 122,
+  "models": 477,
+  "props": 127,
   "biomes": 14,
   "presets": 26,
-  "enemies": 50,
+  "enemies": 60,
   "ordnance": 12,
   "flora": 30,
-  "scenery": 116,
-  "carded": 271
+  "scenery": 134,
+  "carded": 297
  },
  "clips": [
   {
    "key": "battle",
    "title": "A combined-arms fight, full size",
-   "note": "One machine, one pass, no cuts and no camera written for this page &mdash; the game&rsquo;s own chase camera over the city it generated, with everything in the frame doing what it does: armour manoeuvring, air defence tracking, a hundred-tonne machine walking into it, and the buildings coming down when something hits them.",
+   "note": "One machine, one pass, no cuts, and no camera written for this page. This is the game&rsquo;s own chase camera over the city it generated, with everything in the frame doing what it does: armour manoeuvring, air defence tracking, a hundred-tonne machine walking into the fight, and buildings coming down when something hits them.",
    "hero": true,
    "video": "media/clip_battle.mp4",
    "poster": "media/clip_battle.jpg"
@@ -30,7 +30,7 @@
   {
    "key": "naval",
    "title": "Guns and missiles at sea",
-   "note": "A displacement hull with a rudder that only bites while water is flowing past it, a gun house that trains independently of the bow, and an enemy line doing the same thing back. The sea state, the wake and the shell splashes are the same renderer that draws the land.",
+   "note": "A displacement hull with a rudder that only bites while water is flowing past it, and a gun house that turns independently of the bow. The enemy line is doing the same thing back. The sea state, the wake and the shell splashes are drawn by the same renderer that draws the land.",
    "hero": false,
    "video": "media/clip_naval.mp4",
    "poster": "media/clip_naval.jpg"
@@ -38,7 +38,7 @@
   {
    "key": "dogfight",
    "title": "Fighters, and a wing that can stall",
-   "note": "A 3-DOF point-mass wing: bank splits the lift vector so you pull in the turn, a V-n limit means a slow aeroplane cannot pull the g a fast one can, and the missiles bleed energy in a hard turn exactly as yours do. The hostiles hold a cruise altitude and climb at rates their airframe allows.",
+   "note": "Each wing is a 3-DOF point-mass model. Banking tilts the lift so you pull back to turn, and a V-n limit means a slow aeroplane cannot pull the g a fast one can. The missiles lose energy in a hard turn exactly as yours do. The hostiles hold a cruise altitude and climb only as fast as their airframe allows.",
    "hero": false,
    "video": "media/clip_dogfight.mp4",
    "poster": "media/clip_dogfight.jpg"
@@ -46,7 +46,7 @@
   {
    "key": "strike",
    "title": "A strike, and the hole it leaves",
-   "note": "Ordnance going into a defended position: every detonation carves a real crater into the heightmap rather than painting a scorch on it, the rim slumps so a vehicle can still climb out, and whatever was standing over the hole comes down with it. The air defence is shooting back the whole way in.",
+   "note": "Ordnance going into a defended position. Every detonation carves a real crater into the heightmap rather than painting a scorch mark on it. The rim slumps so a vehicle can still climb out, and whatever was standing over the hole comes down with it. The air defence shoots back the whole way in.",
    "hero": false,
    "video": "media/clip_strike.mp4",
    "poster": "media/clip_strike.jpg"
@@ -54,7 +54,7 @@
   {
    "key": "replay_air",
    "title": "The death replay, uncut",
-   "note": "Not a camera script written for this page &mdash; this is the game&rsquo;s own director, filmed end to end at the speed you see it. Your machine comes apart on your own camera; it holds on what killed you and says what and from how far; it winds the last five seconds back and plays them forward, standing off the line the round is travelling down so you and the thing that killed you are both in frame while it arrives; then it cuts between shots that each carry a move.",
+   "note": "This is not a camera script written for this page. It is the game&rsquo;s own director, filmed end to end at the speed you see it. Your machine comes apart on your own camera, and the replay holds on what killed you and says what it was and from how far. Then it winds the last five seconds back and plays them forward, standing off the line the round is travelling down, so that you and the thing that killed you are both in frame as it arrives. Finally it cuts between shots that each carry a move.",
    "hero": false,
    "video": "media/clip_replay_air.mp4",
    "poster": "media/clip_replay_air.jpg"
@@ -62,7 +62,7 @@
   {
    "key": "mech_fight",
    "title": "A hundred tonnes, walking",
-   "note": "A two-segment leg with a real knee, a stride whose length is what actually carries the machine forward, and a waist that lets the torso train while the legs keep walking. It is a machine, not a tall tank: it wades rather than swims, it loses the limb you shot, and a heavy round staggers it.",
+   "note": "Each leg has two segments and a real knee, and the length of the stride is what actually carries the machine forward. A waist lets the torso turn while the legs keep walking. It is a machine, not a tall tank: it wades rather than swims, it loses the limb you shot, and a heavy round staggers it.",
    "hero": false,
    "video": "media/clip_mech_fight.mp4",
    "poster": "media/clip_mech_fight.jpg"
@@ -70,7 +70,7 @@
   {
    "key": "armour",
    "title": "Armour on the deck",
-   "note": "A land vehicle rides on springs over four wheel stations, and its track bridges a hollow rather than dropping into it. The hull steers while the turret trains independently, and every round leaves on the boresight, so the crosshair is honest at any range without a lock.",
+   "note": "A land vehicle rides on springs over four wheel stations, and its track bridges a hollow rather than dropping into it. The hull steers while the turret turns independently. Every round leaves along the boresight, the line the barrel is pointing down, so the crosshair can be trusted at any range without a lock.",
    "hero": false,
    "video": "media/clip_armour.mp4",
    "poster": "media/clip_armour.jpg"
@@ -106,10 +106,10 @@
      ],
      "tags": [
       "gatling",
-      "zuni",
+      "rockets",
       "javelin",
-      "swarm",
-      "aa_missile"
+      "hellfire",
+      "sidewinder"
      ]
     },
     {
@@ -169,7 +169,7 @@
       "cannon",
       "hellfire",
       "rockets",
-      "missile",
+      "sidewinder",
       "bomb"
      ]
     },
@@ -199,9 +199,9 @@
      "tags": [
       "gatling",
       "hellfire",
-      "dragonfire",
-      "apam_rockets",
-      "aa_missile"
+      "rockets",
+      "sidewinder",
+      "thermo_rockets"
      ]
     },
     {
@@ -230,7 +230,7 @@
      "tags": [
       "gatling",
       "rockets",
-      "missile",
+      "sidewinder",
       "bomb"
      ]
     },
@@ -258,9 +258,10 @@
       ]
      ],
      "tags": [
-      "scout_rockets",
+      "rockets",
       "hellfire",
-      "minigun"
+      "minigun",
+      "thermo_rockets"
      ]
     },
     {
@@ -346,7 +347,7 @@
      ],
      "tags": [
       "hellfire",
-      "scout_rockets"
+      "rockets"
      ]
     },
     {
@@ -381,7 +382,7 @@
     {
      "key": "seahawk",
      "name": "SH-60 SEAHAWK",
-     "desc": "Naval helicopter — ASW torpedoes and a door gun. At home over the sea, folds on deck.",
+     "desc": "Naval helicopter — ASW torpedoes, depth charges and a door gun. At home over the sea, folds on deck.",
      "media": "media/seahawk.gif",
      "accent": "#586876",
      "bars": [
@@ -402,9 +403,10 @@
       ]
      ],
      "tags": [
-      "asw_torpedo",
-      "door_gun",
-      "hellfire"
+      "torpedo",
+      "minigun",
+      "hellfire",
+      "depth_charge"
      ]
     },
     {
@@ -431,7 +433,6 @@
       ]
      ],
      "tags": [
-      "door_gun",
       "minigun"
      ]
     },
@@ -461,7 +462,8 @@
      "tags": [
       "minigun",
       "rockets",
-      "bomb"
+      "bomb",
+      "airburst"
      ]
     },
     {
@@ -491,8 +493,8 @@
       "cannon",
       "hellfire",
       "sidewinder",
-      "tv_missile",
-      "rockets"
+      "rockets",
+      "decoy"
      ]
     }
    ]
@@ -525,8 +527,8 @@
       ]
      ],
      "tags": [
-      "side_105",
-      "side_40",
+      "tank_120_heat",
+      "autocannon",
       "gatling",
       "minigun"
      ]
@@ -583,9 +585,8 @@
      ],
      "tags": [
       "cruise",
-      "ballistic",
-      "bunker_buster",
-      "thermobaric",
+      "jdam",
+      "bomb",
       "cluster"
      ]
     },
@@ -623,7 +624,7 @@
     {
      "key": "falcon",
      "name": "F/A-18 HORNET",
-     "desc": "Twin-engined carrier strike fighter. Cannon, rockets, missiles.",
+     "desc": "Twin-engined carrier strike fighter: M61 cannon, AIM-9 and AIM-120, Harpoon and JDAM.",
      "media": "media/falcon.gif",
      "accent": "#96a0b4",
      "bars": [
@@ -639,13 +640,14 @@
       ],
       [
        "Turn",
-       34,
-       1.35
+       40,
+       1.5
       ]
      ],
      "tags": [
       "cannon",
-      "rockets",
+      "sidewinder",
+      "amraam",
       "harpoon",
       "jdam"
      ]
@@ -676,8 +678,9 @@
      "tags": [
       "amraam",
       "sidewinder",
-      "hypersonic",
-      "cluster"
+      "cluster",
+      "jammer",
+      "wingman"
      ]
     },
     {
@@ -707,7 +710,8 @@
       "cannon",
       "amraam",
       "sidewinder",
-      "harm"
+      "harm",
+      "jammer"
      ]
     },
     {
@@ -738,7 +742,7 @@
       "flak",
       "howitzer",
       "loiter",
-      "dragonfire"
+      "rockets"
      ]
     },
     {
@@ -768,7 +772,8 @@
       "cannon",
       "rockets",
       "sidewinder",
-      "harpoon"
+      "harpoon",
+      "wingman"
      ]
     },
     {
@@ -808,8 +813,8 @@
      "bars": [
       [
        "Speed",
-       88,
-       349
+       67,
+       269
       ],
       [
        "Hull",
@@ -823,10 +828,11 @@
       ]
      ],
      "tags": [
-      "plasma",
+      "arc_laser",
       "amraam",
       "stinger",
-      "jdam"
+      "jdam",
+      "wingman"
      ]
     },
     {
@@ -856,7 +862,8 @@
       "amraam",
       "sidewinder",
       "arc_laser",
-      "gauss"
+      "cannon",
+      "jammer"
      ]
     },
     {
@@ -883,9 +890,9 @@
       ]
      ],
      "tags": [
-      "asw_torpedo",
+      "torpedo",
       "bomb",
-      "door_gun"
+      "minigun"
      ]
     },
     {
@@ -897,8 +904,8 @@
      "bars": [
       [
        "Speed",
-       70,
-       280
+       65,
+       260
       ],
       [
        "Hull",
@@ -914,7 +921,7 @@
      "tags": [
       "jdam",
       "cluster",
-      "napalm",
+      "bomb",
       "harpoon"
      ]
     },
@@ -945,7 +952,7 @@
       "amraam",
       "jdam",
       "sidewinder",
-      "gauss"
+      "cannon"
      ]
     },
     {
@@ -999,7 +1006,7 @@
       ]
      ],
      "tags": [
-      "prop_rockets",
+      "rockets",
       "minigun",
       "bomb"
      ]
@@ -1059,9 +1066,9 @@
      "tags": [
       "avenger",
       "hellfire",
-      "tv_missile",
       "harm",
-      "napalm"
+      "bomb",
+      "jdam"
      ]
     }
    ]
@@ -1096,7 +1103,9 @@
      "tags": [
       "tank_120",
       "tank_120_heat",
-      "hmg"
+      "gatling",
+      "hesh",
+      "decoy"
      ]
     },
     {
@@ -1125,7 +1134,7 @@
      "tags": [
       "gatling",
       "rockets",
-      "missile"
+      "sidewinder"
      ]
     },
     {
@@ -1152,10 +1161,9 @@
       ]
      ],
      "tags": [
-      "arty_155_l52",
-      "arty_mrsi",
+      "howitzer",
       "arty_excalibur",
-      "hmg"
+      "gatling"
      ]
     },
     {
@@ -1183,10 +1191,10 @@
      ],
      "tags": [
       "autocannon",
-      "sabot",
       "javelin",
       "rockets",
-      "flechette"
+      "minigun",
+      "airburst"
      ]
     },
     {
@@ -1215,7 +1223,8 @@
      "tags": [
       "mortar",
       "gatling",
-      "flechette"
+      "minigun",
+      "tandem"
      ]
     },
     {
@@ -1255,8 +1264,8 @@
      "bars": [
       [
        "Speed",
-       17,
-       76
+       20,
+       88
       ],
       [
        "Hull",
@@ -1272,8 +1281,9 @@
      "tags": [
       "tank_120",
       "tank_120_heat",
-      "hmg",
-      "javelin"
+      "gatling",
+      "javelin",
+      "hesh"
      ]
     },
     {
@@ -1301,7 +1311,7 @@
      ],
      "tags": [
       "flak",
-      "aa_missile",
+      "sidewinder",
       "gatling"
      ]
     },
@@ -1329,7 +1339,6 @@
       ]
      ],
      "tags": [
-      "grad_salvo",
       "mlrs",
       "minigun"
      ]
@@ -1390,7 +1399,9 @@
      "tags": [
       "minigun",
       "javelin",
-      "mk19"
+      "mortar",
+      "tandem",
+      "decoy"
      ]
     },
     {
@@ -1419,7 +1430,9 @@
      "tags": [
       "tank_120",
       "tank_120_heat",
-      "minigun"
+      "minigun",
+      "hesh",
+      "decoy"
      ]
     },
     {
@@ -1446,7 +1459,7 @@
       ]
      ],
      "tags": [
-      "aa_missile",
+      "sidewinder",
       "stinger",
       "mlrs",
       "loiter",
@@ -1462,13 +1475,13 @@
      "bars": [
       [
        "Speed",
-       8,
-       42
+       7,
+       37
       ],
       [
        "Hull",
-       8,
-       250
+       9,
+       290
       ],
       [
        "Turn",
@@ -1477,8 +1490,8 @@
       ]
      ],
      "tags": [
-      "arty_152",
-      "arty_krasnopol",
+      "howitzer",
+      "arty_excalibur",
       "minigun"
      ]
     },
@@ -1506,10 +1519,9 @@
       ]
      ],
      "tags": [
-      "arty_155",
+      "howitzer",
       "arty_excalibur",
-      "arty_smart",
-      "hmg"
+      "gatling"
      ]
     },
     {
@@ -1536,10 +1548,8 @@
       ]
      ],
      "tags": [
-      "arty_155_l52",
-      "arty_mrsi",
+      "howitzer",
       "arty_excalibur",
-      "arty_smart",
       "minigun"
      ]
     },
@@ -1567,9 +1577,8 @@
       ]
      ],
      "tags": [
-      "zsu_quad23",
-      "gatling",
-      "minigun"
+      "minigun",
+      "gatling"
      ]
     },
     {
@@ -1596,8 +1605,8 @@
       ]
      ],
      "tags": [
-      "smerch_salvo",
-      "howitzer_152",
+      "mlrs",
+      "howitzer",
       "minigun"
      ]
     },
@@ -1627,7 +1636,9 @@
      "tags": [
       "autocannon",
       "javelin",
-      "mk19"
+      "mortar",
+      "airburst",
+      "decoy"
      ]
     },
     {
@@ -1654,8 +1665,8 @@
       ]
      ],
      "tags": [
-      "aa_twin30",
-      "sam_short",
+      "gatling",
+      "stinger",
       "flak",
       "minigun"
      ]
@@ -1690,9 +1701,7 @@
       ]
      ],
      "tags": [
-      "arsenal_vls",
       "cruise",
-      "ballistic",
       "ciws"
      ]
     },
@@ -1720,7 +1729,7 @@
       ]
      ],
      "tags": [
-      "heavy_arty",
+      "howitzer",
       "mlrs",
       "ciws",
       "harpoon"
@@ -1750,7 +1759,7 @@
       ]
      ],
      "tags": [
-      "aa_missile",
+      "sidewinder",
       "flak",
       "torpedo",
       "rockets"
@@ -1781,8 +1790,8 @@
      ],
      "tags": [
       "harpoon",
-      "rapid_navgun",
-      "aa_missile",
+      "cannon",
+      "sidewinder",
       "torpedo"
      ]
     },
@@ -1811,10 +1820,9 @@
      ],
      "tags": [
       "harpoon",
-      "aa_missile",
+      "sidewinder",
       "ciws",
-      "cruise",
-      "ballistic"
+      "cruise"
      ]
     },
     {
@@ -1874,7 +1882,7 @@
       "cannon",
       "ciws",
       "harpoon",
-      "heavy_torpedo"
+      "torpedo"
      ]
     },
     {
@@ -1903,7 +1911,7 @@
      "tags": [
       "gatling",
       "rockets",
-      "aa_missile"
+      "sidewinder"
      ]
     },
     {
@@ -1930,7 +1938,7 @@
       ]
      ],
      "tags": [
-      "rapid_navgun",
+      "cannon",
       "ciws",
       "sidewinder"
      ]
@@ -1960,7 +1968,7 @@
      ],
      "tags": [
       "ciws",
-      "rapid_navgun",
+      "cannon",
       "flak"
      ]
     },
@@ -1988,9 +1996,8 @@
       ]
      ],
      "tags": [
-      "asm_canister",
-      "rapid_navgun",
-      "harpoon"
+      "harpoon",
+      "cannon"
      ]
     },
     {
@@ -2047,10 +2054,9 @@
       ]
      ],
      "tags": [
-      "heavy_torpedo",
+      "torpedo",
       "harpoon",
-      "cruise",
-      "ballistic"
+      "cruise"
      ]
     }
    ]
@@ -2358,7 +2364,7 @@
    "kind": "bomb",
    "guidance": "unguided",
    "dps": 343,
-   "reach": 1080,
+   "reach": 3600,
    "blast": 140,
    "ammo": 25,
    "engages": [
@@ -2370,7 +2376,7 @@
    "name": "BUNKER BUSTER",
    "kind": "bomb",
    "guidance": "unguided",
-   "dps": 233,
+   "dps": 150,
    "reach": 1350,
    "blast": 70,
    "ammo": 10,
@@ -2386,6 +2392,19 @@
    "dps": 73,
    "reach": 1080,
    "blast": 48,
+   "ammo": 16,
+   "engages": [
+    "any"
+   ]
+  },
+  {
+   "key": "depth_charge",
+   "name": "DEPTH CHARGES",
+   "kind": "bomb",
+   "guidance": "unguided",
+   "dps": 317,
+   "reach": 840,
+   "blast": 85,
    "ammo": 16,
    "engages": [
     "any"
@@ -2409,10 +2428,23 @@
    "name": "NAPALM",
    "kind": "bomb",
    "guidance": "unguided",
-   "dps": 122,
+   "dps": 78,
    "reach": 1080,
    "blast": 95,
    "ammo": 20,
+   "engages": [
+    "any"
+   ]
+  },
+  {
+   "key": "rod",
+   "name": "KINETIC ROD",
+   "kind": "bomb",
+   "guidance": "unguided",
+   "dps": 158,
+   "reach": 7200,
+   "blast": 70,
+   "ammo": 2,
    "engages": [
     "any"
    ]
@@ -2628,6 +2660,45 @@
    ]
   },
   {
+   "key": "decoy",
+   "name": "GHOST DECOY",
+   "kind": "device",
+   "guidance": "unguided",
+   "dps": 0,
+   "reach": 0,
+   "blast": 0,
+   "ammo": 3,
+   "engages": [
+    "any"
+   ]
+  },
+  {
+   "key": "jammer",
+   "name": "RADAR JAMMER",
+   "kind": "device",
+   "guidance": "unguided",
+   "dps": 0,
+   "reach": 0,
+   "blast": 0,
+   "ammo": 4,
+   "engages": [
+    "any"
+   ]
+  },
+  {
+   "key": "wingman",
+   "name": "LOYAL WINGMAN",
+   "kind": "device",
+   "guidance": "unguided",
+   "dps": 0,
+   "reach": 0,
+   "blast": 0,
+   "ammo": 2,
+   "engages": [
+    "any"
+   ]
+  },
+  {
    "key": "aa_missile",
    "name": "AA MISSILE",
    "kind": "missile",
@@ -2764,7 +2835,7 @@
    "name": "HYPERSONIC",
    "kind": "missile",
    "guidance": "radar",
-   "dps": 222,
+   "dps": 176,
    "reach": 13500,
    "blast": 72,
    "ammo": 10,
@@ -2779,7 +2850,7 @@
    "name": "JAVELIN ATGM",
    "kind": "missile",
    "guidance": "cmd",
-   "dps": 336,
+   "dps": 253,
    "reach": 4480,
    "blast": 34,
    "ammo": 20,
@@ -2805,9 +2876,9 @@
    "name": "LOITER DRONE",
    "kind": "missile",
    "guidance": "cmd",
-   "dps": 91,
-   "reach": 6600,
-   "blast": 54,
+   "dps": 103,
+   "reach": 12000,
+   "blast": 58,
    "ammo": 12,
    "engages": [
     "any"
@@ -2831,12 +2902,14 @@
    "name": "QUILL",
    "kind": "missile",
    "guidance": "ir",
-   "dps": 350,
+   "dps": 360,
    "reach": 3100,
-   "blast": 54,
+   "blast": 50,
    "ammo": 120,
    "engages": [
-    "any"
+    "ground",
+    "static",
+    "naval"
    ]
   },
   {
@@ -2902,6 +2975,19 @@
    "reach": 3440,
    "blast": 64,
    "ammo": 4,
+   "engages": [
+    "any"
+   ]
+  },
+  {
+   "key": "emp",
+   "name": "EMP BURST",
+   "kind": "plasma",
+   "guidance": "unguided",
+   "dps": 12,
+   "reach": 2800,
+   "blast": 90,
+   "ammo": 16,
    "engages": [
     "any"
    ]
@@ -2989,8 +3075,8 @@
    "name": "MLRS SALVO",
    "kind": "rocket",
    "guidance": "unguided",
-   "dps": 382,
-   "reach": 4800,
+   "dps": 210,
+   "reach": 18000,
    "blast": 58,
    "ammo": 72,
    "engages": [
@@ -3050,6 +3136,45 @@
    ]
   },
   {
+   "key": "smoke_rockets",
+   "name": "SMOKE ROCKETS",
+   "kind": "rocket",
+   "guidance": "unguided",
+   "dps": 7,
+   "reach": 2600,
+   "blast": 6,
+   "ammo": 24,
+   "engages": [
+    "any"
+   ]
+  },
+  {
+   "key": "tandem",
+   "name": "TANDEM LAUNCHER",
+   "kind": "rocket",
+   "guidance": "unguided",
+   "dps": 130,
+   "reach": 2100,
+   "blast": 18,
+   "ammo": 12,
+   "engages": [
+    "any"
+   ]
+  },
+  {
+   "key": "thermo_rockets",
+   "name": "THERMOBARIC ROCKETS",
+   "kind": "rocket",
+   "guidance": "unguided",
+   "dps": 271,
+   "reach": 3640,
+   "blast": 72,
+   "ammo": 24,
+   "engages": [
+    "any"
+   ]
+  },
+  {
    "key": "zuni",
    "name": "ZUNI 5-INCH ROCKETS",
    "kind": "rocket",
@@ -3058,6 +3183,19 @@
    "reach": 3300,
    "blast": 66,
    "ammo": 28,
+   "engages": [
+    "any"
+   ]
+  },
+  {
+   "key": "airburst",
+   "name": "AIRBURST GRENADE",
+   "kind": "shell",
+   "guidance": "unguided",
+   "dps": 89,
+   "reach": 1560,
+   "blast": 36,
+   "ammo": 80,
    "engages": [
     "any"
    ]
@@ -3193,6 +3331,19 @@
    ]
   },
   {
+   "key": "concussion",
+   "name": "CONCUSSION MORTAR",
+   "kind": "shell",
+   "guidance": "unguided",
+   "dps": 50,
+   "reach": 7800,
+   "blast": 110,
+   "ammo": 30,
+   "engages": [
+    "any"
+   ]
+  },
+  {
    "key": "flak",
    "name": "FLAK CANNON",
    "kind": "shell",
@@ -3272,12 +3423,25 @@
    ]
   },
   {
+   "key": "hesh",
+   "name": "120MM HESH",
+   "kind": "shell",
+   "guidance": "unguided",
+   "dps": 103,
+   "reach": 6000,
+   "blast": 30,
+   "ammo": 24,
+   "engages": [
+    "any"
+   ]
+  },
+  {
    "key": "howitzer",
    "name": "HOWITZER",
    "kind": "shell",
    "guidance": "unguided",
    "dps": 150,
-   "reach": 10200,
+   "reach": 32640,
    "blast": 120,
    "ammo": 30,
    "engages": [
@@ -3337,6 +3501,19 @@
    ]
   },
   {
+   "key": "mines",
+   "name": "SCATTER MINES",
+   "kind": "shell",
+   "guidance": "unguided",
+   "dps": 4,
+   "reach": 3300,
+   "blast": 6,
+   "ammo": 8,
+   "engages": [
+    "any"
+   ]
+  },
+  {
    "key": "mk19",
    "name": "Mk19 AGL",
    "kind": "shell",
@@ -3355,7 +3532,7 @@
    "kind": "shell",
    "guidance": "unguided",
    "dps": 129,
-   "reach": 3300,
+   "reach": 7800,
    "blast": 82,
    "ammo": 48,
    "engages": [
@@ -3415,6 +3592,32 @@
    ]
   },
   {
+   "key": "tether",
+   "name": "HARPOON TETHER",
+   "kind": "shell",
+   "guidance": "unguided",
+   "dps": 10,
+   "reach": 1800,
+   "blast": 4,
+   "ammo": 10,
+   "engages": [
+    "any"
+   ]
+  },
+  {
+   "key": "thermite",
+   "name": "THERMITE SLUG",
+   "kind": "shell",
+   "guidance": "unguided",
+   "dps": 100,
+   "reach": 4500,
+   "blast": 12,
+   "ammo": 60,
+   "engages": [
+    "any"
+   ]
+  },
+  {
    "key": "asw_torpedo",
    "name": "ASW TORPEDO",
    "kind": "torpedo",
@@ -3464,17 +3667,20 @@
      "bomb",
      "bunker_buster",
      "cluster",
+     "depth_charge",
      "jdam",
      "napalm",
+     "rod",
      "thermobaric"
     ],
     "tags": [
      "bomb",
      "bunker_buster",
      "cluster",
+     "depth_charge",
      "jdam",
      "napalm",
-     "thermobaric"
+     "rod"
     ]
    },
    {
@@ -3603,6 +3809,9 @@
      "rockets",
      "scout_rockets",
      "smerch_salvo",
+     "smoke_rockets",
+     "tandem",
+     "thermo_rockets",
      "zuni"
     ],
     "tags": [
@@ -3620,6 +3829,7 @@
     "name": "SHELL",
     "media": "media/round_shell.gif",
     "flown_by": [
+     "airburst",
      "arty_152",
      "arty_155",
      "arty_155_l52",
@@ -3628,27 +3838,30 @@
      "arty_mrsi",
      "arty_smart",
      "buckshot",
+     "concussion",
      "grenade",
      "guided_shell",
      "heavy_arty",
+     "hesh",
      "howitzer",
      "howitzer_152",
      "maul",
      "mech_gauss",
      "mech_siege_cannon",
+     "mines",
      "mk19",
      "mortar",
      "side_105",
      "tank_120_heat"
     ],
     "tags": [
+     "airburst",
      "arty_152",
      "arty_155",
      "arty_155_l52",
      "arty_excalibur",
      "arty_krasnopol",
-     "arty_mrsi",
-     "arty_smart"
+     "arty_mrsi"
     ]
    },
    {
@@ -3675,12 +3888,15 @@
    "cannon",
    "churn",
    "ciws",
+   "decoy",
    "door_gun",
+   "emp",
    "flak",
    "flechette",
    "gatling",
    "gauss",
    "hmg",
+   "jammer",
    "laser",
    "lmg",
    "mech_flamer",
@@ -3696,6 +3912,9 @@
    "sunder",
    "tank_120",
    "tesla",
+   "tether",
+   "thermite",
+   "wingman",
    "zsu_quad23"
   ]
  },
@@ -3728,6 +3947,16 @@
     "air",
     "120 hp",
     "?"
+   ]
+  },
+  {
+   "key": "amtrac",
+   "name": "AMTRAC",
+   "media": "media/amtrac.gif",
+   "tags": [
+    "ground",
+    "202 hp",
+    "hard"
    ]
   },
   {
@@ -3811,6 +4040,16 @@
    ]
   },
   {
+   "key": "capacitor_hall",
+   "name": "CAPACITOR HALL",
+   "media": "media/capacitor_hall.gif",
+   "tags": [
+    "static",
+    "520 hp",
+    "hard"
+   ]
+  },
+  {
    "key": "cargo_ship",
    "name": "CARGO SHIP",
    "media": "media/cargo_ship.gif",
@@ -3828,6 +4067,16 @@
     "naval",
     "1400 hp",
     "naval"
+   ]
+  },
+  {
+   "key": "command_vehicle",
+   "name": "COMMAND VEHICLE",
+   "media": "media/command_vehicle.gif",
+   "tags": [
+    "ground",
+    "120 hp",
+    "?"
    ]
   },
   {
@@ -3876,7 +4125,7 @@
    "media": "media/enemy_flak.gif",
    "tags": [
     "ground",
-    "110 hp",
+    "148 hp",
     "hard"
    ]
   },
@@ -3936,7 +4185,7 @@
    "media": "media/enemy_sph.gif",
    "tags": [
     "ground",
-    "300 hp",
+    "405 hp",
     "hard"
    ]
   },
@@ -3986,7 +4235,7 @@
    "media": "media/giant_bulwark.gif",
    "tags": [
     "ground",
-    "1750 hp",
+    "3150 hp",
     "hard"
    ]
   },
@@ -3996,7 +4245,7 @@
    "media": "media/giant_anvil.gif",
    "tags": [
     "ground",
-    "1150 hp",
+    "2070 hp",
     "hard"
    ]
   },
@@ -4006,7 +4255,7 @@
    "media": "media/giant_outrider.gif",
    "tags": [
     "ground",
-    "520 hp",
+    "936 hp",
     "hard"
    ]
   },
@@ -4036,8 +4285,68 @@
    "media": "media/enemy_spaag.gif",
    "tags": [
     "ground",
-    "210 hp",
+    "284 hp",
     "hard"
+   ]
+  },
+  {
+   "key": "rail_ammo_car",
+   "name": "AMMUNITION WAGON",
+   "media": "media/rail_ammo_car.gif",
+   "tags": [
+    "static",
+    "60 hp",
+    "?"
+   ]
+  },
+  {
+   "key": "rail_flak_car",
+   "name": "FLAK WAGON",
+   "media": "media/rail_flak_car.gif",
+   "tags": [
+    "static",
+    "80 hp",
+    "?"
+   ]
+  },
+  {
+   "key": "rail_flatcar",
+   "name": "FLATCAR",
+   "media": "media/rail_flatcar.gif",
+   "tags": [
+    "static",
+    "55 hp",
+    "?"
+   ]
+  },
+  {
+   "key": "rail_loco",
+   "name": "LOCOMOTIVE",
+   "media": "media/rail_loco.gif",
+   "tags": [
+    "static",
+    "150 hp",
+    "hard"
+   ]
+  },
+  {
+   "key": "rail_tank_car",
+   "name": "FUEL WAGON",
+   "media": "media/rail_tank_car.gif",
+   "tags": [
+    "static",
+    "55 hp",
+    "?"
+   ]
+  },
+  {
+   "key": "repair_truck",
+   "name": "REPAIR TRUCK",
+   "media": "media/supply_truck.gif",
+   "tags": [
+    "static",
+    "60 hp",
+    "?"
    ]
   },
   {
@@ -4091,6 +4400,16 @@
    ]
   },
   {
+   "key": "spire_gun",
+   "name": "THE SPIRE",
+   "media": "media/spire_gun.gif",
+   "tags": [
+    "static",
+    "800 hp",
+    "hard"
+   ]
+  },
+  {
    "key": "stealth_bomber",
    "name": "STEALTH BOMBER",
    "media": "media/stealth_bomber.gif",
@@ -4136,7 +4455,7 @@
    "media": "media/enemy_tank.gif",
    "tags": [
     "ground",
-    "130 hp",
+    "176 hp",
     "hard"
    ]
   },
@@ -4600,7 +4919,7 @@
     "facts": {
      "size": 4096,
      "relief": 870.0,
-     "props": 471,
+     "props": 457,
      "powerlines": 16
     }
    },
@@ -4611,9 +4930,10 @@
     "facts": {
      "size": 4096,
      "relief": 1647.2,
-     "props": 3313,
-     "trees": 2336,
+     "props": 2793,
+     "trees": 2325,
      "roads": 53,
+     "bridges": 5,
      "powerlines": 10
     }
    },
@@ -4624,9 +4944,8 @@
     "facts": {
      "size": 4096,
      "relief": 371.8,
-     "props": 733,
+     "props": 739,
      "trees": 3413,
-     "bridges": 4,
      "powerlines": 5
     }
    },
@@ -4637,9 +4956,10 @@
     "facts": {
      "size": 4096,
      "relief": 672.6,
-     "props": 2959,
+     "props": 2516,
      "trees": 37,
      "roads": 14,
+     "bridges": 4,
      "powerlines": 9
     }
    },
@@ -4650,9 +4970,8 @@
     "facts": {
      "size": 4096,
      "relief": 182.8,
-     "props": 131,
+     "props": 196,
      "trees": 3496,
-     "bridges": 1,
      "powerlines": 1
     }
    },
@@ -4663,10 +4982,10 @@
     "facts": {
      "size": 4096,
      "relief": 828.5,
-     "props": 3158,
+     "props": 3042,
      "trees": 1792,
      "roads": 86,
-     "bridges": 3,
+     "bridges": 8,
      "powerlines": 14
     }
    },
@@ -4677,10 +4996,10 @@
     "facts": {
      "size": 4096,
      "relief": 240.6,
-     "props": 2486,
+     "props": 2445,
      "trees": 1905,
      "roads": 44,
-     "bridges": 3,
+     "bridges": 10,
      "powerlines": 11
     }
    },
@@ -4691,10 +5010,10 @@
     "facts": {
      "size": 4096,
      "relief": 342.9,
-     "props": 1658,
+     "props": 1537,
      "trees": 2486,
      "roads": 1,
-     "bridges": 3,
+     "bridges": 2,
      "powerlines": 6
     }
    },
@@ -4705,10 +5024,10 @@
     "facts": {
      "size": 4096,
      "relief": 184.2,
-     "props": 1897,
+     "props": 1880,
      "trees": 1711,
      "roads": 58,
-     "bridges": 1,
+     "bridges": 4,
      "powerlines": 14
     }
    },
@@ -4719,10 +5038,10 @@
     "facts": {
      "size": 4096,
      "relief": 1164.0,
-     "props": 3077,
+     "props": 2639,
      "trees": 4102,
      "roads": 51,
-     "bridges": 4,
+     "bridges": 13,
      "powerlines": 9
     }
    },
@@ -4733,7 +5052,7 @@
     "facts": {
      "size": 4096,
      "relief": 1196.1,
-     "props": 1103,
+     "props": 976,
      "trees": 4512,
      "roads": 5,
      "powerlines": 2
@@ -4746,10 +5065,10 @@
     "facts": {
      "size": 4096,
      "relief": 200.7,
-     "props": 2411,
+     "props": 2264,
      "trees": 3788,
      "roads": 21,
-     "bridges": 3,
+     "bridges": 13,
      "powerlines": 3
     }
    },
@@ -4759,11 +5078,11 @@
     "label": "PROC: JUNGLE (4K)",
     "facts": {
      "size": 4096,
-     "relief": 497.5,
-     "props": 2991,
-     "trees": 3071,
+     "relief": 491.2,
+     "props": 2555,
+     "trees": 3075,
      "roads": 37,
-     "bridges": 4,
+     "bridges": 15,
      "powerlines": 10
     }
    },
@@ -4774,7 +5093,7 @@
     "facts": {
      "size": 4096,
      "relief": 1299.0,
-     "props": 438,
+     "props": 398,
      "powerlines": 16
     }
    },
@@ -4785,7 +5104,7 @@
     "facts": {
      "size": 4096,
      "relief": 1213.2,
-     "props": 420,
+     "props": 393,
      "powerlines": 16
     }
    },
@@ -4796,10 +5115,10 @@
     "facts": {
      "size": 4096,
      "relief": 241.7,
-     "props": 4022,
+     "props": 3680,
      "trees": 984,
      "roads": 58,
-     "bridges": 3,
+     "bridges": 13,
      "powerlines": 11
     }
    },
@@ -4810,7 +5129,7 @@
     "facts": {
      "size": 4096,
      "relief": 1013.0,
-     "props": 444,
+     "props": 423,
      "powerlines": 16
     }
    },
@@ -4821,9 +5140,8 @@
     "facts": {
      "size": 4096,
      "relief": 938.3,
-     "props": 1637,
+     "props": 1420,
      "trees": 3569,
-     "bridges": 4,
      "powerlines": 8
     }
    },
@@ -4834,10 +5152,10 @@
     "facts": {
      "size": 4096,
      "relief": 329.2,
-     "props": 2787,
+     "props": 2595,
      "trees": 3531,
      "roads": 25,
-     "bridges": 1,
+     "bridges": 6,
      "powerlines": 10
     }
    },
@@ -4848,9 +5166,10 @@
     "facts": {
      "size": 4096,
      "relief": 1055.3,
-     "props": 3571,
+     "props": 3024,
      "trees": 4587,
      "roads": 81,
+     "bridges": 14,
      "powerlines": 15
     }
    },
@@ -4861,10 +5180,10 @@
     "facts": {
      "size": 4096,
      "relief": 852.8,
-     "props": 2676,
+     "props": 2266,
      "trees": 1614,
      "roads": 32,
-     "bridges": 2,
+     "bridges": 8,
      "powerlines": 9
     }
    },
@@ -4875,10 +5194,10 @@
     "facts": {
      "size": 4096,
      "relief": 211.8,
-     "props": 3111,
+     "props": 2783,
      "trees": 3398,
      "roads": 38,
-     "bridges": 4,
+     "bridges": 7,
      "powerlines": 11
     }
    },
@@ -4889,10 +5208,10 @@
     "facts": {
      "size": 4096,
      "relief": 789.8,
-     "props": 2666,
+     "props": 2256,
      "trees": 2495,
      "roads": 23,
-     "bridges": 1,
+     "bridges": 8,
      "powerlines": 7
     }
    },
@@ -4903,10 +5222,10 @@
     "facts": {
      "size": 4096,
      "relief": 1010.1,
-     "props": 3429,
+     "props": 2914,
      "trees": 1245,
      "roads": 58,
-     "bridges": 3,
+     "bridges": 4,
      "powerlines": 11
     }
    }
@@ -5464,7 +5783,7 @@
     {
      "key": "prop_bld_apartment",
      "name": "APARTMENT",
-     "desc": "Apartment block -- warm-toned, balconies, residential window grid.",
+     "desc": "Apartment block, 7 storeys: balconies with railings, doors, pot plants and towels on the street faces, stone sills, a string course, a cornice, and a timber water tank on the roof.",
      "media": "media/prop_bld_apartment.gif",
      "tags": [
       "115 hp",
@@ -5477,92 +5796,92 @@
     {
      "key": "prop_bld_brick",
      "name": "BRICK",
-     "desc": "Brick low/mid-rise -- red-brown masonry, smaller windows.",
+     "desc": "Brick walk-up, 6 storeys. Each storey's piers are in their own shade of brick, with quoins, stone sills and string courses, a bracketed cornice, an iron fire escape, chimney stacks and a water tank.",
      "media": "media/prop_bld_brick.gif",
      "tags": [
       "105 hp",
       "concrete",
       "topples",
       "4u hull",
-      "20u tall"
+      "27u tall"
      ]
     },
     {
      "key": "prop_bld_concrete",
      "name": "CONCRETE",
-     "desc": "Concrete tower -- pale grey, heavy massing, big windows.",
+     "desc": "Concrete block, 7 storeys. Piers and spandrels stand proud of recessed windows, with a sill line on every floor, lit panes and blinds, a lobby, AC units and vents, and a stair bulkhead and a dish on the roof.",
      "media": "media/prop_bld_concrete.gif",
      "tags": [
       "150 hp",
       "concrete",
       "topples",
       "5u hull",
-      "37u tall"
+      "27u tall"
      ]
     },
     {
      "key": "prop_bld_glass",
      "name": "GLASS",
-     "desc": "Glass-curtain skyscraper -- reflective blue facade, lit windows.",
+     "desc": "Glass tower, 19 storeys: a curtain wall on aluminium mullions and transoms, lit panes, and a glass lantern, helipad and comms mast on the roof. It is drawn stretched onto its city block, in the block's colour.",
      "media": "media/prop_bld_glass.gif",
      "tags": [
       "135 hp",
       "concrete",
       "topples",
       "5u hull",
-      "88u tall"
+      "75u tall"
      ]
     },
     {
      "key": "prop_bld_office",
      "name": "OFFICE",
-     "desc": "Boxy mid-rise office block -- grey panel facade, regular windows.",
+     "desc": "Office block, 8 storeys: a curtain wall of mullions, transoms and spandrel bands, a glazed lobby with columns under a canopy, and a louvred plant screen on the roof.",
      "media": "media/prop_bld_office.gif",
      "tags": [
       "128 hp",
       "concrete",
       "topples",
       "6u hull",
-      "54u tall"
+      "31u tall"
      ]
     },
     {
      "key": "prop_bld_retail",
      "name": "RETAIL",
-     "desc": "Retail / shop block -- low, mixed colour storefronts.",
+     "desc": "Mixed-use block, 7 storeys. Shopfronts run along every side, each with glass, a stall riser, a fascia sign and a striped awning, and some are lit at night. Above them are flats with sills, and there is a water tank on the roof.",
      "media": "media/prop_bld_retail.gif",
      "tags": [
       "88 hp",
       "metal",
       "topples",
       "9u hull",
-      "9u tall"
+      "30u tall"
      ]
     },
     {
      "key": "prop_bld_tower",
      "name": "TOWER",
-     "desc": "Slim tall skyscraper -- the TALLEST building style (a 'tower').",
+     "desc": "Dark tower, 19 storeys: dark glass behind deep vertical fins, crown tiers with lit bands, and a needle spire with its beacon.",
      "media": "media/prop_bld_tower.gif",
      "tags": [
       "160 hp",
       "concrete",
       "topples",
       "5u hull",
-      "129u tall"
+      "87u tall"
      ]
     },
     {
      "key": "prop_bld_warehouse",
      "name": "WAREHOUSE",
-     "desc": "Wide low warehouse -- tan corrugated walls, roof gear.",
+     "desc": "Warehouse: corrugated cladding, a clerestory band, three loading docks with roller shutters, bumpers and a canopy, an office corner, and turbine vents and roof lights on a ribbed roof.",
      "media": "media/prop_bld_warehouse.gif",
      "tags": [
       "100 hp",
       "metal",
       "topples",
       "8u hull",
-      "9u tall"
+      "22u tall"
      ]
     }
    ]
@@ -5573,7 +5892,7 @@
     {
      "key": "prop_adobe_house",
      "name": "ADOBE HOUSE",
-     "desc": "Desert adobe house -- thick mud-brick walls, FLAT roof with a parapet and projecting vigas. Regional dwelling for desert/badlands/steppe.",
+     "desc": "Desert adobe house: thick mud-brick walls and a flat roof with a parapet and projecting vigas. A regional dwelling for desert, badlands and steppe.",
      "media": "media/prop_adobe_house_sheet.png",
      "tags": [
       "104 hp",
@@ -5587,7 +5906,7 @@
     {
      "key": "prop_barn",
      "name": "BARN",
-     "desc": "Farm barn -- red board-and-batten on a stone footing, gambrel roof, white-trimmed double doors with the X brace, hayloft door under a hay hood, cupola. Pancakes/collapses when destroyed.",
+     "desc": "Farm barn: red board-and-batten on a stone footing, a gambrel roof, white-trimmed double doors with the X brace, a hayloft door under a hay hood, and a cupola. It pancakes or collapses when destroyed.",
      "media": "media/prop_barn.gif",
      "tags": [
       "60 hp",
@@ -5600,7 +5919,7 @@
     {
      "key": "prop_billboard",
      "name": "BILLBOARD",
-     "desc": "Roadside billboard / sign.",
+     "desc": "Roadside billboard: a double-faced poster (photo, product, headline, logo, brand stripe) on two braced I-beam columns, with a ladder, a railed catwalk and floodlights lit at night.",
      "media": "media/prop_billboard.gif",
      "tags": [
       "35 hp",
@@ -5613,7 +5932,7 @@
     {
      "key": "prop_car",
      "name": "CAR",
-     "desc": "Civilian saloon car -- low roofline, parked on village streets and farm tracks.",
+     "desc": "Civilian saloon car: a low roofline, five-spoke alloys, seats and a wheel visible through the glass, wipers, an aerial, fog lamps and repeaters. Parked on village streets and farm tracks.",
      "media": "media/prop_car_sheet.png",
      "tags": [
       "30 hp",
@@ -5627,7 +5946,7 @@
     {
      "key": "prop_celltower",
      "name": "CELLTOWER",
-     "desc": "Cell tower -- tall steel lattice mast w/ antennas. Topples when destroyed.",
+     "desc": "Cell tower: a galvanised lattice on raked legs, a sector frame of white panel antennas with their radio units, a second carrier lower down, two round microwave dishes, a cable ladder, an aviation light lit at night, and equipment cabinets at the foot. It topples when destroyed.",
      "media": "media/prop_celltower.gif",
      "tags": [
       "95 hp",
@@ -5640,7 +5959,7 @@
     {
      "key": "prop_chimney",
      "name": "CHIMNEY",
-     "desc": "Industrial smokestack / chimney.",
+     "desc": "Industrial smokestack, or chimney.",
      "media": "media/prop_chimney.gif",
      "tags": [
       "70 hp",
@@ -5653,7 +5972,7 @@
     {
      "key": "prop_church",
      "name": "CHURCH",
-     "desc": "Village church -- low nave + TALL square tower and tapering spire. The settlement landmark you navigate by; topples rather than pancakes.",
+     "desc": "Village church: a low nave with a tall square tower and a tapering spire. It is the settlement landmark you navigate by, and it topples rather than pancakes.",
      "media": "media/prop_church.gif",
      "tags": [
       "130 hp",
@@ -5666,7 +5985,7 @@
     {
      "key": "prop_commtower",
      "name": "COMMTOWER",
-     "desc": "Comms / radio mast -- guyed lattice mast, red beacon.",
+     "desc": "Comms or radio mast: raked lattice legs in red and white aviation bands, lacing, a caged ladder, platforms, sector antennas, two dishes and a red beacon.",
      "media": "media/prop_commtower.gif",
      "tags": [
       "55 hp",
@@ -5679,20 +5998,20 @@
     {
      "key": "prop_cooling_tower",
      "name": "COOLING TOWER",
-     "desc": "Power-station cooling tower -- hyperboloid concrete shell (narrow waist, flared lip) on a ring of raked inlet columns. The toughest scatter structure; PANCAKES straight down on its own footprint.",
+     "desc": "Power-station cooling tower: a hyperboloid concrete shell (narrow waist, flared lip) on a ring of raked inlet columns. It is the toughest scatter structure, and it pancakes straight down onto its own footprint.",
      "media": "media/prop_cooling_tower.gif",
      "tags": [
       "260 hp",
       "concrete",
       "pancakes",
       "17u hull",
-      "26u tall"
+      "64u tall"
      ]
     },
     {
      "key": "prop_cottage",
      "name": "COTTAGE",
-     "desc": "Small single-storey rural cottage -- same roof idiom as the farmhouse. Collapses.",
+     "desc": "Small single-storey rural cottage, with the same style of roof as the farmhouse. It collapses.",
      "media": "media/prop_cottage_sheet.png",
      "tags": [
       "74 hp",
@@ -5706,7 +6025,7 @@
     {
      "key": "prop_crane",
      "name": "CRANE",
-     "desc": "Construction tower crane -- mast + jib.",
+     "desc": "Construction tower crane: a mast and a jib.",
      "media": "media/prop_crane.gif",
      "tags": [
       "55 hp",
@@ -5719,7 +6038,7 @@
     {
      "key": "prop_crop_rows",
      "name": "CROP ROWS",
-     "desc": "Standing cereal crop in furrowed rows -- planted ground, not a green rectangle.",
+     "desc": "A standing cereal crop in furrowed rows, so it reads as planted ground rather than a green rectangle.",
      "media": "media/prop_crop_rows_sheet.png",
      "tags": [
       "11 hp",
@@ -5732,7 +6051,7 @@
     {
      "key": "prop_derrick",
      "name": "DERRICK",
-     "desc": "Oil derrick -- lattice drilling tower.",
+     "desc": "Oil derrick: a braced lattice on its substructure and drill floor, a monkey board with racked pipe, the crown and travelling block, drawworks, a doghouse and a pipe ramp.",
      "media": "media/prop_derrick.gif",
      "tags": [
       "60 hp",
@@ -5745,7 +6064,7 @@
     {
      "key": "prop_factory",
      "name": "FACTORY",
-     "desc": "Factory hall with a SAWTOOTH north-light roof (the row of angled glazed teeth), brick chimney, loading bays. Pancakes.",
+     "desc": "Factory hall: coursed brick with pilasters and arched windows, a sawtooth roof of slated teeth with glazed north lights, a banded chimney, two docks, and an open drive-in door to a walkable floor with columns and a gantry crane. It pancakes.",
      "media": "media/prop_factory.gif",
      "tags": [
       "185 hp",
@@ -5758,7 +6077,7 @@
     {
      "key": "prop_farmhouse",
      "name": "FARMHOUSE",
-     "desc": "Two-storey farmhouse -- clapboard walls, pitched roof, porch, chimney, lit windows. Collapses.",
+     "desc": "Two-storey farmhouse: clapboard walls, a pitched roof, a porch, a chimney and lit windows. It collapses.",
      "media": "media/prop_farmhouse_sheet.png",
      "tags": [
       "92 hp",
@@ -5772,44 +6091,44 @@
     {
      "key": "prop_field_gate",
      "name": "FIELD GATE",
-     "desc": "Five-bar field gate -- sits in a gap in a hedgerow run.",
+     "desc": "Five-bar field gate, set in a gap in a hedgerow run.",
      "media": "media/prop_field_gate.gif",
      "tags": [
       "11 hp",
       "wood",
       "shreds",
-      "4u tall"
+      "2u tall"
      ]
     },
     {
      "key": "prop_fueltank",
      "name": "FUELTANK",
-     "desc": "Fuel storage tank -- explodes in a fireball when destroyed.",
+     "desc": "Fuel storage tank. It explodes in a fireball when destroyed.",
      "media": "media/prop_fueltank.gif",
      "tags": [
       "55 hp",
       "metal",
       "pancakes",
       "6u hull",
-      "12u tall"
+      "11u tall"
      ]
     },
     {
      "key": "prop_gas_holder",
      "name": "GAS HOLDER",
-     "desc": "Gas holder -- banded cylindrical gasometer.",
+     "desc": "Gas holder: a banded cylindrical gasometer.",
      "media": "media/prop_gas_holder.gif",
      "tags": [
       "18 hp",
       "metal",
       "shreds",
-      "8u tall"
+      "7u tall"
      ]
     },
     {
      "key": "prop_general_store",
      "name": "GENERAL STORE",
-     "desc": "Village general store -- false front, projecting awning on posts, signboard, boardwalk.",
+     "desc": "Village general store: a false front, a projecting awning on posts, a signboard and a boardwalk.",
      "media": "media/prop_general_store_sheet.png",
      "tags": [
       "82 hp",
@@ -5823,46 +6142,46 @@
     {
      "key": "prop_grain_elevator",
      "name": "GRAIN ELEVATOR",
-     "desc": "Grain elevator -- a bank of four concrete silos with a headhouse across the top and a conveyor gallery. Taller than wide, so it TOPPLES.",
+     "desc": "Grain elevator: a bank of four concrete silos with a headhouse across the top and a conveyor gallery. It is taller than it is wide, so it topples.",
      "media": "media/prop_grain_elevator.gif",
      "tags": [
       "190 hp",
       "concrete",
       "topples",
       "16u hull",
-      "23u tall"
+      "44u tall"
      ]
     },
     {
      "key": "prop_hangar",
      "name": "HANGAR",
-     "desc": "Aircraft hangar -- barrel-vaulted ribbed shell on straight side walls, full-width sliding doors. WIDE -> pancakes.",
+     "desc": "Aircraft hangar: a vault sheeted bay by bay with rooflights and ribs, window strips, a sheeted end wall, and six sliding leaves with one bay open to a walkable floor inside. It is wide, so it pancakes.",
      "media": "media/prop_hangar.gif",
      "tags": [
       "150 hp",
       "metal",
       "pancakes",
       "24u hull",
-      "31u tall"
+      "32u tall"
      ]
     },
     {
      "key": "prop_hedgerow",
      "name": "HEDGEROW",
-     "desc": "Hedgerow section -- field boundary. Placed in RUNS along a bearing; what turns open green into a legible patchwork from the air.",
+     "desc": "Hedgerow section, a field boundary. Hedgerows are placed in runs along a bearing, which is what turns open green into a patchwork you can read from the air.",
      "media": "media/prop_hedgerow_sheet.png",
      "tags": [
       "11 hp",
       "organic",
       "shreds",
-      "3u tall",
+      "2u tall",
       "4 rolls shown"
      ]
     },
     {
      "key": "prop_lighthouse",
      "name": "LIGHTHOUSE",
-     "desc": "Coastal lighthouse -- banded tapering tower, gallery rail, glazed lantern room, keeper's building at the base. Slim + tall -> topples.",
+     "desc": "Coastal lighthouse: a banded tapering tower, a gallery rail, a glazed lantern room and the keeper's building at the base. It is slim and tall, so it topples.",
      "media": "media/prop_lighthouse.gif",
      "tags": [
       "140 hp",
@@ -5875,7 +6194,7 @@
     {
      "key": "prop_log_cabin",
      "name": "LOG CABIN",
-     "desc": "Boreal log cabin -- round logs crossing at notched corners, chinking, steep standing-seam roof, porch on log posts, lit windows, fieldstone chimney, woodpile. Regional dwelling for boreal/tundra/alpine/arctic.",
+     "desc": "Boreal log cabin: round logs crossing at notched corners, chinking, a steep standing-seam roof, a porch on log posts with a bench and a lantern lit at night, lit windows, snowshoes on the wall, a rain barrel, a fieldstone chimney, and a woodpile with a chopping block. A regional dwelling for boreal, tundra, alpine and arctic country.",
      "media": "media/prop_log_cabin_sheet.png",
      "tags": [
       "84 hp",
@@ -5889,7 +6208,7 @@
     {
      "key": "prop_monument",
      "name": "MONUMENT",
-     "desc": "Stone monument / obelisk.",
+     "desc": "Stone monument, or obelisk.",
      "media": "media/prop_monument.gif",
      "tags": [
       "95 hp",
@@ -5902,7 +6221,7 @@
     {
      "key": "prop_orchard_tree",
      "name": "ORCHARD TREE",
-     "desc": "Pruned fruit tree -- whitewashed trunk, four scaffold limbs, a layered round crown hung with fruit. Placed in rows: uniformity is what reads as PLANTED vs wild forest.",
+     "desc": "Pruned fruit tree: a whitewashed trunk, four round scaffold limbs, a crown of leaf sprays over a dark core, and fruit on stalks round the outside. These are placed in rows, because that uniformity is what reads as planted rather than as wild forest.",
      "media": "media/prop_orchard_tree_sheet.png",
      "tags": [
       "11 hp",
@@ -5915,7 +6234,7 @@
     {
      "key": "prop_parking_garage",
      "name": "PARKING GARAGE",
-     "desc": "Multi-storey parking garage -- open decks on columns, spandrel bands, corner ramp, stair core. Mostly void, which is what makes it read. Pancakes.",
+     "desc": "Multi-storey parking garage: open decks on columns, spandrel bands, a corner ramp and a stair core. It is mostly empty space, which is what makes it recognisable. It pancakes.",
      "media": "media/prop_parking_garage.gif",
      "tags": [
       "210 hp",
@@ -5928,7 +6247,7 @@
     {
      "key": "prop_pickup",
      "name": "PICKUP",
-     "desc": "Farm pickup truck -- cab forward, open bed behind.",
+     "desc": "Farm pickup truck, with the cab forward and an open bed behind.",
      "media": "media/prop_pickup_sheet.png",
      "tags": [
       "34 hp",
@@ -5942,14 +6261,14 @@
     {
      "key": "prop_pylon",
      "name": "PYLON",
-     "desc": "Power pylon -- steel transmission tower (strings power-lines).",
+     "desc": "Power pylon: a steel transmission tower that carries the power lines.",
      "media": "media/prop_pylon.gif",
      "tags": [
       "45 hp",
       "metal",
       "topples",
       "5u hull",
-      "26u tall"
+      "27u tall"
      ]
     },
     {
@@ -5968,7 +6287,7 @@
     {
      "key": "prop_radiotelescope",
      "name": "RADIOTELESCOPE",
-     "desc": "Giant radio-telescope dish on a fork mount with a feed boom -- science landmark.",
+     "desc": "Giant radio-telescope dish on a fork mount with a feed boom, placed as a science landmark.",
      "media": "media/prop_radiotelescope.gif",
      "tags": [
       "90 hp",
@@ -5981,7 +6300,7 @@
     {
      "key": "prop_rubble",
      "name": "RUBBLE",
-     "desc": "Generic wreck/rubble pile (what a destroyed structure settles into).",
+     "desc": "Generic wreck or rubble pile, which is what a destroyed structure settles into.",
      "media": "media/prop_rubble.gif",
      "tags": [
       "scenery",
@@ -5991,14 +6310,14 @@
     {
      "key": "prop_shed",
      "name": "SHED",
-     "desc": "Small outbuilding / tractor shelter -- mono-pitch roof (reads distinct from the peaked dwellings).",
+     "desc": "Small outbuilding or tractor shelter, with a mono-pitch roof so it reads differently from the peaked dwellings.",
      "media": "media/prop_shed_sheet.png",
      "tags": [
       "44 hp",
       "wood",
       "pancakes",
       "3u hull",
-      "4u tall",
+      "3u tall",
       "4 rolls shown"
      ]
     },
@@ -6012,26 +6331,26 @@
       "wood",
       "pancakes",
       "4u hull",
-      "6u tall"
+      "5u tall"
      ]
     },
     {
      "key": "prop_silos",
      "name": "SILOS",
-     "desc": "Grain silos -- clustered cylindrical tanks.",
+     "desc": "Grain silos: a cluster of cylindrical tanks.",
      "media": "media/prop_silos.gif",
      "tags": [
       "80 hp",
       "concrete",
       "topples",
       "7u hull",
-      "20u tall"
+      "22u tall"
      ]
     },
     {
      "key": "prop_stilt_hut",
      "name": "STILT HUT",
-     "desc": "Wetland stilt hut -- thatched box lifted clear of the water on posts, with a ladder. Regional dwelling for wetland/coast/tropical.",
+     "desc": "Wetland stilt hut: a thatched box lifted clear of the water on posts, with a ladder. A regional dwelling for wetland, coast and tropical country.",
      "media": "media/prop_stilt_hut_sheet.png",
      "tags": [
       "52 hp",
@@ -6045,7 +6364,7 @@
     {
      "key": "prop_tractor",
      "name": "TRACTOR",
-     "desc": "Farm tractor -- big rear wheels, boxy cab, exhaust stack. Metal debris when destroyed.",
+     "desc": "Farm tractor: big round rear wheels on chevron-lugged tyres with dished rims, ribbed front wheels, a slatted grille and stripe, suitcase weights, a glass cab with seat, wheel, mirrors and an amber beacon, an exhaust and pre-cleaner, and a three-point hitch. It leaves metal debris when destroyed.",
      "media": "media/prop_tractor_sheet.png",
      "tags": [
       "40 hp",
@@ -6059,19 +6378,19 @@
     {
      "key": "prop_water_well",
      "name": "WATER WELL",
-     "desc": "Stone water well w/ roof.",
+     "desc": "Stone water well: a coursed round wall and cope, posts and braces, a windlass drum with its crank, a rope and a hooped bucket, and a shingled roof.",
      "media": "media/prop_water_well.gif",
      "tags": [
       "14 hp",
       "wood",
       "shreds",
-      "9u tall"
+      "3u tall"
      ]
     },
     {
      "key": "prop_watermill",
      "name": "WATERMILL",
-     "desc": "Watermill -- stone mill house with a big undershot wheel on its flank. Belongs on a river bank.",
+     "desc": "Watermill: a stone mill house with a big undershot wheel on its flank. It belongs on a river bank.",
      "media": "media/prop_watermill.gif",
      "tags": [
       "96 hp",
@@ -6084,20 +6403,20 @@
     {
      "key": "prop_watertower",
      "name": "WATERTOWER",
-     "desc": "Water tower -- tank on legs.",
+     "desc": "Water tower: a tank on legs.",
      "media": "media/prop_watertower.gif",
      "tags": [
       "70 hp",
       "metal",
       "topples",
       "6u hull",
-      "21u tall"
+      "20u tall"
      ]
     },
     {
      "key": "prop_windmill",
      "name": "WINDMILL",
-     "desc": "Old farm windmill -- wooden tower + spinning sail blades.",
+     "desc": "Old farm windmill: a wooden tower with spinning sail blades.",
      "media": "media/prop_windmill.gif",
      "tags": [
       "70 hp",
@@ -6110,7 +6429,7 @@
     {
      "key": "prop_windturbine",
      "name": "WINDTURBINE",
-     "desc": "Modern wind turbine -- white tower + 3-blade rotor.",
+     "desc": "Modern wind turbine: a white tower with a 3-blade rotor.",
      "media": "media/prop_windturbine.gif",
      "tags": [
       "60 hp",
@@ -6128,7 +6447,7 @@
     {
      "key": "prop_ammo_crate",
      "name": "AMMO CRATE",
-     "desc": "AMMO RESUPPLY POINT -- a wooden pallet stacked two tiers high with olive ammo cans (lids, latches, handles), two long green rifle-ammo crates on top with yellow stencil bands and rope handles, a ratchet strap, and a pole with a bright green marker panel. Where a soldier on foot refills (stand at it); shown as a green R on the minimap.",
+     "desc": "Ammo resupply point: a wooden pallet stacked two tiers high with olive ammo cans (lids, latches, handles), two long green rifle-ammo crates on top with yellow stencil bands and rope handles, a ratchet strap, and a pole with a bright green marker panel. A soldier on foot refills here by standing at it, and it shows as a green R on the minimap.",
      "media": "media/prop_ammo_crate.png",
      "tags": [
       "scenery",
@@ -6138,7 +6457,7 @@
     {
      "key": "prop_apartment_walkup",
      "name": "APARTMENT WALKUP",
-     "desc": "Three-storey walk-up -- brick, stacked balconies down the front, an entrance stair.",
+     "desc": "Three-storey walk-up: coursed brick, framed windows, a stack of railed balconies, an entrance with a canopy and hand rails, and a parapet roof with a tank and stacks.",
      "media": "media/prop_apartment_walkup_sheet.png",
      "tags": [
       "118 hp",
@@ -6152,19 +6471,19 @@
     {
      "key": "prop_bollard_row",
      "name": "BOLLARD ROW",
-     "desc": "Bollard row -- five short steel bollards with orange reflective caps, linked by a chain.",
+     "desc": "Bollard row: five short steel bollards with orange reflective caps, linked by a chain.",
      "media": "media/prop_bollard_row.png",
      "tags": [
       "18 hp",
       "metal",
       "shreds",
-      "2u tall"
+      "1u tall"
      ]
     },
     {
      "key": "prop_boulder",
      "name": "BOULDER",
-     "desc": "Glacial erratic -- a car-sized rounded granite boulder (3.3 u tall), speckled grain, lichen on the crown, moss on the shaded side, a crack across it, sunk in its own spalled stones; temperate and cold country. Rolls when a blast dislodges it.",
+     "desc": "Glacial erratic: a car-sized rounded granite boulder (3.3 u tall) with speckled grain, lichen on the crown, moss on the shaded side and a crack across it, sunk among its own spalled stones. Found in temperate and cold country. It rolls when a blast dislodges it.",
      "media": "media/prop_boulder.png",
      "tags": [
       "rolls when hit",
@@ -6175,7 +6494,7 @@
     {
      "key": "prop_boulder2",
      "name": "BOULDER2",
-     "desc": "Fractured block -- an angular gneiss boulder (3.7 u), flat fracture faces paler than its weathered skin, banded foliation, two joints and the wedge that split off lying at its foot. Rolls when dislodged.",
+     "desc": "Fractured block: an angular gneiss boulder (3.7 u) whose flat fracture faces are paler than its weathered skin, with banded foliation, two joints, and the wedge that split off lying at its foot. It rolls when dislodged.",
      "media": "media/prop_boulder2.png",
      "tags": [
       "rolls when hit",
@@ -6186,7 +6505,7 @@
     {
      "key": "prop_boulder3",
      "name": "BOULDER3",
-     "desc": "Sandstone slabs -- four flat beds of banded ochre sandstone (3.1 u, 8 u long), weathered back at different rates, dark desert varnish streaking down the faces; dry country. Rolls when dislodged.",
+     "desc": "Sandstone slabs: four flat beds of banded ochre sandstone (3.1 u, 8 u long), weathered back at different rates, with dark desert varnish streaking down the faces. Found in dry country. It rolls when dislodged.",
      "media": "media/prop_boulder3.png",
      "tags": [
       "rolls when hit",
@@ -6197,7 +6516,7 @@
     {
      "key": "prop_boulder4",
      "name": "BOULDER4",
-     "desc": "Granite tor -- a house-sized outcrop (9.6 u) of rounded corestones stacked on a bedrock base, the joints between them shadowed; rare. Rolls when dislodged.",
+     "desc": "Granite tor: a house-sized outcrop (9.6 u) of rounded corestones stacked on a bedrock base, with the joints between them in shadow. It is rare, and it rolls when dislodged.",
      "media": "media/prop_boulder4.png",
      "tags": [
       "rolls when hit",
@@ -6208,7 +6527,7 @@
     {
      "key": "prop_boulder5",
      "name": "BOULDER5",
-     "desc": "Half-buried stone -- a waist-high weathered dome (1.6 u) mostly under the ground, soil heaped round its foot. Rolls when dislodged.",
+     "desc": "Half-buried stone: a waist-high weathered dome (1.6 u), mostly under the ground, with soil heaped round its foot. It rolls when dislodged.",
      "media": "media/prop_boulder5.png",
      "tags": [
       "rolls when hit",
@@ -6219,7 +6538,7 @@
     {
      "key": "prop_boulder6",
      "name": "BOULDER6",
-     "desc": "Columnar basalt -- a house-sized outcrop (6.7 u) of dark hexagonal columns at different heights, dark joints between them, rusty weathered tops, one broken off low. Rolls when dislodged.",
+     "desc": "Columnar basalt: a house-sized outcrop (6.7 u) of dark hexagonal columns at different heights, with dark joints between them, rusty weathered tops, and one column broken off low. It rolls when dislodged.",
      "media": "media/prop_boulder6.png",
      "tags": [
       "rolls when hit",
@@ -6230,7 +6549,7 @@
     {
      "key": "prop_boulder7",
      "name": "BOULDER7",
-     "desc": "Snow-capped boulder -- an upstanding angular granite block (3.4 u) with snow lying on its flat top and shoulders, a second stone leaning on it; cold and alpine country. Rolls when dislodged.",
+     "desc": "Snow-capped boulder: an upstanding angular granite block (3.4 u) with snow lying on its flat top and shoulders, and a second stone leaning on it. Found in cold and alpine country. It rolls when dislodged.",
      "media": "media/prop_boulder7.png",
      "tags": [
       "rolls when hit",
@@ -6241,7 +6560,7 @@
     {
      "key": "prop_box_truck",
      "name": "BOX TRUCK",
-     "desc": "Box truck -- rigid delivery lorry, cab and box body on one six-wheel frame.",
+     "desc": "Box truck: a rigid delivery lorry, with the cab and box body on one six-wheel frame.",
      "media": "media/prop_box_truck_sheet.png",
      "tags": [
       "46 hp",
@@ -6255,7 +6574,7 @@
     {
      "key": "prop_bus",
      "name": "BUS",
-     "desc": "Single-deck bus -- long, flat-sided, brightly painted so it shows from the air.",
+     "desc": "Single-deck bus: long and flat-sided, and brightly painted so it shows from the air.",
      "media": "media/prop_bus_sheet.png",
      "tags": [
       "54 hp",
@@ -6269,19 +6588,19 @@
     {
      "key": "prop_bus_stop",
      "name": "BUS STOP",
-     "desc": "Bus stop -- glass shelter with a bench and a pole flying a blue bus-stop flag. Topples.",
+     "desc": "Bus stop: a glass shelter with a bench and a pole flying a blue bus-stop flag. It topples.",
      "media": "media/prop_bus_stop.png",
      "tags": [
       "14 hp",
       "wood",
       "shreds",
-      "6u tall"
+      "3u tall"
      ]
     },
     {
      "key": "prop_cactus",
      "name": "CACTUS",
-     "desc": "Saguaro cactus -- fluted, spined column with two elbowed arms and white blossoms on top.",
+     "desc": "Saguaro cactus: a fluted, spined column with two elbowed arms and white blossoms on top.",
      "media": "media/prop_cactus.png",
      "tags": [
       "12 hp",
@@ -6294,7 +6613,7 @@
     {
      "key": "prop_combine",
      "name": "COMBINE",
-     "desc": "Combine harvester -- tall glass cab, grain tank, side unloading auger, wide cutting header.",
+     "desc": "Combine harvester: a tall glass cab, a grain tank, a side unloading auger and a wide cutting header.",
      "media": "media/prop_combine_sheet.png",
      "tags": [
       "44 hp",
@@ -6308,19 +6627,19 @@
     {
      "key": "prop_crash_barrier",
      "name": "CRASH BARRIER",
-     "desc": "Crash barrier -- a run of steel Armco along a highway shoulder.",
+     "desc": "Crash barrier: a run of steel Armco along a highway shoulder.",
      "media": "media/prop_crash_barrier.png",
      "tags": [
       "15 hp",
       "metal",
       "shreds",
-      "1u tall"
+      "0u tall"
      ]
     },
     {
      "key": "prop_diner",
      "name": "DINER",
-     "desc": "Roadside diner -- long low glazed box, barrel roof, stripe down the flank, sign on a pole.",
+     "desc": "Roadside diner: a long, low glazed box with a barrel roof, a stripe down the flank and a sign on a pole.",
      "media": "media/prop_diner_sheet.png",
      "tags": [
       "70 hp",
@@ -6334,7 +6653,7 @@
     {
      "key": "prop_dock_piling",
      "name": "DOCK PILING",
-     "desc": "Dock pilings -- three or four weathered timber posts tied with cross-beams. Topples.",
+     "desc": "Dock pilings: three or four weathered timber posts tied with cross-beams. They topple.",
      "media": "media/prop_dock_piling.png",
      "tags": [
       "14 hp",
@@ -6346,7 +6665,7 @@
     {
      "key": "prop_driftwood",
      "name": "DRIFTWOOD",
-     "desc": "Driftwood -- sun-greyed log on the sand with a snapped root fork.",
+     "desc": "Driftwood: a sun-greyed log on the sand with a snapped root fork.",
      "media": "media/prop_driftwood_sheet.png",
      "tags": [
       "14 hp",
@@ -6359,7 +6678,7 @@
     {
      "key": "prop_dump_truck",
      "name": "DUMP TRUCK",
-     "desc": "Dump truck -- construction tipper with its skip raised.",
+     "desc": "Dump truck: a construction tipper with its skip raised.",
      "media": "media/prop_dump_truck_sheet.png",
      "tags": [
       "50 hp",
@@ -6373,57 +6692,69 @@
     {
      "key": "prop_dumpster",
      "name": "DUMPSTER",
-     "desc": "Dumpster -- green steel waste bin with sloped sides, two lids and casters.",
+     "desc": "Dumpster: a green steel waste bin with sloped sides, two lids and casters.",
      "media": "media/prop_dumpster.png",
      "tags": [
       "18 hp",
       "metal",
       "shreds",
-      "3u tall"
+      "1u tall"
      ]
     },
     {
      "key": "prop_fence_run",
      "name": "FENCE RUN",
-     "desc": "Fence run -- timber posts joined by two rails.",
+     "desc": "Fence run, post and rail: pointed weathered posts, three plank rails to a bay, a brace, and grass at the feet.",
      "media": "media/prop_fence_run.png",
      "tags": [
       "14 hp",
       "wood",
       "shreds",
-      "4u tall"
+      "1u tall"
      ]
     },
     {
      "key": "prop_fire_hydrant",
      "name": "FIRE HYDRANT",
-     "desc": "Fire hydrant -- squat red barrel with a domed cap and two side outlets.",
+     "desc": "Fire hydrant: a squat red barrel with a domed cap and two side outlets.",
      "media": "media/prop_fire_hydrant.png",
      "tags": [
       "18 hp",
       "metal",
       "shreds",
-      "5u tall"
+      "1u tall"
      ]
     },
     {
      "key": "prop_fire_station",
      "name": "FIRE STATION",
-     "desc": "Fire station -- two tall appliance bays with roller doors, a crew wing and a hose-drying tower.",
+     "desc": "Fire station: a brick appliance hall with two slatted roller doors, bollards and keep-clear hatching, a crew wing with a canopied door, and a louvred hose-drying tower with a flag.",
      "media": "media/prop_fire_station_sheet.png",
      "tags": [
       "126 hp",
       "concrete",
       "pancakes",
       "7u hull",
-      "13u tall",
+      "14u tall",
       "4 rolls shown"
+     ]
+    },
+    {
+     "key": "prop_flagpole",
+     "name": "FLAGPOLE",
+     "desc": "Flag on its pole, 8 u: the League's blue field with a white bar and a gold star, a gold finial, and a whitewashed stone foot.",
+     "media": "media/prop_flagpole.png",
+     "tags": [
+      "8 hp",
+      "metal",
+      "shreds",
+      "8u tall"
      ]
     },
     {
      "key": "prop_freight_car",
      "name": "FREIGHT CAR",
-     "desc": "Freight wagon -- covered boxcar, repeated down a train.",
+     "desc": "Freight wagon: a covered boxcar, repeated down a train.",
      "media": "media/prop_freight_car_sheet.png",
      "tags": [
       "48 hp",
@@ -6437,21 +6768,21 @@
     {
      "key": "prop_frozen_snag",
      "name": "FROZEN SNAG",
-     "desc": "Frozen snag -- dead wind-stripped trunk glazed with rime ice.",
+     "desc": "Frozen snag: a dead, staved trunk stripped to grey, with limbs left on the lee side, rime feathers into the wind, and snow on the limbs.",
      "media": "media/prop_frozen_snag_sheet.png",
      "tags": [
       "26 hp",
       "wood",
       "topples",
       "1u hull",
-      "8u tall",
+      "9u tall",
       "4 rolls shown"
      ]
     },
     {
      "key": "prop_gas_station",
      "name": "GAS STATION",
-     "desc": "Fuel station -- flat canopy on four columns over the pumps, glazed kiosk beside.",
+     "desc": "Fuel station: a banded canopy with lamp panels on clad columns over two islands of dispensers, a kiosk with a mullioned front and a lettered fascia, and the price totem.",
      "media": "media/prop_gas_station_sheet.png",
      "tags": [
       "64 hp",
@@ -6465,31 +6796,31 @@
     {
      "key": "prop_genset",
      "name": "GENSET",
-     "desc": "Diesel generator -- boxy enclosure on a skid with a radiator end, exhaust stack and panel.",
+     "desc": "Diesel generator: a boxy enclosure on a skid with a radiator end, an exhaust stack and a panel.",
      "media": "media/prop_genset.png",
      "tags": [
       "18 hp",
       "metal",
       "shreds",
-      "8u tall"
+      "3u tall"
      ]
     },
     {
      "key": "prop_grain_cart",
      "name": "GRAIN CART",
-     "desc": "Grain cart -- slatted wooden wagon heaped with grain, two iron-rimmed wheels.",
+     "desc": "Grain cart: a staked plank wagon heaped with grain and a sack, with two spoked iron-tyred wheels, shafts and a prop leg.",
      "media": "media/prop_grain_cart.png",
      "tags": [
       "14 hp",
       "wood",
       "shreds",
-      "4u tall"
+      "3u tall"
      ]
     },
     {
      "key": "prop_hatchback",
      "name": "HATCHBACK",
-     "desc": "Hatchback -- small car, shorter than the saloon, roof carried right back to the tail.",
+     "desc": "Hatchback: a small car, shorter than the saloon, with the roof carried right back to the tail.",
      "media": "media/prop_hatchback_sheet.png",
      "tags": [
       "26 hp",
@@ -6503,31 +6834,31 @@
     {
      "key": "prop_hay_wagon",
      "name": "HAY WAGON",
-     "desc": "Hay wagon -- four-wheel flatbed piled high with bales.",
+     "desc": "Hay wagon: spoked iron-tyred wheels (a smaller pair under a turntable), a reach pole, a tongue and swingle bar, a plank bed with stakes and hay ladders, and three crossing courses of string-tied small square bales.",
      "media": "media/prop_hay_wagon.png",
      "tags": [
       "14 hp",
       "wood",
       "shreds",
-      "5u tall"
+      "2u tall"
      ]
     },
     {
      "key": "prop_hopper",
      "name": "HOPPER",
-     "desc": "Material hopper -- inverted-cone bin on four splayed legs with a chute. Topples.",
+     "desc": "Material hopper: an inverted-cone bin on four splayed legs with a chute. It topples.",
      "media": "media/prop_hopper.png",
      "tags": [
       "18 hp",
       "metal",
       "shreds",
-      "13u tall"
+      "14u tall"
      ]
     },
     {
      "key": "prop_ice_floe",
      "name": "ICE FLOE",
-     "desc": "Ice floe -- flat pale pan of sea ice, bevelled rim + meltwater cracks.",
+     "desc": "Ice floe: a flat, pale pan of sea ice with a bevelled rim and meltwater cracks.",
      "media": "media/prop_ice_floe_sheet.png",
      "tags": [
       "22 hp",
@@ -6540,20 +6871,20 @@
     {
      "key": "prop_lamppost",
      "name": "LAMPPOST",
-     "desc": "Street lamp -- slim tapered pole, curved arm, warm glowing lamp head. Topples.",
+     "desc": "Street lamp: a slim tapered pole, a curved arm and a warm glowing lamp head. It topples.",
      "media": "media/prop_lamppost.png",
      "tags": [
       "12 hp",
       "metal",
       "topples",
       "1u hull",
-      "11u tall"
+      "10u tall"
      ]
     },
     {
      "key": "prop_locomotive",
      "name": "LOCOMOTIVE",
-     "desc": "Diesel locomotive -- long, heavy and cab-ended; heads a freight train.",
+     "desc": "Diesel locomotive: long, heavy and cab-ended. It heads a freight train.",
      "media": "media/prop_locomotive_sheet.png",
      "tags": [
       "88 hp",
@@ -6565,21 +6896,31 @@
      ]
     },
     {
+     "key": "prop_mine",
+     "name": "MINE",
+     "desc": "",
+     "media": "media/prop_mine.png",
+     "tags": [
+      "scenery",
+      "0u tall"
+     ]
+    },
+    {
      "key": "prop_mooring_buoy",
      "name": "MOORING BUOY",
-     "desc": "Mooring buoy -- round red float with a white band and a mooring ring, resting ashore.",
+     "desc": "Mooring buoy: a round red float with a white band and a mooring ring, resting ashore.",
      "media": "media/prop_mooring_buoy.png",
      "tags": [
       "18 hp",
       "metal",
       "shreds",
-      "8u tall"
+      "4u tall"
      ]
     },
     {
      "key": "prop_motel",
      "name": "MOTEL",
-     "desc": "Motel -- one storey, a long line of identical rooms behind a walkway, office at one end.",
+     "desc": "Motel: one storey, a long line of identical rooms behind a walkway, and an office at one end.",
      "media": "media/prop_motel_sheet.png",
      "tags": [
       "96 hp",
@@ -6593,20 +6934,44 @@
     {
      "key": "prop_news_box",
      "name": "NEWS BOX",
-     "desc": "News box -- coin-op newspaper box on stubby legs with a sloped window.",
+     "desc": "News box: a coin-op newspaper box on stubby legs with a sloped window.",
      "media": "media/prop_news_box.png",
      "tags": [
       "14 hp",
       "wood",
       "shreds",
-      "4u tall"
+      "1u tall"
+     ]
+    },
+    {
+     "key": "prop_pad_light",
+     "name": "PAD LIGHT",
+     "desc": "Landing-pad edge light: a short post with an amber glass head that glows. Eight of them ring a FARP's pad.",
+     "media": "media/prop_pad_light.png",
+     "tags": [
+      "8 hp",
+      "metal",
+      "shreds",
+      "0u tall"
      ]
     },
     {
      "key": "prop_park_bench",
      "name": "PARK BENCH",
-     "desc": "Park bench -- slatted wooden seat and back on cast-iron end frames.",
+     "desc": "Park bench: a slatted wooden seat and back on cast-iron end frames.",
      "media": "media/prop_park_bench.png",
+     "tags": [
+      "14 hp",
+      "wood",
+      "shreds",
+      "1u tall"
+     ]
+    },
+    {
+     "key": "prop_phone_booth",
+     "name": "PHONE BOOTH",
+     "desc": "Phone booth: a tall red-framed glass box with a peaked cap. It topples.",
+     "media": "media/prop_phone_booth.png",
      "tags": [
       "14 hp",
       "wood",
@@ -6615,21 +6980,9 @@
      ]
     },
     {
-     "key": "prop_phone_booth",
-     "name": "PHONE BOOTH",
-     "desc": "Phone booth -- tall red-framed glass box with a peaked cap. Topples.",
-     "media": "media/prop_phone_booth.png",
-     "tags": [
-      "14 hp",
-      "wood",
-      "shreds",
-      "9u tall"
-     ]
-    },
-    {
      "key": "prop_pipe_rack",
      "name": "PIPE RACK",
-     "desc": "Pipe rack -- two steel A-frames carrying a bundle of insulated process pipes.",
+     "desc": "Pipe rack: two steel A-frames carrying a bundle of insulated process pipes.",
      "media": "media/prop_pipe_rack.png",
      "tags": [
       "18 hp",
@@ -6641,7 +6994,7 @@
     {
      "key": "prop_pressure_ridge",
      "name": "PRESSURE RIDGE",
-     "desc": "Pressure ridge -- broken wall of ice thrown up where floes collide.",
+     "desc": "Pressure ridge: a broken wall of ice thrown up where floes collide.",
      "media": "media/prop_pressure_ridge_sheet.png",
      "tags": [
       "22 hp",
@@ -6654,7 +7007,7 @@
     {
      "key": "prop_rail_signal",
      "name": "RAIL SIGNAL",
-     "desc": "Rail signal -- tall thin colour-light signal beside the track.",
+     "desc": "Rail signal: a tall, thin colour-light signal beside the track.",
      "media": "media/prop_rail_signal.png",
      "tags": [
       "18 hp",
@@ -6667,7 +7020,7 @@
     {
      "key": "prop_rail_track",
      "name": "RAIL TRACK",
-     "desc": "Rail track section -- sleepers and twin rails on ballast. Cut it to break a supply line.",
+     "desc": "Rail track section: sleepers and twin rails on ballast. Cut it to break a supply line.",
      "media": "media/prop_rail_track.png",
      "tags": [
       "22 hp",
@@ -6680,7 +7033,7 @@
     {
      "key": "prop_research_hut",
      "name": "RESEARCH HUT",
-     "desc": "Polar research hut -- red prefab on stilts, met mast + fuel drum.",
+     "desc": "Polar research hut: a red prefab on stilts, with a weather mast and a fuel drum.",
      "media": "media/prop_research_hut.png",
      "tags": [
       "62 hp",
@@ -6693,21 +7046,21 @@
     {
      "key": "prop_road_sign",
      "name": "ROAD SIGN",
-     "desc": "Road sign -- roadside direction sign on posts.",
+     "desc": "Road sign: a direction sign on breakaway posts, with a white border, a route shield, two destinations with distances, and an arrow.",
      "media": "media/prop_road_sign_sheet.png",
      "tags": [
       "13 hp",
       "metal",
       "shreds",
       "1u hull",
-      "7u tall",
+      "3u tall",
       "4 rolls shown"
      ]
     },
     {
      "key": "prop_rock_cluster",
      "name": "ROCK CLUSTER",
-     "desc": "Field stones -- eight rounded stones, the biggest knee-high to a soldier (0.8 u), each sunk in the ground, lichen and moss.",
+     "desc": "Field stones: eight rounded stones, the biggest knee-high to a soldier (0.8 u), each sunk in the ground, with lichen and moss.",
      "media": "media/prop_rock_cluster_sheet.png",
      "tags": [
       "16 hp",
@@ -6718,9 +7071,21 @@
      ]
     },
     {
+     "key": "prop_sandbag_wall",
+     "name": "SANDBAG WALL",
+     "desc": "Sandbag wall, 6 u long and 1.2 high: three courses of bags in stretcher bond, each course set back. It makes a depot's or an outpost's perimeter, and a FARP's blast walls.",
+     "media": "media/prop_sandbag_wall.png",
+     "tags": [
+      "12 hp",
+      "organic",
+      "shreds",
+      "1u tall"
+     ]
+    },
+    {
      "key": "prop_scree",
      "name": "SCREE",
-     "desc": "Scree -- a talus fan of angular fragments (1.5 u high, 7 u across) heaped highest at the back; alpine and dry slopes.",
+     "desc": "Scree: a talus fan of angular fragments (1.5 u high, 7 u across), heaped highest at the back. Found on alpine and dry slopes.",
      "media": "media/prop_scree.png",
      "tags": [
       "16 hp",
@@ -6732,7 +7097,7 @@
     {
      "key": "prop_semi_truck",
      "name": "SEMI TRUCK",
-     "desc": "Semi truck -- eighteen-wheeler: tractor unit and a long box trailer.",
+     "desc": "Semi truck: an eighteen-wheeler, with a tractor unit and a long box trailer.",
      "media": "media/prop_semi_truck_sheet.png",
      "tags": [
       "62 hp",
@@ -6746,20 +7111,20 @@
     {
      "key": "prop_snow_drift",
      "name": "SNOW DRIFT",
-     "desc": "Snow drift (sastruga) -- wind-carved crescent, scoured face + soft lee.",
+     "desc": "Snow drift (sastruga): a wind-carved crescent with a scoured face and a soft lee.",
      "media": "media/prop_snow_drift_sheet.png",
      "tags": [
       "6 hp",
       "snow",
       "shreds",
-      "2u tall",
+      "1u tall",
       "4 rolls shown"
      ]
     },
     {
      "key": "prop_spool_rack",
      "name": "SPOOL RACK",
-     "desc": "Cable spool rack -- low steel frame holding three big wooden cable drums.",
+     "desc": "Cable spool rack: a low steel frame holding three big wooden cable drums.",
      "media": "media/prop_spool_rack.png",
      "tags": [
       "18 hp",
@@ -6771,19 +7136,19 @@
     {
      "key": "prop_street_planter",
      "name": "STREET PLANTER",
-     "desc": "Street planter -- stone-rimmed raised bed with a small leafy shrub.",
+     "desc": "Street planter: a stone-rimmed raised bed with a small leafy shrub.",
      "media": "media/prop_street_planter.png",
      "tags": [
       "18 hp",
       "metal",
       "shreds",
-      "3u tall"
+      "1u tall"
      ]
     },
     {
      "key": "prop_tank_car",
      "name": "TANK CAR",
-     "desc": "Rail tank wagon -- a round barrel on a frame.",
+     "desc": "Rail tank wagon: a round barrel on a frame.",
      "media": "media/prop_tank_car.png",
      "tags": [
       "44 hp",
@@ -6796,7 +7161,7 @@
     {
      "key": "prop_tanker_truck",
      "name": "TANKER TRUCK",
-     "desc": "Fuel tanker truck -- semi running gear under a cylindrical tank.",
+     "desc": "Fuel tanker truck: semi running gear under a cylindrical tank.",
      "media": "media/prop_tanker_truck_sheet.png",
      "tags": [
       "52 hp",
@@ -6808,9 +7173,21 @@
      ]
     },
     {
+     "key": "prop_tent",
+     "name": "TENT",
+     "desc": "Military ridge tent, 6 x 4.4 u: olive canvas walls and a roof stepped up to the ridge line, end poles, guy lines pegged out, the door open with its flap tied back, and a stove pipe through the roof. It stands behind a FARP's pad, in a depot or at an outpost.",
+     "media": "media/prop_tent.png",
+     "tags": [
+      "12 hp",
+      "organic",
+      "shreds",
+      "3u tall"
+     ]
+    },
+    {
      "key": "prop_trafficlight",
      "name": "TRAFFICLIGHT",
-     "desc": "Traffic signal -- pole and mast arm with a red/amber/green head. Topples.",
+     "desc": "Traffic signal: a pole and mast arm with a red, amber and green head. It topples.",
      "media": "media/prop_trafficlight.png",
      "tags": [
       "14 hp",
@@ -6823,7 +7200,7 @@
     {
      "key": "prop_transformer",
      "name": "TRANSFORMER",
-     "desc": "Transformer -- oil-filled case with cooling fins and three ceramic bushings, on a pad.",
+     "desc": "Transformer: a tank on skids with radiator banks, the round conservator on brackets, ribbed high- and low-voltage bushings and a control cabinet, all on a kerbed pad.",
      "media": "media/prop_transformer.png",
      "tags": [
       "18 hp",
@@ -6835,7 +7212,7 @@
     {
      "key": "prop_valve_cluster",
      "name": "VALVE CLUSTER",
-     "desc": "Valve cluster -- header pipe with three risers, each topped by a red hand-wheel.",
+     "desc": "Valve cluster: a round header with bolted flanges on supports, three gate valves with yoke and stem under red spoked hand-wheels, and a gauge.",
      "media": "media/prop_valve_cluster.png",
      "tags": [
       "18 hp",
@@ -6847,7 +7224,7 @@
     {
      "key": "prop_van",
      "name": "VAN",
-     "desc": "Panel van -- courier's box on a car chassis.",
+     "desc": "Panel van: a courier's box on a car chassis.",
      "media": "media/prop_van_sheet.png",
      "tags": [
       "34 hp",
@@ -6861,13 +7238,75 @@
     {
      "key": "prop_water_trough",
      "name": "WATER TROUGH",
-     "desc": "Water trough -- long low plank tank of still water on stub legs.",
+     "desc": "Water trough: wide planks with their seams, corner posts, three iron straps and a capping rail, set on sleepers and stones. It has wet walls, an algae line, ripples, a float-valve box and a feed pipe.",
      "media": "media/prop_water_trough.png",
      "tags": [
       "14 hp",
       "wood",
       "shreds",
-      "3u tall"
+      "0u tall"
+     ]
+    },
+    {
+     "key": "prop_windsock",
+     "name": "WINDSOCK",
+     "desc": "Windsock: a 6 u white mast on a braced footing, the swivel ring, an orange-and-white banded sock streaming out, and a red obstruction light on top. It stands beside a helicopter pad.",
+     "media": "media/prop_windsock.png",
+     "tags": [
+      "8 hp",
+      "metal",
+      "shreds",
+      "6u tall"
+     ]
+    },
+    {
+     "key": "rail_boxcar",
+     "name": "RAIL BOXCAR",
+     "desc": "Freight boxcar: the world's boxcar in freight-car brown, with a sliding door and corner ladders.",
+     "media": "media/rail_boxcar.png",
+     "tags": [
+      "scenery",
+      "5u tall"
+     ]
+    },
+    {
+     "key": "rail_civ_loco",
+     "name": "RAIL CIV LOCO",
+     "desc": "Civilian diesel: the red road-switcher the parked trains stand with, on turning wheels. There is one at each end of the local train (push-pull), and killing either one stops the train.",
+     "media": "media/rail_civ_loco.png",
+     "tags": [
+      "scenery",
+      "6u tall"
+     ]
+    },
+    {
+     "key": "rail_coach",
+     "name": "RAIL COACH",
+     "desc": "Passenger coach: cream over a green skirt with a gold line, a row of windows, doors and grab rails at both ends, gangway bellows, and a rounded roof with vents. You can ride on its roof.",
+     "media": "media/rail_coach.png",
+     "tags": [
+      "scenery",
+      "5u tall"
+     ]
+    },
+    {
+     "key": "rail_hopper",
+     "name": "RAIL HOPPER",
+     "desc": "Hopper wagon: a ribbed open-top wagon heaped with gravel, with its chutes and outlet gates underneath.",
+     "media": "media/rail_hopper.png",
+     "tags": [
+      "scenery",
+      "5u tall"
+     ]
+    },
+    {
+     "key": "rail_tanker",
+     "name": "RAIL TANKER",
+     "desc": "Chemical tank wagon: a white barrel with dished heads, a dome and a railed platform, and side ladders.",
+     "media": "media/rail_tanker.png",
+     "tags": [
+      "scenery",
+      "5u tall"
      ]
     }
    ]
@@ -6878,7 +7317,7 @@
     {
      "key": "enemy_soldier",
      "name": "INFANTRY",
-     "desc": "Enemy RIFLEMAN -- olive-and-green uniform in camouflage blotches, a rounder flared helmet with cover, band, NVG bracket and counterweight, a scarf, a green plate carrier with magazine pouches and a red tab, radio, belt kit, knee pads, black boots; an AK-style rifle with wood furniture and the curved magazine, held in both hands.",
+     "desc": "Enemy rifleman: an olive-and-green uniform in camouflage blotches, a rounder flared helmet with a cover, band, NVG bracket and counterweight, a scarf, a green plate carrier with magazine pouches and a red tab, a radio, belt kit, knee pads and black boots. The AK-style rifle, with wood furniture and the curved magazine, is held in both hands.",
      "media": "media/enemy_soldier.png",
      "tags": [
       "scenery",
@@ -6888,7 +7327,7 @@
     {
      "key": "enemy_soldier_at",
      "name": "AT TEAM",
-     "desc": "Enemy AT GUNNER -- the rifleman's kit with an RPG-7 on the right shoulder (olive tube, wood heat guards, venturi, optic, the bulbous PG-7 warhead with its fins) and a rocket bag with two spare rounds.",
+     "desc": "Enemy anti-tank (AT) gunner: the rifleman's kit with an RPG-7 on the right shoulder (olive tube, wood heat guards, venturi, optic, and the bulbous PG-7 warhead with its fins), plus a rocket bag with two spare rounds.",
      "media": "media/enemy_soldier_at.png",
      "tags": [
       "scenery",
@@ -6898,7 +7337,7 @@
     {
      "key": "enemy_soldier_mg",
      "name": "MACHINE GUNNER",
-     "desc": "Enemy MACHINE GUNNER -- the rifleman's kit with a PKM-style gun (skeleton stock, long fluted barrel, carrying handle, the green ammunition box feeding a brass belt, folded bipod) and an ammunition pack.",
+     "desc": "Enemy machine gunner: the rifleman's kit with a PKM-style gun (skeleton stock, long fluted barrel, carrying handle, the green ammunition box feeding a brass belt, folded bipod) and an ammunition pack.",
      "media": "media/enemy_soldier_mg.png",
      "tags": [
       "scenery",
@@ -6908,7 +7347,7 @@
     {
      "key": "person",
      "name": "PERSON",
-     "desc": "A civilian (shoes, belt, collar, hands, a face), about 2.1 units tall -- 40 looks (colours, build, hair or a hat, sleeves, trousers/shorts/skirt) x 3 walking poses (game/people.py): the little people on the streets, yards and roadsides.",
+     "desc": "A civilian, about 2.1 units tall, with shoes, belt, collar, hands and a face. There are 40 looks (colours, build, hair or a hat, sleeves, and trousers, shorts or a skirt), each in 3 walking poses (game/people.py). These are the little people on the streets, yards and roadsides.",
      "media": "media/person.png",
      "tags": [
       "scenery",
@@ -6918,7 +7357,7 @@
     {
      "key": "soldier",
      "name": "RIFLEMAN",
-     "desc": "Friendly RIFLEMAN -- multicam-tan uniform in camouflage blotches, a high-cut helmet with its cover, rails, NVG mount and the goggles stowed up, ballistic glasses, a coyote plate carrier with three magazine pouches, an admin pouch and a radio with its whip, battle belt, knee pads, tan boots, gloves; an M4-style carbine with an optic, held in both hands. Walks on the native mech rig (12 stride frames) and falls over backwards when killed.",
+     "desc": "Friendly rifleman: a multicam-tan uniform in camouflage blotches, a high-cut helmet with its cover, rails, NVG mount and the goggles stowed up, ballistic glasses, a coyote plate carrier with three magazine pouches, an admin pouch and a radio with its whip, a battle belt, knee pads, tan boots and gloves. The M4-style carbine with an optic is held in both hands. The soldier walks on the native mech rig (12 stride frames) and falls over backwards when killed.",
      "media": "media/soldier.png",
      "tags": [
       "scenery",
@@ -6928,7 +7367,7 @@
     {
      "key": "soldier_at",
      "name": "AT GUNNER",
-     "desc": "Friendly AT GUNNER -- the rifleman's kit with a recoilless rifle on the right shoulder (drab tube, venturi, sight, shoulder pad) and two spare rounds standing in his pack.",
+     "desc": "Friendly anti-tank (AT) gunner: the rifleman's kit with a recoilless rifle on the right shoulder (drab tube, venturi, sight, shoulder pad), and two spare rounds standing in his pack.",
      "media": "media/soldier_at.png",
      "tags": [
       "scenery",
@@ -6938,11 +7377,86 @@
     {
      "key": "soldier_mg",
      "name": "MACHINE GUNNER",
-     "desc": "Friendly MACHINE GUNNER -- the rifleman's kit with an M249-style belt-fed gun (heat shield, soft 200-round pouch, optic, folded bipod), an ammunition pack and a spare-barrel bag on his back.",
+     "desc": "Friendly machine gunner: the rifleman's kit with an M249-style belt-fed gun (heat shield, soft 200-round pouch, optic, folded bipod), an ammunition pack, and a spare-barrel bag on his back.",
      "media": "media/soldier_mg.png",
      "tags": [
       "scenery",
       "2u tall"
+     ]
+    }
+   ]
+  },
+  {
+   "group": "pickups",
+   "cards": [
+    {
+     "key": "pickup_ammo",
+     "name": "PICKUP AMMO",
+     "desc": "Pickup, ammo cache: one tier of olive ammo cans with a rifle crate across them on a pallet, and a green marker panel on a pole. Driving or walking over it refills every magazine and adds a bonus one (`game/pickups.py`).",
+     "media": "media/pickup_ammo.png",
+     "tags": [
+      "scenery",
+      "3u tall"
+     ]
+    },
+    {
+     "key": "pickup_armour",
+     "name": "PICKUP ARMOUR",
+     "desc": "Pickup, armour plating: a stack of bolted appliqué plates on a pallet with a slab leaned against it, and a blue marker. It raises your machine's full hull by a fifth until you die.",
+     "media": "media/pickup_armour.png",
+     "tags": [
+      "scenery",
+      "3u tall"
+     ]
+    },
+    {
+     "key": "pickup_drop",
+     "name": "PICKUP DROP",
+     "desc": "",
+     "media": "media/pickup_drop.png",
+     "tags": [
+      "scenery",
+      "8u tall"
+     ]
+    },
+    {
+     "key": "pickup_flare",
+     "name": "PICKUP FLARE",
+     "desc": "Pickup, reinforcement flare: a signals case with a rack of red flare tubes, one standing lit in the ground, and a magenta marker. It calls two friendly machines, which arrive from out of sight.",
+     "media": "media/pickup_flare.png",
+     "tags": [
+      "scenery",
+      "3u tall"
+     ]
+    },
+    {
+     "key": "pickup_fuel",
+     "name": "PICKUP FUEL",
+     "desc": "Pickup, high-octane fuel: four red jerrycans with yellow bands on a pallet, and an amber marker. Found at gas stations and fuel tanks, it makes a land vehicle, boat or soldier go a quarter faster for 45 s.",
+     "media": "media/pickup_fuel.png",
+     "tags": [
+      "scenery",
+      "3u tall"
+     ]
+    },
+    {
+     "key": "pickup_kit",
+     "name": "PICKUP KIT",
+     "desc": "Pickup, field kit: white medical cases with red crosses and a rolled stretcher on a pallet, and a red marker. It puts back about a third of your hull, never past full.",
+     "media": "media/pickup_kit.png",
+     "tags": [
+      "scenery",
+      "3u tall"
+     ]
+    },
+    {
+     "key": "pickup_weapon",
+     "name": "PICKUP WEAPON",
+     "desc": "Pickup, weapon upgrade: an open hard-shell weapon case with a launcher tube in its foam, and a gold marker. It adds a weapon your machine can mount but does not carry.",
+     "media": "media/pickup_weapon.png",
+     "tags": [
+      "scenery",
+      "3u tall"
      ]
     }
    ]
@@ -7162,110 +7676,39 @@
  ],
  "numbers": {
   "facts": {
-   "models": 451,
-   "props": 122,
+   "models": 477,
+   "props": 127,
    "vehicles": 66,
    "mechs": 14,
-   "weapons": 89,
-   "enemies": 50,
+   "weapons": 104,
+   "enemies": 60,
    "missions": 26,
    "scenarios": 7,
    "biomes": 14,
    "presets": 26,
-   "engine_loc": 114164,
-   "modules": 58,
-   "checks": 1104,
-   "checks_pass": 1101,
-   "checks_secs": 8020.827410697937,
-   "checks_partial": false,
-   "lessons": 958,
-   "log_lines": 23851
+   "engine_loc": 162252,
+   "modules": 95,
+   "lessons": 1728,
+   "log_lines": 38769,
+   "checks": 1088,
+   "checks_pass": 1086,
+   "checks_secs": 7241.236816883087,
+   "checks_partial": false
   },
   "sample_checks": [
    "RWR means something",
-   "a machine knocked down does not swing its legs round in one frame",
-   "an AI tank on a hillside is drawn lying on it",
-   "enemy:infantry",
-   "fly+fire:leopard",
-   "mapgen:rivers",
-   "model:humvee",
-   "model:prop_crane",
-   "model:prop_ice_floe_v2",
-   "model:prop_tree_stump_v1",
-   "more land assets",
-   "the little people die in red and stay dead"
+   "a machine is only one other machine",
+   "aircraft vs static objects",
+   "enemy:heavy_transport_heli",
+   "fly+fire:hydrofoil",
+   "mapgen:random",
+   "model:himars",
+   "model:prop_cottage_v2",
+   "model:prop_hopper",
+   "model:prop_tractor_v3",
+   "model:viper",
+   "the minimap's range rings are one layer, under every blip"
   ],
-  "work": [
-   {
-    "sha": "cfcd561",
-    "date": "2026-10-04",
-    "subject": "the over-the-shoulder aim gate under the dev's video state: the fixture held a man in the air with his fall speed on him and its mouse loop never stopped at 1910 px (vz zeroed, the stop one mouse count); the gate now runs under the default and fullscreen/ultra/upscaled video, witnessed; log, lesson (958)"
-   },
-   {
-    "sha": "e7d8dae",
-    "date": "2026-10-04",
-    "subject": "diagnose: the over-the-shoulder aim gate says, when the round misses, what the shot reckoned from (origin against the drawn lens, the range it converged at against his, what the solution named) -- the CHASE 30 u up failure reported on 105d58c does not reproduce here (27/27, alone x2, on-foot x2)"
-   },
-   {
-    "sha": "105d58c",
-    "date": "2026-10-04",
-    "subject": "merge feature/infantry-ammo-aim-walk onto main (squad vehicles): session conflict resolved (the per-gait strides into _setup_machine), docs unioned and the branch's log references re-pointed, lessons 957; the boarding gate knows every gait; the aim fixture clears parked vehicles; one log line reworded -- WIP: 'CHASE 30 u up at 40 u' aim case fails after the merge"
-   },
-   {
-    "sha": "0f9c20b",
-    "date": "2026-10-04",
-    "subject": "the squad gets into vehicles with you: empty HMMWV / Stryker / SH-60 parked near a soldier's start, ENTER to get in and out, the squad rides hidden (ABOARD) and dies with the vehicle; four witnessed gates; log, lessons (950), OPEN row, archive"
-   },
-   {
-    "sha": "226435d",
-    "date": "2026-10-04",
-    "subject": "diagnose: the compiled-mark reference rounds as the kernel now does (the rut fix rounded the store); a log line no longer names two things that do not exist"
-   },
-   {
-    "sha": "82c0e6c",
-    "date": "2026-10-04",
-    "subject": "play as infantry: the full gate's findings -- a soldier has no cabin and walks on legs, his flash is at his rifle, the hand weapons are their own arena (the carbine out-reaches the SAW), a man is not a platform; log"
-   },
-   {
-    "sha": "f2d1b32",
-    "date": "2026-10-03",
-    "subject": "docs: play as infantry -- log, lessons (948), OPEN row, archive; site data"
-   },
-   {
-    "sha": "fd97524",
-    "date": "2026-10-03",
-    "subject": "wip: the squad's toughness rides YOUR ARMOUR"
-   },
-   {
-    "sha": "acc863a",
-    "date": "2026-10-03",
-    "subject": "wip: infantry -- rounds that cross a man hit him before the ground behind him; aim at a man's chest; squad seam; landing"
-   },
-   {
-    "sha": "8095ed5",
-    "date": "2026-10-03",
-    "subject": "wip: play as infantry -- the soldier on foot, his squad and its orders, the views, the gates (docs follow)"
-   },
-   {
-    "sha": "d23b967",
-    "date": "2026-10-03",
-    "subject": "track marks: a stamp's blend is rounded, not floored -- every stamp took at least a level off, ~14 a pass, so rock (k 0.06) rutted 0.38 as deep as dirt (k 0.40); now ~0.2, clear of the bar; the rock-colour stopgap reverted; witnessed; log, lesson (946), board"
-   },
-   {
-    "sha": "84da40e",
-    "date": "2026-10-03",
-    "subject": "the ground is not one colour again: the far-rock change gated the dry/damp swing with the rock weight, which covers every steep hillside; now only a cliff (grade 4.7..9.5) loses it -- saturation spread 0.150 from 0.116 as before; the Alps stay rock; log, lesson (945)"
-   },
-   {
-    "sha": "09425cd",
-    "date": "2026-10-03",
-    "subject": "log, lesson (944): the full parallel gate had no verdict -- a lab cleared sys.argv"
-   },
-   {
-    "sha": "d9add37",
-    "date": "2026-10-03",
-    "subject": "diagnose: the full --jobs run gives a verdict again -- the command line is read once at start (drive_lab clears sys.argv at import, so workers lost --out= and every full parallel run ended 'produced no results'); a check's leaked GRADE_LEVEL / unit shadows are put back (the ground-colour check left the grade on and the water-ring part of gpu terrain raymarch failed after it); the track fixture is seeded after its session is built; rock scuffs fainter (lift 0.97); two doc references fixed"
-   }
-  ]
+  "work": []
  }
 }

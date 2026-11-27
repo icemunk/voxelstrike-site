@@ -8,7 +8,7 @@
   "replay_air": "clip_replay_air.mp4",
   "strike": "clip_strike.mp4"
  },
- "commit": "cfcd561",
+ "commit": "",
  "facts": {
   "biomes": 14,
   "check_names": [
@@ -141,7 +141,6 @@
    "a rotor has a minimum-power speed",
    "a rotor reads as a rotor",
    "a rotor turns with every blade in its place, and blurs into a disc",
-   "a rotorcraft fights from behind terrain, and skill changes the plan",
    "a rotorcraft flies the same at any frame rate",
    "a round behind a hill is hidden, and one in front of it is drawn",
    "a round that goes past you is heard going past",
@@ -394,9 +393,6 @@
    "fly+fire:shilka",
    "fly+fire:skycrane",
    "fly+fire:smerch",
-   "fly+fire:soldier",
-   "fly+fire:soldier_at",
-   "fly+fire:soldier_mg",
    "fly+fire:spirit",
    "fly+fire:stryker",
    "fly+fire:submarine",
@@ -588,7 +584,6 @@
    "model:prop_agave_v1",
    "model:prop_agave_v2",
    "model:prop_agave_v3",
-   "model:prop_ammo_crate",
    "model:prop_apartment_walkup",
    "model:prop_apartment_walkup_v1",
    "model:prop_apartment_walkup_v2",
@@ -856,9 +851,6 @@
    "model:shilka",
    "model:skycrane",
    "model:smerch",
-   "model:soldier",
-   "model:soldier_at",
-   "model:soldier_mg",
    "model:spirit",
    "model:stealth_bomber",
    "model:stryker",
@@ -938,16 +930,7 @@
    "nothing unused is carried",
    "numba available",
    "objects sit on the ground",
-   "on foot: aimed on the zoom control, the lens comes in over the shoulder and he walks steady",
-   "on foot: ammo crates refill a soldier who stops at one, and only there",
-   "on foot: the crosshair over the shoulder is the middle of the frame and the rifle hits what it is over",
-   "on foot: the soldier walks, runs and sprints on his feet, the rifle steady",
    "one targeting system, one mark to aim with",
-   "play as infantry: W walks him, his legs move, the mouse turns him, V reaches his eyes",
-   "play as infantry: a tank round kills the soldier, one rifle round does not",
-   "play as infantry: the rifle hits what is under the crosshair",
-   "play as infantry: the soldier is in the pickers and starts on dry ground with his squad",
-   "play as infantry: the squad holds, follows, attacks and moves on your orders",
    "power lines are drawn where they read",
    "projectile launch physics",
    "railways run along their line",
@@ -991,7 +974,9 @@
    "the crosshair is on the target in EVERY view",
    "the crosshair leads a MOVING target",
    "the death replay is directed: smooth, cut on an angle, never across the line",
+   "the docs name things that exist",
    "the end of a session shows what happened before the picker, and says it",
+   "the enemies advance, and each machine has a character",
    "the enemy does not stand still, and does more than one thing",
    "the far field is made off the frame and uploads only what changed",
    "the far field over a hybrid home is the home",
@@ -1011,7 +996,6 @@
    "the governor does not spend your saved settings",
    "the governor knows when the SIM is the floor",
    "the ground is a surface the sun rakes, not a painted texture",
-   "the ground is not one colour",
    "the light matches the sky",
    "the little people die in red and stay dead",
    "the little people walk the streets",
@@ -1038,6 +1022,7 @@
    "the screens say what a weapon is for",
    "the sea is water, and the surf is on the coast",
    "the settlements are connected",
+   "the showcase page is intact",
    "the showcase shows every model",
    "the smoke is the colour of what made it",
    "the sun, the clouds, the tints and the rain are drawn by the GPU",
@@ -1114,23 +1099,23 @@
    "your rotor turns on the GPU path",
    "your tracks run and your wheels turn as you drive"
   ],
-  "checks": 1104,
+  "checks": 1088,
   "checks_partial": false,
-  "checks_pass": 1101,
-  "checks_secs": 8020.827410697937,
-  "enemies": 50,
-  "engine_loc": 114164,
-  "lessons": 958,
-  "log_lines": 23851,
+  "checks_pass": 1086,
+  "checks_secs": 7241.236816883087,
+  "enemies": 60,
+  "engine_loc": 162252,
+  "lessons": 1728,
+  "log_lines": 38769,
   "mechs": 14,
   "missions": 26,
-  "models": 451,
-  "modules": 58,
+  "models": 477,
+  "modules": 95,
   "presets": 26,
-  "props": 122,
+  "props": 127,
   "scenarios": 7,
   "vehicles": 66,
-  "weapons": 89
+  "weapons": 104
  },
  "flora": {
   "prop_agave": "prop_agave_strip.png",
@@ -1225,12 +1210,19 @@
   "replay_air": "clip_replay_air.jpg",
   "strike": "clip_strike.jpg"
  },
- "readme_counts": "  <sub><b>66</b> machines and <b>14</b> battlemechs &middot; <b>89</b> weapons &middot; <b>50</b> hostile types &middot; <b>26</b> missions &middot; <b>451</b> voxel models &middot; <b>122</b> destructible props &middot; <b>26</b> worlds &middot; <b>1104</b> automated checks</sub>",
+ "readme_counts": "  <sub><b>66</b> machines and <b>14</b> battlemechs &middot; <b>104</b> weapons &middot; <b>60</b> hostile types &middot; <b>26</b> missions &middot; <b>477</b> voxel models &middot; <b>127</b> destructible props &middot; <b>26</b> worlds &middot; <b>1088</b> automated checks</sub>",
  "scenery": {
   "enemy_soldier": "enemy_soldier.png",
   "enemy_soldier_at": "enemy_soldier_at.png",
   "enemy_soldier_mg": "enemy_soldier_mg.png",
   "person": "person.png",
+  "pickup_ammo": "pickup_ammo.png",
+  "pickup_armour": "pickup_armour.png",
+  "pickup_drop": "pickup_drop.png",
+  "pickup_flare": "pickup_flare.png",
+  "pickup_fuel": "pickup_fuel.png",
+  "pickup_kit": "pickup_kit.png",
+  "pickup_weapon": "pickup_weapon.png",
   "prop_adobe_house": "prop_adobe_house_sheet.png",
   "prop_ammo_crate": "prop_ammo_crate.png",
   "prop_apartment_walkup": "prop_apartment_walkup_sheet.png",
@@ -1279,6 +1271,7 @@
   "prop_field_gate": "prop_field_gate.gif",
   "prop_fire_hydrant": "prop_fire_hydrant.png",
   "prop_fire_station": "prop_fire_station_sheet.png",
+  "prop_flagpole": "prop_flagpole.png",
   "prop_freight_car": "prop_freight_car_sheet.png",
   "prop_frozen_snag": "prop_frozen_snag_sheet.png",
   "prop_fueltank": "prop_fueltank.gif",
@@ -1298,11 +1291,13 @@
   "prop_lighthouse": "prop_lighthouse.gif",
   "prop_locomotive": "prop_locomotive_sheet.png",
   "prop_log_cabin": "prop_log_cabin_sheet.png",
+  "prop_mine": "prop_mine.png",
   "prop_monument": "prop_monument.gif",
   "prop_mooring_buoy": "prop_mooring_buoy.png",
   "prop_motel": "prop_motel_sheet.png",
   "prop_news_box": "prop_news_box.png",
   "prop_orchard_tree": "prop_orchard_tree_sheet.png",
+  "prop_pad_light": "prop_pad_light.png",
   "prop_park_bench": "prop_park_bench.png",
   "prop_parking_garage": "prop_parking_garage.gif",
   "prop_phone_booth": "prop_phone_booth.png",
@@ -1318,6 +1313,7 @@
   "prop_road_sign": "prop_road_sign_sheet.png",
   "prop_rock_cluster": "prop_rock_cluster_sheet.png",
   "prop_rubble": "prop_rubble.gif",
+  "prop_sandbag_wall": "prop_sandbag_wall.png",
   "prop_scree": "prop_scree.png",
   "prop_semi_truck": "prop_semi_truck_sheet.png",
   "prop_shed": "prop_shed_sheet.png",
@@ -1329,6 +1325,7 @@
   "prop_street_planter": "prop_street_planter.png",
   "prop_tank_car": "prop_tank_car.png",
   "prop_tanker_truck": "prop_tanker_truck_sheet.png",
+  "prop_tent": "prop_tent.png",
   "prop_tractor": "prop_tractor_sheet.png",
   "prop_trafficlight": "prop_trafficlight.png",
   "prop_transformer": "prop_transformer.png",
@@ -1339,7 +1336,13 @@
   "prop_watermill": "prop_watermill.gif",
   "prop_watertower": "prop_watertower.gif",
   "prop_windmill": "prop_windmill.gif",
+  "prop_windsock": "prop_windsock.png",
   "prop_windturbine": "prop_windturbine.gif",
+  "rail_boxcar": "rail_boxcar.png",
+  "rail_civ_loco": "rail_civ_loco.png",
+  "rail_coach": "rail_coach.png",
+  "rail_hopper": "rail_hopper.png",
+  "rail_tanker": "rail_tanker.png",
   "soldier": "soldier.png",
   "soldier_at": "soldier_at.png",
   "soldier_mg": "soldier_mg.png"
@@ -1361,8 +1364,36 @@
    "h": 2.1,
    "rolls": 1
   },
+  "pickup_ammo": {
+   "h": 3.7,
+   "rolls": 1
+  },
+  "pickup_armour": {
+   "h": 3.7,
+   "rolls": 1
+  },
+  "pickup_drop": {
+   "h": 8.1,
+   "rolls": 1
+  },
+  "pickup_flare": {
+   "h": 3.7,
+   "rolls": 1
+  },
+  "pickup_fuel": {
+   "h": 3.7,
+   "rolls": 1
+  },
+  "pickup_kit": {
+   "h": 3.7,
+   "rolls": 1
+  },
+  "pickup_weapon": {
+   "h": 3.7,
+   "rolls": 1
+  },
   "prop_adobe_house": {
-   "h": 5.6,
+   "h": 5.8,
    "rolls": 4
   },
   "prop_ammo_crate": {
@@ -1378,43 +1409,43 @@
    "rolls": 1
   },
   "prop_billboard": {
-   "h": 17.2,
+   "h": 17.9,
    "rolls": 1
   },
   "prop_bld_apartment": {
-   "h": 30.7,
+   "h": 30.5,
    "rolls": 1
   },
   "prop_bld_brick": {
-   "h": 20.4,
+   "h": 27.1,
    "rolls": 1
   },
   "prop_bld_concrete": {
-   "h": 37.5,
+   "h": 27.8,
    "rolls": 1
   },
   "prop_bld_glass": {
-   "h": 88.9,
+   "h": 75.9,
    "rolls": 1
   },
   "prop_bld_office": {
-   "h": 54.5,
+   "h": 31.2,
    "rolls": 1
   },
   "prop_bld_retail": {
-   "h": 9.1,
+   "h": 30.5,
    "rolls": 1
   },
   "prop_bld_tower": {
-   "h": 129.8,
+   "h": 87.2,
    "rolls": 1
   },
   "prop_bld_warehouse": {
-   "h": 9.1,
+   "h": 22.3,
    "rolls": 1
   },
   "prop_bollard_row": {
-   "h": 2.5,
+   "h": 1.1,
    "rolls": 1
   },
   "prop_boulder": {
@@ -1454,7 +1485,7 @@
    "rolls": 4
   },
   "prop_bus_stop": {
-   "h": 6.5,
+   "h": 3.3,
    "rolls": 1
   },
   "prop_cactus": {
@@ -1462,7 +1493,7 @@
    "rolls": 1
   },
   "prop_car": {
-   "h": 1.8,
+   "h": 1.9,
    "rolls": 4
   },
   "prop_celltower": {
@@ -1470,11 +1501,11 @@
    "rolls": 1
   },
   "prop_chimney": {
-   "h": 34.9,
+   "h": 34.3,
    "rolls": 1
   },
   "prop_church": {
-   "h": 28.5,
+   "h": 28.7,
    "rolls": 1
   },
   "prop_combine": {
@@ -1482,15 +1513,15 @@
    "rolls": 4
   },
   "prop_commtower": {
-   "h": 42.0,
+   "h": 42.5,
    "rolls": 1
   },
   "prop_cooling_tower": {
-   "h": 26.8,
+   "h": 64.0,
    "rolls": 1
   },
   "prop_cottage": {
-   "h": 8.0,
+   "h": 8.3,
    "rolls": 4
   },
   "prop_crane": {
@@ -1498,15 +1529,15 @@
    "rolls": 1
   },
   "prop_crash_barrier": {
-   "h": 1.4,
+   "h": 0.9,
    "rolls": 1
   },
   "prop_crop_rows": {
-   "h": 1.2,
+   "h": 1.4,
    "rolls": 4
   },
   "prop_derrick": {
-   "h": 29.2,
+   "h": 29.4,
    "rolls": 1
   },
   "prop_diner": {
@@ -1514,7 +1545,7 @@
    "rolls": 4
   },
   "prop_dock_piling": {
-   "h": 8.0,
+   "h": 8.1,
    "rolls": 1
   },
   "prop_driftwood": {
@@ -1526,7 +1557,7 @@
    "rolls": 4
   },
   "prop_dumpster": {
-   "h": 3.8,
+   "h": 1.7,
    "rolls": 1
   },
   "prop_factory": {
@@ -1534,39 +1565,43 @@
    "rolls": 1
   },
   "prop_farmhouse": {
-   "h": 12.0,
+   "h": 12.1,
    "rolls": 4
   },
   "prop_fence_run": {
-   "h": 4.3,
+   "h": 1.5,
    "rolls": 1
   },
   "prop_field_gate": {
-   "h": 4.0,
+   "h": 2.0,
    "rolls": 1
   },
   "prop_fire_hydrant": {
-   "h": 5.0,
+   "h": 1.1,
    "rolls": 1
   },
   "prop_fire_station": {
-   "h": 13.6,
+   "h": 14.9,
    "rolls": 4
+  },
+  "prop_flagpole": {
+   "h": 8.2,
+   "rolls": 1
   },
   "prop_freight_car": {
    "h": 5.5,
    "rolls": 4
   },
   "prop_frozen_snag": {
-   "h": 8.9,
+   "h": 9.2,
    "rolls": 4
   },
   "prop_fueltank": {
-   "h": 12.0,
+   "h": 11.8,
    "rolls": 1
   },
   "prop_gas_holder": {
-   "h": 8.0,
+   "h": 7.7,
    "rolls": 1
   },
   "prop_gas_station": {
@@ -1574,23 +1609,23 @@
    "rolls": 4
   },
   "prop_general_store": {
-   "h": 6.0,
+   "h": 6.2,
    "rolls": 4
   },
   "prop_genset": {
-   "h": 8.9,
+   "h": 3.8,
    "rolls": 1
   },
   "prop_grain_cart": {
-   "h": 4.8,
+   "h": 3.2,
    "rolls": 1
   },
   "prop_grain_elevator": {
-   "h": 23.9,
+   "h": 44.3,
    "rolls": 1
   },
   "prop_hangar": {
-   "h": 31.6,
+   "h": 32.2,
    "rolls": 1
   },
   "prop_hatchback": {
@@ -1598,15 +1633,15 @@
    "rolls": 4
   },
   "prop_hay_wagon": {
-   "h": 5.9,
+   "h": 2.9,
    "rolls": 1
   },
   "prop_hedgerow": {
-   "h": 3.0,
+   "h": 2.9,
    "rolls": 4
   },
   "prop_hopper": {
-   "h": 13.0,
+   "h": 14.3,
    "rolls": 1
   },
   "prop_ice_floe": {
@@ -1614,7 +1649,7 @@
    "rolls": 4
   },
   "prop_lamppost": {
-   "h": 11.0,
+   "h": 10.8,
    "rolls": 1
   },
   "prop_lighthouse": {
@@ -1629,12 +1664,16 @@
    "h": 9.6,
    "rolls": 4
   },
+  "prop_mine": {
+   "h": 0.7,
+   "rolls": 1
+  },
   "prop_monument": {
    "h": 23.3,
    "rolls": 1
   },
   "prop_mooring_buoy": {
-   "h": 8.3,
+   "h": 4.6,
    "rolls": 1
   },
   "prop_motel": {
@@ -1642,15 +1681,19 @@
    "rolls": 4
   },
   "prop_news_box": {
-   "h": 4.4,
+   "h": 1.4,
    "rolls": 1
   },
   "prop_orchard_tree": {
    "h": 5.0,
    "rolls": 4
   },
+  "prop_pad_light": {
+   "h": 0.8,
+   "rolls": 1
+  },
   "prop_park_bench": {
-   "h": 2.5,
+   "h": 1.1,
    "rolls": 1
   },
   "prop_parking_garage": {
@@ -1658,7 +1701,7 @@
    "rolls": 1
   },
   "prop_phone_booth": {
-   "h": 9.3,
+   "h": 2.7,
    "rolls": 1
   },
   "prop_pickup": {
@@ -1666,7 +1709,7 @@
    "rolls": 4
   },
   "prop_pipe_rack": {
-   "h": 7.0,
+   "h": 7.3,
    "rolls": 1
   },
   "prop_pressure_ridge": {
@@ -1674,7 +1717,7 @@
    "rolls": 4
   },
   "prop_pylon": {
-   "h": 26.0,
+   "h": 27.2,
    "rolls": 1
   },
   "prop_radar": {
@@ -1698,7 +1741,7 @@
    "rolls": 1
   },
   "prop_road_sign": {
-   "h": 7.5,
+   "h": 3.4,
    "rolls": 4
   },
   "prop_rock_cluster": {
@@ -1707,6 +1750,10 @@
   },
   "prop_rubble": {
    "h": 3.2,
+   "rolls": 1
+  },
+  "prop_sandbag_wall": {
+   "h": 1.1,
    "rolls": 1
   },
   "prop_scree": {
@@ -1718,19 +1765,19 @@
    "rolls": 4
   },
   "prop_shed": {
-   "h": 4.4,
+   "h": 3.8,
    "rolls": 4
   },
   "prop_shop": {
-   "h": 6.3,
+   "h": 5.5,
    "rolls": 1
   },
   "prop_silos": {
-   "h": 20.2,
+   "h": 22.9,
    "rolls": 1
   },
   "prop_snow_drift": {
-   "h": 2.6,
+   "h": 1.5,
    "rolls": 4
   },
   "prop_spool_rack": {
@@ -1738,11 +1785,11 @@
    "rolls": 1
   },
   "prop_stilt_hut": {
-   "h": 12.6,
+   "h": 12.0,
    "rolls": 4
   },
   "prop_street_planter": {
-   "h": 3.5,
+   "h": 1.2,
    "rolls": 1
   },
   "prop_tank_car": {
@@ -1753,20 +1800,24 @@
    "h": 4.5,
    "rolls": 4
   },
+  "prop_tent": {
+   "h": 3.5,
+   "rolls": 1
+  },
   "prop_tractor": {
-   "h": 4.3,
+   "h": 4.5,
    "rolls": 4
   },
   "prop_trafficlight": {
-   "h": 7.0,
+   "h": 7.1,
    "rolls": 1
   },
   "prop_transformer": {
-   "h": 9.8,
+   "h": 9.0,
    "rolls": 1
   },
   "prop_valve_cluster": {
-   "h": 5.9,
+   "h": 5.2,
    "rolls": 1
   },
   "prop_van": {
@@ -1774,39 +1825,63 @@
    "rolls": 4
   },
   "prop_water_trough": {
-   "h": 3.1,
+   "h": 0.9,
    "rolls": 1
   },
   "prop_water_well": {
-   "h": 9.4,
+   "h": 3.4,
    "rolls": 1
   },
   "prop_watermill": {
-   "h": 9.1,
+   "h": 9.4,
    "rolls": 1
   },
   "prop_watertower": {
-   "h": 21.0,
+   "h": 20.9,
    "rolls": 1
   },
   "prop_windmill": {
-   "h": 32.0,
+   "h": 32.2,
+   "rolls": 1
+  },
+  "prop_windsock": {
+   "h": 6.5,
    "rolls": 1
   },
   "prop_windturbine": {
-   "h": 40.6,
+   "h": 40.4,
+   "rolls": 1
+  },
+  "rail_boxcar": {
+   "h": 5.5,
+   "rolls": 1
+  },
+  "rail_civ_loco": {
+   "h": 6.6,
+   "rolls": 1
+  },
+  "rail_coach": {
+   "h": 5.7,
+   "rolls": 1
+  },
+  "rail_hopper": {
+   "h": 5.7,
+   "rolls": 1
+  },
+  "rail_tanker": {
+   "h": 5.2,
    "rolls": 1
   },
   "soldier": {
-   "h": 2.0,
+   "h": 2.1,
    "rolls": 1
   },
   "soldier_at": {
-   "h": 2.0,
+   "h": 2.1,
    "rolls": 1
   },
   "soldier_mg": {
-   "h": 2.0,
+   "h": 2.1,
    "rolls": 1
   }
  },
@@ -1846,19 +1921,19 @@
    "game/biomes.py"
   ]
  },
- "source": "5f6e88511f09021c",
+ "source": "c39873be1b24f0b8",
  "sources": {
-  "game/biomes.py": "c0b5ab4a0a3f15e5",
-  "game/content.py": "0a16b084cae6dee6",
-  "game/entities.py": "391b901e6ffbc4a6",
-  "game/limbs.py": "f33cd15e620da455",
-  "game/mapgen.py": "1692c875d69ced9c",
-  "game/models.py": "39df00541d7f6630",
-  "game/props.py": "037b0b83f0f0e20d",
-  "inventory.py": "29693f56a810b6b1",
-  "sitegen.py": "d7ed8a444017f3fe"
+  "game/biomes.py": "cdb0db2759b63801",
+  "game/content.py": "653098cf9dd1eca8",
+  "game/entities.py": "16d5632602f25806",
+  "game/limbs.py": "b4886863b1dc48fb",
+  "game/mapgen.py": "c88b9cb7c84a958b",
+  "game/models.py": "0e6307f9a853abe4",
+  "game/props.py": "02901cef0100b959",
+  "inventory.py": "ffc3a1db575fe667",
+  "sitegen.py": "cec482c8de76d436"
  },
- "stamp": "built 2026-10-04",
+ "stamp": "built 2026-11-14",
  "units": {
   "abrams": "abrams.gif",
   "ac130": "ac130.gif",
@@ -1873,10 +1948,12 @@
   "bradley": "bradley.gif",
   "breacher": "breacher.gif",
   "buggy": "buggy.gif",
+  "capacitor_hall": "capacitor_hall.gif",
   "cargo_ship": "cargo_ship.gif",
   "carrier": "carrier.gif",
   "centauro": "centauro.gif",
   "comanche": "comanche.gif",
+  "command_vehicle": "command_vehicle.gif",
   "corvette": "corvette.gif",
   "cruiser": "cruiser.gif",
   "destroyer": "destroyer.gif",
@@ -1954,6 +2031,11 @@
   "paladin": "paladin.gif",
   "patrol_boat": "patrol_boat.gif",
   "pzh2000": "pzh2000.gif",
+  "rail_ammo_car": "rail_ammo_car.gif",
+  "rail_flak_car": "rail_flak_car.gif",
+  "rail_flatcar": "rail_flatcar.gif",
+  "rail_loco": "rail_loco.gif",
+  "rail_tank_car": "rail_tank_car.gif",
   "raptor": "raptor.gif",
   "rotor_drone": "rotor_drone.gif",
   "scout": "scout.gif",
@@ -1962,6 +2044,7 @@
   "shilka": "shilka.gif",
   "skycrane": "skycrane.gif",
   "smerch": "smerch.gif",
+  "spire_gun": "spire_gun.gif",
   "spirit": "spirit.gif",
   "stealth_bomber": "stealth_bomber.gif",
   "stryker": "stryker.gif",
@@ -1993,78 +2076,7 @@
   "giant_spire": "giant_spire_walk.gif",
   "giant_trestle": "giant_trestle_walk.gif"
  },
- "work": [
-  {
-   "date": "2026-10-04",
-   "sha": "cfcd561",
-   "subject": "the over-the-shoulder aim gate under the dev's video state: the fixture held a man in the air with his fall speed on him and its mouse loop never stopped at 1910 px (vz zeroed, the stop one mouse count); the gate now runs under the default and fullscreen/ultra/upscaled video, witnessed; log, lesson (958)"
-  },
-  {
-   "date": "2026-10-04",
-   "sha": "e7d8dae",
-   "subject": "diagnose: the over-the-shoulder aim gate says, when the round misses, what the shot reckoned from (origin against the drawn lens, the range it converged at against his, what the solution named) -- the CHASE 30 u up failure reported on 105d58c does not reproduce here (27/27, alone x2, on-foot x2)"
-  },
-  {
-   "date": "2026-10-04",
-   "sha": "105d58c",
-   "subject": "merge feature/infantry-ammo-aim-walk onto main (squad vehicles): session conflict resolved (the per-gait strides into _setup_machine), docs unioned and the branch's log references re-pointed, lessons 957; the boarding gate knows every gait; the aim fixture clears parked vehicles; one log line reworded -- WIP: 'CHASE 30 u up at 40 u' aim case fails after the merge"
-  },
-  {
-   "date": "2026-10-04",
-   "sha": "0f9c20b",
-   "subject": "the squad gets into vehicles with you: empty HMMWV / Stryker / SH-60 parked near a soldier's start, ENTER to get in and out, the squad rides hidden (ABOARD) and dies with the vehicle; four witnessed gates; log, lessons (950), OPEN row, archive"
-  },
-  {
-   "date": "2026-10-04",
-   "sha": "226435d",
-   "subject": "diagnose: the compiled-mark reference rounds as the kernel now does (the rut fix rounded the store); a log line no longer names two things that do not exist"
-  },
-  {
-   "date": "2026-10-04",
-   "sha": "82c0e6c",
-   "subject": "play as infantry: the full gate's findings -- a soldier has no cabin and walks on legs, his flash is at his rifle, the hand weapons are their own arena (the carbine out-reaches the SAW), a man is not a platform; log"
-  },
-  {
-   "date": "2026-10-03",
-   "sha": "f2d1b32",
-   "subject": "docs: play as infantry -- log, lessons (948), OPEN row, archive; site data"
-  },
-  {
-   "date": "2026-10-03",
-   "sha": "fd97524",
-   "subject": "wip: the squad's toughness rides YOUR ARMOUR"
-  },
-  {
-   "date": "2026-10-03",
-   "sha": "acc863a",
-   "subject": "wip: infantry -- rounds that cross a man hit him before the ground behind him; aim at a man's chest; squad seam; landing"
-  },
-  {
-   "date": "2026-10-03",
-   "sha": "8095ed5",
-   "subject": "wip: play as infantry -- the soldier on foot, his squad and its orders, the views, the gates (docs follow)"
-  },
-  {
-   "date": "2026-10-03",
-   "sha": "d23b967",
-   "subject": "track marks: a stamp's blend is rounded, not floored -- every stamp took at least a level off, ~14 a pass, so rock (k 0.06) rutted 0.38 as deep as dirt (k 0.40); now ~0.2, clear of the bar; the rock-colour stopgap reverted; witnessed; log, lesson (946), board"
-  },
-  {
-   "date": "2026-10-03",
-   "sha": "84da40e",
-   "subject": "the ground is not one colour again: the far-rock change gated the dry/damp swing with the rock weight, which covers every steep hillside; now only a cliff (grade 4.7..9.5) loses it -- saturation spread 0.150 from 0.116 as before; the Alps stay rock; log, lesson (945)"
-  },
-  {
-   "date": "2026-10-03",
-   "sha": "09425cd",
-   "subject": "log, lesson (944): the full parallel gate had no verdict -- a lab cleared sys.argv"
-  },
-  {
-   "date": "2026-10-03",
-   "sha": "d9add37",
-   "subject": "diagnose: the full --jobs run gives a verdict again -- the command line is read once at start (drive_lab clears sys.argv at import, so workers lost --out= and every full parallel run ended 'produced no results'); a check's leaked GRADE_LEVEL / unit shadows are put back (the ground-colour check left the grade on and the water-ring part of gpu terrain raymarch failed after it); the track fixture is seeded after its session is built; rock scuffs fainter (lift 0.97); two doc references fixed"
-  }
- ],
+ "work": [],
  "worlds": {
   "alien": "world_alien.jpg",
   "alps": "world_alps.jpg",
@@ -2096,7 +2108,7 @@
    "bridges": 0,
    "label": "ALIEN: TOXIC WORLD (4K)",
    "powerlines": 16,
-   "props": 471,
+   "props": 457,
    "relief": 870.0,
    "roads": 0,
    "size": 4096,
@@ -2104,21 +2116,21 @@
    "water": 0.0
   },
   "alps": {
-   "bridges": 0,
+   "bridges": 5,
    "label": "FLIGHT SIM: ALPINE (4K)",
    "powerlines": 10,
-   "props": 3313,
+   "props": 2793,
    "relief": 1647.2,
    "roads": 53,
    "size": 4096,
-   "trees": 2336,
+   "trees": 2325,
    "water": 0.22
   },
   "archipelago": {
-   "bridges": 4,
+   "bridges": 0,
    "label": "PROC: ARCHIPELAGO (4K)",
    "powerlines": 5,
-   "props": 733,
+   "props": 739,
    "relief": 371.8,
    "roads": 0,
    "size": 4096,
@@ -2126,10 +2138,10 @@
    "water": 0.5
   },
   "arctic": {
-   "bridges": 0,
+   "bridges": 4,
    "label": "PROC: ARCTIC ICE (4K)",
    "powerlines": 9,
-   "props": 2959,
+   "props": 2516,
    "relief": 672.6,
    "roads": 14,
    "size": 4096,
@@ -2137,10 +2149,10 @@
    "water": 0.34
   },
   "atoll": {
-   "bridges": 1,
+   "bridges": 0,
    "label": "PROC: TROPICAL ATOLLS (4K)",
    "powerlines": 1,
-   "props": 131,
+   "props": 196,
    "relief": 182.8,
    "roads": 0,
    "size": 4096,
@@ -2148,10 +2160,10 @@
    "water": 0.56
   },
   "badlands": {
-   "bridges": 3,
+   "bridges": 8,
    "label": "PROC: BADLANDS MESA (4K)",
    "powerlines": 14,
-   "props": 3158,
+   "props": 3042,
    "relief": 828.5,
    "roads": 86,
    "size": 4096,
@@ -2159,10 +2171,10 @@
    "water": 0.15
   },
   "canyons": {
-   "bridges": 3,
+   "bridges": 10,
    "label": "PROC: CANYONS (4K)",
    "powerlines": 11,
-   "props": 2486,
+   "props": 2445,
    "relief": 240.6,
    "roads": 44,
    "size": 4096,
@@ -2170,10 +2182,10 @@
    "water": 0.2
   },
   "delta": {
-   "bridges": 3,
+   "bridges": 2,
    "label": "PROC: RIVER DELTA (4K)",
    "powerlines": 6,
-   "props": 1658,
+   "props": 1537,
    "relief": 342.9,
    "roads": 1,
    "size": 4096,
@@ -2181,10 +2193,10 @@
    "water": 0.42
   },
   "dunes": {
-   "bridges": 1,
+   "bridges": 4,
    "label": "PROC: DESERT DUNES (4K)",
    "powerlines": 14,
-   "props": 1897,
+   "props": 1880,
    "relief": 184.2,
    "roads": 58,
    "size": 4096,
@@ -2192,10 +2204,10 @@
    "water": 0.08
   },
   "highlands": {
-   "bridges": 4,
+   "bridges": 13,
    "label": "PROC: HIGHLAND VALLEYS (4K)",
    "powerlines": 9,
-   "props": 3077,
+   "props": 2639,
    "relief": 1164.0,
    "roads": 51,
    "size": 4096,
@@ -2206,7 +2218,7 @@
    "bridges": 0,
    "label": "FLIGHT SIM: HUGE CONTINENT (4K)",
    "powerlines": 2,
-   "props": 1103,
+   "props": 976,
    "relief": 1196.1,
    "roads": 5,
    "size": 4096,
@@ -2214,10 +2226,10 @@
    "water": 0.34
   },
   "islands": {
-   "bridges": 3,
+   "bridges": 13,
    "label": "PROC: ISLANDS + CITY (4K)",
    "powerlines": 3,
-   "props": 2411,
+   "props": 2264,
    "relief": 200.7,
    "roads": 21,
    "size": 4096,
@@ -2225,21 +2237,21 @@
    "water": 0.34
   },
   "jungle": {
-   "bridges": 4,
+   "bridges": 15,
    "label": "PROC: JUNGLE (4K)",
    "powerlines": 10,
-   "props": 2991,
-   "relief": 497.5,
+   "props": 2555,
+   "relief": 491.2,
    "roads": 37,
    "size": 4096,
-   "trees": 3071,
+   "trees": 3075,
    "water": 0.32
   },
   "lava": {
    "bridges": 0,
    "label": "ALIEN: VOLCANIC HELL (4K)",
    "powerlines": 16,
-   "props": 438,
+   "props": 398,
    "relief": 1299.0,
    "roads": 0,
    "size": 4096,
@@ -2250,7 +2262,7 @@
    "bridges": 0,
    "label": "ALIEN: MARS (4K)",
    "powerlines": 16,
-   "props": 420,
+   "props": 393,
    "relief": 1213.2,
    "roads": 0,
    "size": 4096,
@@ -2258,10 +2270,10 @@
    "water": 0.0
   },
   "megacity": {
-   "bridges": 3,
+   "bridges": 13,
    "label": "PROC: MEGACITY (4K)",
    "powerlines": 11,
-   "props": 4022,
+   "props": 3680,
    "relief": 241.7,
    "roads": 58,
    "size": 4096,
@@ -2272,7 +2284,7 @@
    "bridges": 0,
    "label": "ALIEN: THE MOON (4K)",
    "powerlines": 16,
-   "props": 444,
+   "props": 423,
    "relief": 1013.0,
    "roads": 0,
    "size": 4096,
@@ -2280,10 +2292,10 @@
    "water": 0.0
   },
   "pacific": {
-   "bridges": 4,
+   "bridges": 0,
    "label": "FLIGHT SIM: PACIFIC ISLES (4K)",
    "powerlines": 8,
-   "props": 1637,
+   "props": 1420,
    "relief": 938.3,
    "roads": 0,
    "size": 4096,
@@ -2291,10 +2303,10 @@
    "water": 0.46
   },
   "plains": {
-   "bridges": 1,
+   "bridges": 6,
    "label": "PROC: GREAT PLAINS (4K)",
    "powerlines": 10,
-   "props": 2787,
+   "props": 2595,
    "relief": 329.2,
    "roads": 25,
    "size": 4096,
@@ -2302,10 +2314,10 @@
    "water": 0.26
   },
   "rivers": {
-   "bridges": 0,
+   "bridges": 14,
    "label": "PROC: INLAND RIVERS (no ocean) (4K)",
    "powerlines": 15,
-   "props": 3571,
+   "props": 3024,
    "relief": 1055.3,
    "roads": 81,
    "size": 4096,
@@ -2313,10 +2325,10 @@
    "water": 0.18
   },
   "tundra": {
-   "bridges": 2,
+   "bridges": 8,
    "label": "PROC: ARCTIC TUNDRA (4K)",
    "powerlines": 9,
-   "props": 2676,
+   "props": 2266,
    "relief": 852.8,
    "roads": 32,
    "size": 4096,
@@ -2324,10 +2336,10 @@
    "water": 0.3
   },
   "valley": {
-   "bridges": 4,
+   "bridges": 7,
    "label": "PROC: RIVER VALLEY (4K)",
    "powerlines": 11,
-   "props": 3111,
+   "props": 2783,
    "relief": 211.8,
    "roads": 38,
    "size": 4096,
@@ -2335,10 +2347,10 @@
    "water": 0.3
   },
   "vast": {
-   "bridges": 1,
+   "bridges": 8,
    "label": "PROC: VAST ISLANDS (4K)",
    "powerlines": 7,
-   "props": 2666,
+   "props": 2256,
    "relief": 789.8,
    "roads": 23,
    "size": 4096,
@@ -2346,10 +2358,10 @@
    "water": 0.32
   },
   "volcanic": {
-   "bridges": 3,
+   "bridges": 4,
    "label": "PROC: VOLCANIC PEAKS (4K)",
    "powerlines": 11,
-   "props": 3429,
+   "props": 2914,
    "relief": 1010.1,
    "roads": 58,
    "size": 4096,

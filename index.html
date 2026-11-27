@@ -23,9 +23,10 @@
 <header class="top"><div class="wrap">
   <p class="eyebrow">Voxel Space lineage &middot; Python + Numba</p>
   <h1>VoxelStrike</h1>
-  <p class="lede">A combined-arms combat sim built on the per-column raycaster the Comanche games used, with the hot
-    loop JIT-compiled across every core. Fly helicopters and jets, drive armour, take a warship to sea, or stand a
-    hundred-tonne battlemech up out of a tank &mdash; over terrain you can dig holes in.</p>
+  <p class="lede">A combined-arms combat sim. You can fly helicopters and jets, drive armour, take a warship to sea,
+    or stand a hundred-tonne battlemech up out of a tank, all over terrain you can dig holes in. It is built on the
+    per-column raycaster the Comanche games used, which draws the world one screen column at a time, and its busiest
+    loop is JIT-compiled to machine code and spread across every core.</p>
   <p class="notes-link"><a href="https://voxelstrike-notes.pages.dev/">How it&rsquo;s built: the engine write-up &rarr;</a></p>
   <div class="counts">
     <div><b data-count="vehicles"></b>Flyable machines</div>
@@ -42,14 +43,24 @@
 <section class="trailer" id="trailer"><div class="wrap">
   <div class="frame" data-render="trailer"></div>
   <div class="meta"><b>Trailer</b>
-    <span>Real gameplay, filmed on the GPU render path the game ships &mdash; every shot is a live session, cut to
-      its own score.</span>
+    <span>Real gameplay, filmed on the same GPU render path the game ships with. Every shot is a live session, cut
+      to its own score.</span>
     <span data-render="trailer-links"></span>
+  </div>
+</div></section>
+
+<section class="trailer" id="new"><div class="wrap">
+  <div class="frame" data-render="trailer-new"></div>
+  <div class="meta"><b>What's new</b>
+    <span>The newest buildings, civic works and vehicles, then what happens when they are hit: buildings, bridges, a
+      power line and a dam coming down, filmed from several angles in the game itself.</span>
+    <span data-render="trailer-new-links"></span>
   </div>
 </div></section>
 
 <nav class="sticky"><div class="wrap">
   <a href="#trailer">Trailer</a>
+  <a href="#new">What's new</a>
   <a href="#action">In motion</a>
   <a href="#fleet">Fleet</a>
   <a href="#mechs">Battlemechs</a>
@@ -70,164 +81,175 @@
 
 <section id="action"><div class="wrap">
   <h2>In motion</h2>
-  <p class="sub">Captured from the real render path &mdash; terrain, entities and HUD through the same
-    <code>Session.draw</code> the game runs, stepped at a fixed rate over a pinned world so every rebuild produces
-    the same clip.</p>
+  <p class="sub">These clips come from the real render path. The terrain, everything in the world and the HUD all
+    go through the same <code>Session.draw</code> the game runs. Each clip is stepped at a fixed rate over a pinned
+    world, so every rebuild produces the same clip.</p>
   <div data-render="clips-hero"></div>
   <div class="clips" data-render="clips"></div>
 </div></section>
 
 <section id="fleet"><div class="wrap">
   <h2>The fleet<span class="n"><span data-count="vehicles"></span> machines</span></h2>
-  <p class="sub">Each class runs its own flight model, and each machine is a sidegrade rather than a rung on a ladder
-    &mdash; speed is paid for in armour, payload or reach. The bars are scaled against the fleet&rsquo;s own range, so
-    full means &ldquo;the most in the game&rdquo;.</p>
-  <h3>Rotorcraft<small>Collective and cyclic, a real rotor: spool-up, ground effect, retreating blade stall and a power
-    curve with a minimum-power speed in the middle of it.</small></h3>
+  <p class="sub">Each class runs its own flight model. No machine is simply a step up from another: each one trades
+    a strength for a weakness, so speed is paid for in armour, payload or reach. The bars are scaled against the
+    fleet&rsquo;s own range, so a full bar means &ldquo;the most in the game&rdquo;.</p>
+  <h3>Rotorcraft<small>Flown on collective and cyclic, with a real rotor model behind them: spool-up, ground effect,
+    retreating blade stall, and a power curve with a minimum-power speed in the middle of it.</small></h3>
   <div class="grid" data-render="fleet" data-cls="rotor"></div>
-  <h3>Fixed wing<small>A 3-DOF point-mass wing. Bank splits the lift vector, so you pull in a turn; a V-n limit means a
-    slow aeroplane cannot pull the g a fast one can.</small></h3>
+  <h3>Fixed wing<small>Each wing is a 3-DOF point-mass model. Banking tilts the lift, so you pull back to turn. A
+    V-n limit, the envelope of speed against load, means a slow aeroplane cannot pull the g a fast one
+    can.</small></h3>
   <div class="grid" data-render="fleet" data-cls="jet"></div>
-  <h3>Ground<small>Sprung bodies over four wheel stations, a track that bridges a hollow, and a hull that steers while
-    the turret trains independently.</small></h3>
+  <h3>Ground<small>Each body rides on springs over four wheel stations. A track bridges a hollow rather than dropping
+    into it, and the hull steers while the turret turns independently.</small></h3>
   <div class="grid" data-render="fleet" data-cls="ground"></div>
-  <h3>Sea<small>Displacement, a rudder that only works with water flowing past it, and a bridge you look out from over
-    your own bow.</small></h3>
+  <h3>Sea<small>Ships float by displacement, and the rudder only works while water is flowing past it. You look out
+    from the bridge, over your own bow.</small></h3>
   <div class="grid" data-render="fleet" data-cls="boat"></div>
 </div></section>
 
 <section id="mechs"><div class="wrap">
   <h2>Battlemechs<span class="n"><span data-count="mechs"></span> machines</span></h2>
-  <p class="sub">Not a skin on a tank: a two-segment leg gait with a real knee, a waist that lets the torso train
-    independently of the legs, limbs that come off where you shot them, and a stride whose length is what actually
-    carries the machine forward. Shown walking, because standing still hides all of it.</p>
+  <p class="sub">A battlemech is not a tank with a different skin. Each leg has two segments and a real knee, and the
+    length of the stride is what actually carries the machine forward. A waist lets the torso turn independently of
+    the legs, and limbs come off where you shot them. They are shown walking, because standing still hides all of
+    that.</p>
   <div class="grid" data-render="mechs"></div>
-  <h3>Every silhouette, one camera distance<small>Every machine rotating at the same distance from the same camera, so
-    the sizes are their real proportions against each other rather than each fitted to its own frame.</small></h3>
+  <h3>Every silhouette, one camera distance<small>Each machine turns at the same distance from the same camera, so the
+    sizes are their real proportions against each other rather than each fitted to its own frame.</small></h3>
   <div class="sil" data-render="mech-turning"></div>
 </div></section>
 
 <section id="arsenal"><div class="wrap">
   <h2>Arsenal<span class="n"><span data-count="weapons"></span> weapons</span></h2>
-  <p class="sub">Damage is resolved as type against armour class, so the best weapon depends on what you are shooting
-    at. A guided round carries a guidance type that decides what defeats it, and a restriction on what it will engage
-    at all.</p>
+  <p class="sub">Damage is worked out from the weapon&rsquo;s damage type against the target&rsquo;s armour class, so
+    the best weapon depends on what you are shooting at. A guided round also carries a guidance type, which decides
+    what can defeat it, and a rule about what it will engage at all.</p>
   <div class="scroll" data-render="arsenal"></div>
 </div></section>
 
 <section id="ordnance"><div class="wrap">
   <h2>Ordnance<span class="n"><span data-count="ordnance"></span> round models</span></h2>
-  <p class="sub">What a weapon puts in the air is derived from the weapon&rsquo;s own fields, so an AMRAAM and a
-    Hellfire look different because they ARE different. A lobbed rack round is a small boxy thing; a round that must
-    fly a long way cruises on a wing; an anti-ship round is a sea-skimmer; a radar hunter gets long anti-radiation
-    strakes; anything very fast is an interceptor needle; the rest is a short fat anti-armour round. Each card lists
-    the weapons that fly that shape.</p>
+  <p class="sub">The model a weapon puts in the air is derived from that weapon&rsquo;s own fields, so an AMRAAM and
+    a Hellfire look different because they are different weapons. A lobbed rack round is small and boxy. A round that
+    must fly a long way cruises on a wing, and an anti-ship round skims the sea. A radar hunter gets long
+    anti-radiation strakes, anything very fast becomes a slim interceptor needle, and the rest are short, fat
+    anti-armour rounds. Each card lists the weapons that fly that shape.</p>
   <div class="grid tight" data-render="ordnance"></div>
   <p class="note" data-render="tracers"></p>
 </div></section>
 
 <section id="opfor"><div class="wrap">
   <h2>Opposition<span class="n"><span data-count="enemies"></span> unit types</span></h2>
-  <p class="sub">Every unit carries an intent rather than a script: it closes, holds a firing position, works round your
-    flank or breaks contact when it is losing, and how readily it does each of those is what the difficulty dial
-    actually changes.</p>
+  <p class="sub">Every enemy unit acts on an intent rather than a script. It closes in, holds a firing position, works
+    round your flank, or breaks contact when it is losing. What the difficulty setting actually changes is how
+    readily it does each of those.</p>
   <div class="grid" data-render="opposition"></div>
 </div></section>
 
 <section id="campaign"><div class="wrap">
   <h2>Campaign<span class="n"><span data-count="missions"></span> missions</span></h2>
-  <p class="sub">Multi-stage operations briefed in the cockpit rather than on a cutscene screen, with a spoken
-    controller calling the beats as they happen.</p>
+  <p class="sub">Each mission is a multi-stage operation, briefed in the cockpit rather than on a cutscene screen. A
+    spoken controller calls out each stage as it happens.</p>
   <div class="scroll" data-render="campaign"></div>
 </div></section>
 
 <section id="worlds"><div class="wrap">
   <h2>Worlds<span class="n"><span data-count="presets"></span> presets</span></h2>
-  <p class="sub">Terrain is generated from scalar dials rather than authored, so a world is a point in parameter space;
-    the streamed presets turn those dials into slow spatial fields, which is what makes one continuous world hold
-    badlands, alpine spine and atoll without repeating.</p>
+  <p class="sub">Terrain is generated from a set of numeric dials rather than built by hand, so each world is simply
+    one setting of those dials. The streamed presets let the dials drift slowly across the map. That is what lets one
+    continuous world hold badlands, an alpine spine and an atoll without repeating.</p>
   <div class="scroll" data-render="world-table"></div>
-  <h3>Every preset, from above<small>The generator&rsquo;s own colour map for each world, resampled &mdash; a
-    4096&sup2; landform in one picture, from a pinned seed so the same preset always shows the same world. The counts
-    are what the generator reports it actually placed.</small></h3>
+  <h3>Every preset, from above<small>The generator&rsquo;s own colour map for each world, resampled so a
+    4096&sup2; landform fits in one picture. A pinned seed means the same preset always shows the same world. The
+    counts are what the generator reports it actually placed.</small></h3>
   <div class="worlds" data-render="world-tiles"></div>
 </div></section>
 
 <section id="biomes"><div class="wrap">
   <h2>Biomes<span class="n"><span data-count="biomes"></span> places</span></h2>
-  <p class="sub">A biome is ONE registry entry with its palette, climate window and planting density as fields &mdash;
-    which is why adding a place touches one table instead of forty. The swatches are that entry&rsquo;s actual ground,
-    rock and accent colours, and the climate window is the band of temperature, moisture and elevation in which the
-    world decides you are standing in it.</p>
+  <p class="sub">Each biome is a single registry entry, with its palette, climate window and planting density stored
+    as fields. That is why adding a new place means editing one table instead of forty. The swatches are that
+    entry&rsquo;s actual ground, rock and accent colours. The climate window is the band of temperature, moisture and
+    elevation in which the world decides you are standing in that biome.</p>
   <div class="scroll" data-render="biomes"></div>
 </div></section>
 
 <section id="scenery"><div class="wrap">
   <h2>The world&rsquo;s objects<span class="n"><span data-count="scenery"></span> models</span></h2>
-  <p class="sub">Every one of these is a voxel model you can shoot, crash into or bring down, and each carries four facts
-    as fields on one registry entry: how much damage it takes, whether an aircraft collides with it, what it is MADE
-    of &mdash; which decides the sound, the debris colour and the dust &mdash; and how it comes apart. The tags on each
-    card are those fields. Within a group every model is rendered at ONE camera distance, so the sizes are their real
+  <p class="sub">Every one of these is a voxel model you can shoot, crash into or bring down. Each has one registry
+    entry holding four facts: how much damage it takes, whether an aircraft collides with it, what it is made of, and
+    how it comes apart. The material decides the sound, the colour of the debris and the dust. The tags on each card
+    are those fields. Within a group, every model is rendered at the same camera distance, so the sizes are their real
     proportions against each other.</p>
-  <h3>City blocks<small>The building styles a city is stamped from. They are baked into the terrain itself, so the
-    raycaster casts them in true 3-D and a bomb takes the corner off one.</small></h3>
+  <h3>City blocks<small>These are the building styles a city is stamped from. They are baked into the terrain
+    itself, so the raycaster draws them in true 3-D and a bomb can take the corner off one.</small></h3>
   <div class="grid tight" data-render="scenery" data-group="blocks"></div>
-  <h3>Settlement &amp; landmarks<small>The things you navigate by and the things a village is made of &mdash; a church
-    tower, a windmill, a water tower, a radio telescope. Every one comes down.</small></h3>
+  <h3>Settlement &amp; landmarks<small>The landmarks you navigate by and the buildings a village is made of: a church
+    tower, a windmill, a water tower, a radio telescope. Every one of them can be brought down.</small></h3>
   <div class="grid tight" data-render="scenery" data-group="structures"></div>
-  <h3>Street &amp; yard<small>What fills the space between the buildings: parked traffic, signage, plant, rolling
-    boulders, agricultural clutter. Small, numerous, and none of it invulnerable.</small></h3>
+  <h3>Street &amp; yard<small>What fills the space between the buildings: parked traffic, the trains on the line,
+    signs, machinery, boulders that roll, and farm clutter. These objects are small and numerous, and none of them is
+    invulnerable.</small></h3>
   <div class="grid tight" data-render="scenery" data-group="street"></div>
-  <h3>People<small>A crowd stands in a settlement&rsquo;s streets at the street level of the building it belongs to,
-    dressed from a palette &mdash; one model, and a module behind it.</small></h3>
+  <h3>People<small>Crowds stand in a settlement&rsquo;s streets, at the street level of the building they belong to.
+    Each person is dressed from a palette, so one model and the module behind it give the whole crowd.</small></h3>
   <div class="grid tight" data-render="scenery" data-group="figures"></div>
+  <h3>Pickups<small>Crates left at gas stations, depots and buildings, collected by driving or walking over them. They
+    hold fuel for speed, armour plate, a field kit, ammunition, a weapon, or a flare that calls in two friendly
+    machines.</small></h3>
+  <div class="grid tight" data-render="scenery" data-group="pickups"></div>
 </div></section>
 
 <section id="flora"><div class="wrap">
   <h2>Flora<span class="n"><span data-count="flora"></span> species</span></h2>
-  <p class="sub">The world is not planted with one oak repeated. Each species is built as a base model plus procedural
-    re-rolls, and every strip is those rolls side by side at ONE camera distance &mdash; so the variation you can see is
-    the variation the forest has. Which biome plants which species, and how densely, is a field on the biome entry.</p>
+  <p class="sub">The world is not planted with one oak repeated. Each species is a base model plus procedural
+    re-rolls, and each strip shows those rolls side by side at the same camera distance. The variation you can see is
+    the variation the forest has. Which biome plants which species, and how densely, is a field on the biome
+    entry.</p>
   <div class="strips" data-render="flora"></div>
 </div></section>
 
 <section id="engine"><div class="wrap">
   <h2>Engine</h2>
-  <p class="sub">The terrain is a per-column raycast over a heightmap, JIT-compiled with Numba and run across every core;
-    the GPU path casts the same field per pixel, which is what lets you look straight down over a city and see
-    buildings rather than a tilted map. The full story, in plain language, is in
+  <p class="sub">The terrain is drawn by casting a ray up each screen column over a heightmap. That loop is
+    JIT-compiled with Numba and runs across every core. The GPU path casts the same height field once per pixel
+    instead, which is what lets you look straight down over a city and see buildings rather than a tilted map. The
+    full story, in plain language, is in
     <a href="https://voxelstrike-notes.pages.dev/">the engine write-up</a>.</p>
   <div class="grid">
     <article class="card"><div class="body"><div class="nm">Destructible terrain</div><div class="ds">Every explosion
-      digs a real crater into the heightmap, revealing underground strata. The carve is a fused parallel kernel, so a
-      bomb costs about half a millisecond instead of scaling with the square of its radius.</div></div></article>
+      digs a real crater into the heightmap and exposes the rock layers underneath. The digging runs as one fused,
+      parallel step, so a bomb costs about half a millisecond instead of a cost that grows with the square of its
+      radius.</div></div></article>
     <article class="card"><div class="body"><div class="nm">Damage down to the voxel</div><div class="ds">A hit is
       recorded in the model&rsquo;s own frame, so the mark stays on the plate it struck while the machine yaws, banks
-      and walks. Charred hole, molten rim, and on a battlemech the limb itself comes off.</div></div></article>
-    <article class="card"><div class="body"><div class="nm">One firing solution</div><div class="ds">The HUD lead pip,
-      the gun convergence and the regression tests all read the same solver, so the predicted impact cannot disagree
-      with where rounds land.</div></div></article>
-    <article class="card"><div class="body"><div class="nm">Guidance you can beat</div><div class="ds">Missiles bleed
-      energy in a hard turn, break their seeker gimbal, lose lock behind terrain and chase flares or chaff. The same
-      rules apply to what you fire and what is fired at you.</div></div></article>
-    <article class="card"><div class="body"><div class="nm">Procedural audio</div><div class="ds">No sound files. Every
-      engine, weapon, impact and collapse is synthesized: a voice per vehicle, a footfall per machine, and a hit that
-      tells you whether your round went through the armour or bounced off it.</div></div></article>
-    <article class="card"><div class="body"><div class="nm">Streaming worlds</div><div class="ds">An endless world
-      generated in worker processes running ahead of where you are flying, with settlements, forests and destructible
-      buildings that are a pure function of position rather than of the route you took.</div></div></article>
+      and walks. It leaves a charred hole with a molten rim, and on a battlemech the limb itself comes off.</div></div></article>
+    <article class="card"><div class="body"><div class="nm">One firing solution</div><div class="ds">The HUD&rsquo;s
+      aiming mark (the lead pip), the gun convergence and the regression tests all read the same solver. The predicted
+      impact therefore cannot disagree with where the rounds land.</div></div></article>
+    <article class="card"><div class="body"><div class="nm">Guidance you can beat</div><div class="ds">Missiles lose
+      energy in a hard turn. They can be pulled past what their seeker&rsquo;s gimbal can follow, lose lock behind
+      terrain, and chase flares or chaff. The same rules apply to what you fire and to what is fired at you.</div></div></article>
+    <article class="card"><div class="body"><div class="nm">Procedural audio</div><div class="ds">There are no sound
+      files. Every engine, weapon, impact and collapse is synthesized: a voice for each vehicle, a footfall for each
+      machine, and a hit sound that tells you whether your round went through the armour or bounced off it.</div></div></article>
+    <article class="card"><div class="body"><div class="nm">Streaming worlds</div><div class="ds">The world is
+      endless, generated in worker processes that run ahead of where you are flying. Its settlements, forests and
+      destructible buildings depend only on their position, never on the route you took to reach them.</div></div></article>
   </div>
 </div></section>
 
 <section id="data"><div class="wrap">
   <h2>The numbers<span class="n">read from the source at build time</span></h2>
-  <p class="sub">Every figure here is read out of the game when the data is built &mdash; none of it is transcribed.</p>
+  <p class="sub">Every figure here is read out of the game when the data is built. None of it is copied in by
+    hand.</p>
   <div class="figs">
     <div class="fig"><b data-fact="models"></b><span>Voxel models</span><i>every model the game can build</i></div>
     <div class="fig"><b data-fact="props"></b><span>Destructible props</span><i>one registry entry each</i></div>
     <div class="fig"><b data-fact="vehicles"></b><span>Flyable machines</span><i>helicopters, jets, armour, ships</i></div>
     <div class="fig"><b data-fact="mechs"></b><span>Battlemechs</span><i>each a distinct rig</i></div>
-    <div class="fig"><b data-fact="weapons"></b><span>Weapons</span><i>on a DPS x range x utility curve</i></div>
+    <div class="fig"><b data-fact="weapons"></b><span>Weapons</span><i>balanced on damage rate, range and utility</i></div>
     <div class="fig"><b data-fact="enemies"></b><span>Enemy types</span><i>with their own sensors and intent</i></div>
     <div class="fig"><b data-fact="missions"></b><span>Missions</span><i>plus free flight and sandbox</i></div>
     <div class="fig"><b data-fact="biomes"></b><span>Biomes</span><i>palette, climate and planting per entry</i></div>
@@ -235,18 +257,19 @@
     <div class="fig"><b data-fact="modules"></b><span>Engine modules</span><i>in game/</i></div>
     <div class="fig"><b data-fact="engine_loc"></b><span>Lines of engine</span><i>Python, JIT-compiled where it is hot</i></div>
   </div>
-  <h3>How it is kept honest<small>Correctness is gated by a headless battery that drives the real session &mdash; not
-    by unit tests around it.</small></h3>
+  <h3>How it is kept honest<small>Correctness is gated by a battery of headless checks that drive the real game
+    session, rather than by unit tests wrapped around it.</small></h3>
   <div class="figs" data-render="gate"></div>
-  <p class="sub">A dozen of them, sampled across the battery:</p>
+  <p class="sub">A dozen of those checks, sampled from across the battery:</p>
   <ul class="checks" data-render="checks"></ul>
-  <h3>What was done last<small>Straight from the commit log &mdash; the subject lines in this repository are written as
-    statements about the game, so this is a changelog nobody has to keep.</small></h3>
+  <h3>What was done last<small>Taken straight from the commit log. The subject lines in this repository are written
+    as statements about the game, so the log doubles as a changelog that nobody has to keep by hand.</small></h3>
   <ol class="log" data-render="work"></ol>
 </div></section>
 
 <footer><div class="wrap">
-  <div>Data read from the game&rsquo;s own tables by <code>sitedata.py</code>; the page itself is hand-built.
+  <div>The data is read from the game&rsquo;s own tables by <code>sitedata.py</code>, and the page itself is
+    written by hand.
     How it&rsquo;s built: <a href="https://voxelstrike-notes.pages.dev/">voxelstrike-notes.pages.dev</a></div>
   <div class="stamp" data-render="stamp"></div>
 </div></footer>

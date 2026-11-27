@@ -1,0 +1,8 @@
+{
+ "video": "media/showcase.mp4",
+ "poster": "media/showcase.jpg",
+ "secs": 235.5,
+ "commit": "5870d2c7",
+ "built": "2026-11-27",
+ "shots": "metro_rise,metro_street,civic_hospital,civic_school,more_rows,cathedral_orbit,stadium_orbit,more_rows_b,infra_rows,vehicles_row,vehicles_close,parade,damage_yard,tower_wide,fall_metro,tower_low,fall_hospital,fall_cathedral,tower_high,fall_power,fall_museum,fall_school,fall_hangar,craters_low,craters_top,bridge_side,bridge_under,bridge_deck,bridge_slow,power_side,power_under,dam_down,dam_side,dam_crest,dam_slow,dam_top"
+}

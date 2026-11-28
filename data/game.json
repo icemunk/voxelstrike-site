@@ -1,22 +1,22 @@
 {
  "build": {
   "stamp": "built 2026-11-27",
-  "commit": "1e715771"
+  "commit": "c06c0932"
  },
  "counts": {
   "vehicles": 66,
   "mechs": 14,
   "weapons": 104,
   "missions": 26,
-  "models": 729,
-  "props": 178,
+  "models": 854,
+  "props": 198,
   "biomes": 14,
   "presets": 26,
   "enemies": 60,
   "ordnance": 12,
   "flora": 30,
-  "scenery": 191,
-  "carded": 354
+  "scenery": 220,
+  "carded": 383
  },
  "clips": [
   {
@@ -5912,6 +5912,20 @@
      ]
     },
     {
+     "key": "prop_airport_terminal",
+     "name": "AIRPORT TERMINAL",
+     "desc": "Airport terminal, version 1: a regional terminal with its control tower.",
+     "media": "media/prop_airport_terminal_sheet.png",
+     "tags": [
+      "260 hp",
+      "concrete",
+      "pancakes",
+      "26u hull",
+      "22u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
      "key": "prop_ammo_depot",
      "name": "AMMO DEPOT",
      "desc": "Ammunition depot, version 1: three igloo magazines.",
@@ -5943,13 +5957,14 @@
      "key": "prop_barn",
      "name": "BARN",
      "desc": "Farm barn: red board-and-batten on a stone footing, a gambrel roof, white-trimmed double doors with the X brace, a hayloft door under a hay hood, and a cupola. It pancakes or collapses when destroyed.",
-     "media": "media/prop_barn.gif",
+     "media": "media/prop_barn_sheet.png",
      "tags": [
       "60 hp",
       "wood",
       "pancakes",
       "6u hull",
-      "12u tall"
+      "12u tall",
+      "4 rolls shown"
      ]
     },
     {
@@ -6049,6 +6064,20 @@
      ]
     },
     {
+     "key": "prop_checkpoint",
+     "name": "CHECKPOINT",
+     "desc": "Checkpoint, version 1: a sandbagged booth with its barrier.",
+     "media": "media/prop_checkpoint_sheet.png",
+     "tags": [
+      "110 hp",
+      "concrete",
+      "pancakes",
+      "13u hull",
+      "6u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
      "key": "prop_chimney",
      "name": "CHIMNEY",
      "desc": "Industrial smokestack, or chimney.",
@@ -6066,13 +6095,14 @@
      "key": "prop_church",
      "name": "CHURCH",
      "desc": "Village church: a low nave with a tall square tower and a tapering spire. It is the settlement landmark you navigate by, and it topples rather than pancakes.",
-     "media": "media/prop_church.gif",
+     "media": "media/prop_church_sheet.png",
      "tags": [
       "130 hp",
       "concrete",
       "topples",
       "5u hull",
-      "28u tall"
+      "28u tall",
+      "4 rolls shown"
      ]
     },
     {
@@ -6185,6 +6215,20 @@
      ]
     },
     {
+     "key": "prop_data_centre",
+     "name": "DATA CENTRE",
+     "desc": "Data centre, version 1: a windowless hall with its chillers.",
+     "media": "media/prop_data_centre_sheet.png",
+     "tags": [
+      "240 hp",
+      "concrete",
+      "pancakes",
+      "23u hull",
+      "12u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
      "key": "prop_derrick",
      "name": "DERRICK",
      "desc": "Oil derrick: a braced lattice on its substructure and drill floor, a monkey board with racked pipe, the crown and travelling block, drawworks, a doghouse and a pipe ramp.",
@@ -6201,13 +6245,14 @@
      "key": "prop_factory",
      "name": "FACTORY",
      "desc": "Factory hall: coursed brick with pilasters and arched windows, a sawtooth roof of slated teeth with glazed north lights, a banded chimney, two docks, and an open drive-in door to a walkable floor with columns and a gantry crane. It pancakes.",
-     "media": "media/prop_factory.gif",
+     "media": "media/prop_factory_sheet.png",
      "tags": [
       "185 hp",
       "concrete",
       "pancakes",
       "21u hull",
-      "29u tall"
+      "29u tall",
+      "4 rolls shown"
      ]
     },
     {
@@ -6251,6 +6296,20 @@
      ]
     },
     {
+     "key": "prop_field_hospital",
+     "name": "FIELD HOSPITAL",
+     "desc": "Field hospital, version 1: a tent hospital with red crosses.",
+     "media": "media/prop_field_hospital_sheet.png",
+     "tags": [
+      "120 hp",
+      "wood",
+      "pancakes",
+      "18u hull",
+      "7u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
      "key": "prop_fire_lookout",
      "name": "FIRE LOOKOUT",
      "desc": "Fire lookout tower, version 1: a timber tower.",
@@ -6261,6 +6320,20 @@
       "pancakes",
       "4u hull",
       "24u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
+     "key": "prop_freight_yard",
+     "name": "FREIGHT YARD",
+     "desc": "Freight yard, version 1: container stacks under a gantry crane.",
+     "media": "media/prop_freight_yard_sheet.png",
+     "tags": [
+      "220 hp",
+      "metal",
+      "pancakes",
+      "26u hull",
+      "15u tall",
       "4 rolls shown"
      ]
     },
@@ -6349,13 +6422,14 @@
      "key": "prop_hangar",
      "name": "HANGAR",
      "desc": "Aircraft hangar: a vault sheeted bay by bay with rooflights and ribs, window strips, a sheeted end wall, and six sliding leaves with one bay open to a walkable floor inside. It is wide, so it pancakes.",
-     "media": "media/prop_hangar.gif",
+     "media": "media/prop_hangar_sheet.png",
      "tags": [
       "150 hp",
       "metal",
       "pancakes",
       "24u hull",
-      "32u tall"
+      "32u tall",
+      "4 rolls shown"
      ]
     },
     {
@@ -6442,6 +6516,20 @@
      ]
     },
     {
+     "key": "prop_motorway_services",
+     "name": "MOTORWAY SERVICES",
+     "desc": "Motorway services, version 1: a forecourt and a food court.",
+     "media": "media/prop_motorway_services_sheet.png",
+     "tags": [
+      "160 hp",
+      "concrete",
+      "pancakes",
+      "24u hull",
+      "14u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
      "key": "prop_museum",
      "name": "MUSEUM",
      "desc": "Museum, version 1: a classical gallery with a six-column portico.",
@@ -6452,6 +6540,20 @@
       "pancakes",
       "17u hull",
       "11u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
+     "key": "prop_nuclear_plant",
+     "name": "NUCLEAR PLANT",
+     "desc": "Nuclear power station, version 1: two domes and a cooling tower.",
+     "media": "media/prop_nuclear_plant_sheet.png",
+     "tags": [
+      "520 hp",
+      "concrete",
+      "pancakes",
+      "27u hull",
+      "28u tall",
       "4 rolls shown"
      ]
     },
@@ -6672,6 +6774,20 @@
      ]
     },
     {
+     "key": "prop_scrapyard",
+     "name": "SCRAPYARD",
+     "desc": "Scrapyard, version 1: car stacks and a crusher.",
+     "media": "media/prop_scrapyard_sheet.png",
+     "tags": [
+      "200 hp",
+      "metal",
+      "pancakes",
+      "24u hull",
+      "6u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
      "key": "prop_shed",
      "name": "SHED",
      "desc": "Small outbuilding or tractor shelter, with a mono-pitch roof so it reads differently from the peaked dwellings.",
@@ -6689,13 +6805,14 @@
      "key": "prop_shop",
      "name": "SHOP",
      "desc": "Small corner shop building.",
-     "media": "media/prop_shop.gif",
+     "media": "media/prop_shop_sheet.png",
      "tags": [
       "48 hp",
       "wood",
       "pancakes",
       "4u hull",
-      "5u tall"
+      "5u tall",
+      "4 rolls shown"
      ]
     },
     {
@@ -6910,13 +7027,14 @@
      "key": "prop_watermill",
      "name": "WATERMILL",
      "desc": "Watermill: a stone mill house with a big undershot wheel on its flank. It belongs on a river bank.",
-     "media": "media/prop_watermill.gif",
+     "media": "media/prop_watermill_sheet.png",
      "tags": [
       "96 hp",
       "concrete",
       "pancakes",
       "4u hull",
-      "9u tall"
+      "9u tall",
+      "4 rolls shown"
      ]
     },
     {
@@ -6937,13 +7055,14 @@
      "key": "prop_windmill",
      "name": "WINDMILL",
      "desc": "Old farm windmill: a wooden tower with spinning sail blades.",
-     "media": "media/prop_windmill.gif",
+     "media": "media/prop_windmill_sheet.png",
      "tags": [
       "70 hp",
       "wood",
       "topples",
       "7u hull",
-      "32u tall"
+      "32u tall",
+      "4 rolls shown"
      ]
     },
     {
@@ -6967,18 +7086,49 @@
     {
      "key": "prop_ambulance",
      "name": "AMBULANCE",
-     "desc": "",
-     "media": "media/prop_ambulance.png",
+     "desc": "Ambulance, version 1: a van with its box body.",
+     "media": "media/prop_ambulance_sheet.png",
+     "tags": [
+      "scenery",
+      "3u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
+     "key": "prop_ambulance_f",
+     "name": "AMBULANCE F",
+     "desc": "Ambulance, version 1: a van with its box body, its lights at the other half of the flash.",
+     "media": "media/prop_ambulance_f.png",
      "tags": [
       "scenery",
       "3u tall"
      ]
     },
     {
-     "key": "prop_ambulance_f",
-     "name": "AMBULANCE F",
-     "desc": "",
-     "media": "media/prop_ambulance_f.png",
+     "key": "prop_ambulance_v1_f",
+     "name": "AMBULANCE V1 F",
+     "desc": "Ambulance, version 2: a box-body module on a truck cab, its lights at the other half of the flash.",
+     "media": "media/prop_ambulance_v1_f.png",
+     "tags": [
+      "scenery",
+      "3u tall"
+     ]
+    },
+    {
+     "key": "prop_ambulance_v2_f",
+     "name": "AMBULANCE V2 F",
+     "desc": "Ambulance, version 3: a rapid-response car, its lights at the other half of the flash.",
+     "media": "media/prop_ambulance_v2_f.png",
+     "tags": [
+      "scenery",
+      "2u tall"
+     ]
+    },
+    {
+     "key": "prop_ambulance_v3_f",
+     "name": "AMBULANCE V3 F",
+     "desc": "Ambulance, version 4: a 4x4 off-road ambulance, its lights at the other half of the flash.",
+     "media": "media/prop_ambulance_v3_f.png",
      "tags": [
       "scenery",
       "3u tall"
@@ -7005,6 +7155,34 @@
       "pancakes",
       "5u hull",
       "12u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
+     "key": "prop_armoured_van",
+     "name": "ARMOURED VAN",
+     "desc": "Armoured van, version 1: a cash-in-transit van.",
+     "media": "media/prop_armoured_van_sheet.png",
+     "tags": [
+      "70 hp",
+      "metal",
+      "shreds",
+      "2u hull",
+      "3u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
+     "key": "prop_army_truck",
+     "name": "ARMY TRUCK",
+     "desc": "Army truck, version 1: a cargo truck under its canvas tilt.",
+     "media": "media/prop_army_truck_sheet.png",
+     "tags": [
+      "60 hp",
+      "metal",
+      "shreds",
+      "3u hull",
+      "3u tall",
       "4 rolls shown"
      ]
     },
@@ -7153,7 +7331,7 @@
     {
      "key": "prop_camper",
      "name": "CAMPER",
-     "desc": "",
+     "desc": "Camper, version 1: a motorhome with its over-cab bed.",
      "media": "media/prop_camper_sheet.png",
      "tags": [
       "40 hp",
@@ -7167,7 +7345,7 @@
     {
      "key": "prop_car_transporter",
      "name": "CAR TRANSPORTER",
-     "desc": "",
+     "desc": "Car transporter, version 1: two decks of six cars.",
      "media": "media/prop_car_transporter_sheet.png",
      "tags": [
       "62 hp",
@@ -7181,7 +7359,7 @@
     {
      "key": "prop_coach",
      "name": "COACH",
-     "desc": "",
+     "desc": "Bus or coach, version 1: a double-decker.",
      "media": "media/prop_coach_sheet.png",
      "tags": [
       "58 hp",
@@ -7207,6 +7385,20 @@
      ]
     },
     {
+     "key": "prop_crane_truck",
+     "name": "CRANE TRUCK",
+     "desc": "Crane truck or works rig, version 1: a mobile crane with its boom folded.",
+     "media": "media/prop_crane_truck_sheet.png",
+     "tags": [
+      "66 hp",
+      "metal",
+      "shreds",
+      "4u hull",
+      "3u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
      "key": "prop_crash_barrier",
      "name": "CRASH BARRIER",
      "desc": "Crash barrier: a run of steel Armco along a highway shoulder.",
@@ -7221,7 +7413,7 @@
     {
      "key": "prop_delivery_van",
      "name": "DELIVERY VAN",
-     "desc": "",
+     "desc": "Delivery van, version 1: a box van with its tail lift.",
      "media": "media/prop_delivery_van_sheet.png",
      "tags": [
       "36 hp",
@@ -7300,7 +7492,7 @@
     {
      "key": "prop_farm_rig",
      "name": "FARM RIG",
-     "desc": "",
+     "desc": "Tractor and trailer, version 1: a trailer of hay bales.",
      "media": "media/prop_farm_rig_sheet.png",
      "tags": [
       "44 hp",
@@ -7326,18 +7518,49 @@
     {
      "key": "prop_fire_engine",
      "name": "FIRE ENGINE",
-     "desc": "",
-     "media": "media/prop_fire_engine.png",
+     "desc": "Fire engine, version 1: a pump ladder with its crew cab.",
+     "media": "media/prop_fire_engine_sheet.png",
+     "tags": [
+      "scenery",
+      "3u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
+     "key": "prop_fire_engine_f",
+     "name": "FIRE ENGINE F",
+     "desc": "Fire engine, version 1: a pump ladder with its crew cab, its lights at the other half of the flash.",
+     "media": "media/prop_fire_engine_f.png",
      "tags": [
       "scenery",
       "3u tall"
      ]
     },
     {
-     "key": "prop_fire_engine_f",
-     "name": "FIRE ENGINE F",
-     "desc": "",
-     "media": "media/prop_fire_engine_f.png",
+     "key": "prop_fire_engine_v1_f",
+     "name": "FIRE ENGINE V1 F",
+     "desc": "Fire engine, version 2: an aerial ladder platform, the boom folded over the cab, its lights at the other half of the flash.",
+     "media": "media/prop_fire_engine_v1_f.png",
+     "tags": [
+      "scenery",
+      "3u tall"
+     ]
+    },
+    {
+     "key": "prop_fire_engine_v2_f",
+     "name": "FIRE ENGINE V2 F",
+     "desc": "Fire engine, version 3: a rescue tender with its roof gear and light mast, its lights at the other half of the flash.",
+     "media": "media/prop_fire_engine_v2_f.png",
+     "tags": [
+      "scenery",
+      "3u tall"
+     ]
+    },
+    {
+     "key": "prop_fire_engine_v3_f",
+     "name": "FIRE ENGINE V3 F",
+     "desc": "Fire engine, version 4: an airport crash tender with its monitors, its lights at the other half of the flash.",
+     "media": "media/prop_fire_engine_v3_f.png",
      "tags": [
       "scenery",
       "3u tall"
@@ -7384,7 +7607,7 @@
     {
      "key": "prop_food_van",
      "name": "FOOD VAN",
-     "desc": "",
+     "desc": "Street-food van, version 1: an ice-cream van with a cone on its roof.",
      "media": "media/prop_food_van_sheet.png",
      "tags": [
       "34 hp",
@@ -7500,6 +7723,20 @@
      ]
     },
     {
+     "key": "prop_horsebox",
+     "name": "HORSEBOX",
+     "desc": "Horsebox, version 1: a horse lorry with its living area over the cab.",
+     "media": "media/prop_horsebox_sheet.png",
+     "tags": [
+      "50 hp",
+      "metal",
+      "shreds",
+      "3u hull",
+      "3u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
      "key": "prop_ice_floe",
      "name": "ICE FLOE",
      "desc": "Ice floe: a flat, pale pan of sea ice with a bevelled rim and meltwater cracks.",
@@ -7526,6 +7763,20 @@
      ]
     },
     {
+     "key": "prop_limousine",
+     "name": "LIMOUSINE",
+     "desc": "Limousine, version 1: a white stretch limousine.",
+     "media": "media/prop_limousine_sheet.png",
+     "tags": [
+      "30 hp",
+      "metal",
+      "shreds",
+      "2u hull",
+      "2u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
      "key": "prop_locomotive",
      "name": "LOCOMOTIVE",
      "desc": "Diesel locomotive: long, heavy and cab-ended. It heads a freight train.",
@@ -7542,13 +7793,27 @@
     {
      "key": "prop_logging_truck",
      "name": "LOGGING TRUCK",
-     "desc": "",
+     "desc": "Logging truck, version 1: a long load of whole trunks.",
      "media": "media/prop_logging_truck_sheet.png",
      "tags": [
       "62 hp",
       "metal",
       "shreds",
       "4u hull",
+      "3u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
+     "key": "prop_milk_tanker",
+     "name": "MILK TANKER",
+     "desc": "Tanker, version 1: a polished milk tanker.",
+     "media": "media/prop_milk_tanker_sheet.png",
+     "tags": [
+      "58 hp",
+      "metal",
+      "shreds",
+      "3u hull",
       "3u tall",
       "4 rolls shown"
      ]
@@ -7567,13 +7832,14 @@
      "key": "prop_monastery",
      "name": "MONASTERY",
      "desc": "",
-     "media": "media/prop_monastery.png",
+     "media": "media/prop_monastery_sheet.png",
      "tags": [
       "360 hp",
       "concrete",
       "pancakes",
       "22u hull",
-      "38u tall"
+      "38u tall",
+      "4 rolls shown"
      ]
     },
     {
@@ -7599,6 +7865,20 @@
       "pancakes",
       "11u hull",
       "9u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
+     "key": "prop_motorbike",
+     "name": "MOTORBIKE",
+     "desc": "Motorbike, version 1: a sports bike.",
+     "media": "media/prop_motorbike_sheet.png",
+     "tags": [
+      "12 hp",
+      "metal",
+      "shreds",
+      "1u hull",
+      "1u tall",
       "4 rolls shown"
      ]
     },
@@ -7651,6 +7931,20 @@
      ]
     },
     {
+     "key": "prop_pickup_camper",
+     "name": "PICKUP CAMPER",
+     "desc": "Pickup on holiday, version 1: a pickup with a camper top.",
+     "media": "media/prop_pickup_camper_sheet.png",
+     "tags": [
+      "36 hp",
+      "metal",
+      "shreds",
+      "2u hull",
+      "3u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
      "key": "prop_pipe_rack",
      "name": "PIPE RACK",
      "desc": "Pipe rack: two steel A-frames carrying a bundle of insulated process pipes.",
@@ -7665,21 +7959,52 @@
     {
      "key": "prop_police_car",
      "name": "POLICE CAR",
-     "desc": "",
-     "media": "media/prop_police_car.png",
+     "desc": "Police car, version 1: a white patrol saloon.",
+     "media": "media/prop_police_car_sheet.png",
+     "tags": [
+      "scenery",
+      "3u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
+     "key": "prop_police_car_f",
+     "name": "POLICE CAR F",
+     "desc": "Police car, version 1: a white patrol saloon, its lights at the other half of the flash.",
+     "media": "media/prop_police_car_f.png",
      "tags": [
       "scenery",
       "3u tall"
      ]
     },
     {
-     "key": "prop_police_car_f",
-     "name": "POLICE CAR F",
-     "desc": "",
-     "media": "media/prop_police_car_f.png",
+     "key": "prop_police_car_v1_f",
+     "name": "POLICE CAR V1 F",
+     "desc": "Police car, version 2: a highway-patrol estate, its lights at the other half of the flash.",
+     "media": "media/prop_police_car_v1_f.png",
+     "tags": [
+      "scenery",
+      "2u tall"
+     ]
+    },
+    {
+     "key": "prop_police_car_v2_f",
+     "name": "POLICE CAR V2 F",
+     "desc": "Police car, version 3: a van with its cage, its lights at the other half of the flash.",
+     "media": "media/prop_police_car_v2_f.png",
      "tags": [
       "scenery",
       "3u tall"
+     ]
+    },
+    {
+     "key": "prop_police_car_v3_f",
+     "name": "POLICE CAR V3 F",
+     "desc": "Police car, version 4: a 4x4 carrying a police motorcycle, its lights at the other half of the flash.",
+     "media": "media/prop_police_car_v3_f.png",
+     "tags": [
+      "scenery",
+      "2u tall"
      ]
     },
     {
@@ -7692,6 +8017,20 @@
       "ice",
       "shreds",
       "5u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
+     "key": "prop_quad_bike",
+     "name": "QUAD BIKE",
+     "desc": "Quad bike or buggy, version 1: a quad bike with its rider.",
+     "media": "media/prop_quad_bike_sheet.png",
+     "tags": [
+      "16 hp",
+      "metal",
+      "shreds",
+      "1u hull",
+      "2u tall",
       "4 rolls shown"
      ]
     },
@@ -7724,7 +8063,7 @@
     {
      "key": "prop_refuse_truck",
      "name": "REFUSE TRUCK",
-     "desc": "",
+     "desc": "Refuse truck, version 1: a rear loader with its bin lifts.",
      "media": "media/prop_refuse_truck_sheet.png",
      "tags": [
       "56 hp",
@@ -7780,13 +8119,14 @@
      "key": "prop_ruined_castle",
      "name": "RUINED CASTLE",
      "desc": "",
-     "media": "media/prop_ruined_castle.png",
+     "media": "media/prop_ruined_castle_sheet.png",
      "tags": [
       "520 hp",
       "concrete",
       "pancakes",
       "30u hull",
-      "37u tall"
+      "37u tall",
+      "4 rolls shown"
      ]
     },
     {
@@ -7804,7 +8144,7 @@
     {
      "key": "prop_school_bus",
      "name": "SCHOOL BUS",
-     "desc": "",
+     "desc": "School bus, version 1: the long yellow bus with its bonnet.",
      "media": "media/prop_school_bus_sheet.png",
      "tags": [
       "56 hp",
@@ -7855,6 +8195,20 @@
      ]
     },
     {
+     "key": "prop_snowplough",
+     "name": "SNOWPLOUGH",
+     "desc": "Snowplough, version 1: a lorry with its front plough and salt spreader.",
+     "media": "media/prop_snowplough_sheet.png",
+     "tags": [
+      "60 hp",
+      "metal",
+      "shreds",
+      "3u hull",
+      "3u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
      "key": "prop_spool_rack",
      "name": "SPOOL RACK",
      "desc": "Cable spool rack: a low steel frame holding three big wooden cable drums.",
@@ -7864,6 +8218,20 @@
       "metal",
       "shreds",
       "4u tall"
+     ]
+    },
+    {
+     "key": "prop_sports_car",
+     "name": "SPORTS CAR",
+     "desc": "Sports car, version 1: a low wedge supercar.",
+     "media": "media/prop_sports_car_sheet.png",
+     "tags": [
+      "28 hp",
+      "metal",
+      "shreds",
+      "2u hull",
+      "1u tall",
+      "4 rolls shown"
      ]
     },
     {
@@ -7894,7 +8262,7 @@
     {
      "key": "prop_suv",
      "name": "SUV",
-     "desc": "",
+     "desc": "SUV, version 1: a boxy four-by-four with its spare wheel.",
      "media": "media/prop_suv_sheet.png",
      "tags": [
       "32 hp",
@@ -7919,6 +8287,20 @@
      ]
     },
     {
+     "key": "prop_tank_transporter",
+     "name": "TANK TRANSPORTER",
+     "desc": "Tank transporter, version 1: carrying a battle tank.",
+     "media": "media/prop_tank_transporter_sheet.png",
+     "tags": [
+      "70 hp",
+      "metal",
+      "shreds",
+      "5u hull",
+      "4u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
      "key": "prop_tanker_truck",
      "name": "TANKER TRUCK",
      "desc": "Fuel tanker truck: semi running gear under a cylindrical tank.",
@@ -7935,7 +8317,7 @@
     {
      "key": "prop_taxi",
      "name": "TAXI",
-     "desc": "",
+     "desc": "Taxi, version 1: a yellow saloon.",
      "media": "media/prop_taxi_sheet.png",
      "tags": [
       "30 hp",
@@ -8036,7 +8418,7 @@
     {
      "key": "prop_works_truck",
      "name": "WORKS TRUCK",
-     "desc": "",
+     "desc": "Works truck, version 1: a cement mixer.",
      "media": "media/prop_works_truck_sheet.png",
      "tags": [
       "60 hp",
@@ -8464,8 +8846,8 @@
  ],
  "numbers": {
   "facts": {
-   "models": 729,
-   "props": 178,
+   "models": 854,
+   "props": 198,
    "vehicles": 66,
    "mechs": 14,
    "weapons": 104,
@@ -8474,14 +8856,14 @@
    "scenarios": 7,
    "biomes": 14,
    "presets": 26,
-   "engine_loc": 176030,
-   "modules": 104,
+   "engine_loc": 182292,
+   "modules": 106,
    "checks": 1088,
    "checks_pass": 1086,
    "checks_secs": 7241.236816883087,
    "checks_partial": false,
-   "lessons": 1797,
-   "log_lines": 40917,
+   "lessons": 1803,
+   "log_lines": 41192,
    "perf": {
     "terrain": {
      "kernel_ms": 0.292,
@@ -8554,74 +8936,74 @@
   ],
   "work": [
    {
-    "sha": "1e715771",
+    "sha": "c06c0932",
     "date": "2026-11-27",
-    "subject": "site rebuild: only the stale stages, then the data"
+    "subject": "site rebuild: clear replaced pictures and stamp shared sources after the stale stages"
    },
    {
-    "sha": "97cd1512",
+    "sha": "b20a6ede",
     "date": "2026-11-27",
-    "subject": "grain elevator v2 under the voxel cap; a shorter LANDMARKS row label"
+    "subject": "docs: emergency vehicles in versions; the fifth traffic round"
    },
    {
-    "sha": "460a3ac3",
+    "sha": "4fd3b876",
     "date": "2026-11-27",
-    "subject": "docs: the older one-offs in four versions"
+    "subject": "wreck check: a heavy traffic vehicle is blasted till it goes, then its hull is asked for"
    },
    {
-    "sha": "ef163074",
+    "sha": "a819bb21",
     "date": "2026-11-27",
-    "subject": "inventory: the older one-offs' versions"
+    "subject": "docs: eight new kinds, airports to checkpoints"
    },
    {
-    "sha": "b61ec518",
+    "sha": "5d042528",
     "date": "2026-11-27",
-    "subject": "versions pics: every version of a row, standing, on the GPU"
+    "subject": "eight new kinds in four versions: airport, freight yard, nuclear plant, services, data centre, scrapyard, field hospital, checkpoint"
    },
    {
-    "sha": "20e316cf",
+    "sha": "5a9bacfc",
     "date": "2026-11-27",
-    "subject": "the older one-offs in four versions: monument, lighthouse, chimney, silos, grain elevator, parking garage, cooling tower, research hut, water tower"
+    "subject": "turnaround pics: the fifth round and the emergency versions as sets; versions pics back as main has it"
    },
    {
-    "sha": "f38cc829",
+    "sha": "b4e40dd1",
     "date": "2026-11-27",
-    "subject": "the new kinds on the streamed world and in the showcase; two checks know a building falls in pieces"
+    "subject": "emergency vehicles in four versions each, lights flashing; the fifth traffic round: limos, horseboxes, tankers, pickups, quads, crane rigs"
    },
    {
-    "sha": "665bbc98",
+    "sha": "5aed977d",
     "date": "2026-11-27",
-    "subject": "docs: every building comes down as itself; eight new kinds"
+    "subject": "full 3D detail on today's models: filmed on every side, backs/roofs/ends detailed, weak spots fixed"
    },
    {
-    "sha": "bb782120",
+    "sha": "2926a1ee",
     "date": "2026-11-27",
-    "subject": "eight new buildings in four versions: barracks, command bunker, radar station, ammo depot (cooks off), refinery (burns), bank, cinema, mall; bases have their own; TEST RANGE row; check"
+    "subject": "docs: more older one-offs in four versions"
    },
    {
-    "sha": "d93732ae",
+    "sha": "dce4eb9a",
     "date": "2026-11-27",
-    "subject": "witnesses: buildfall"
+    "subject": "destruction registry: a version stated as built otherwise is not drift"
    },
    {
-    "sha": "0398453c",
+    "sha": "29e08879",
     "date": "2026-11-27",
-    "subject": "buildfall: a piece's tilt bounded by the building's height; pieces crush into the pile"
+    "subject": "civilian vehicles, round four: sports cars, motorbikes, army trucks, tank transporters, armoured vans, snowploughs"
    },
    {
-    "sha": "a3d4493b",
+    "sha": "5dec643a",
     "date": "2026-11-27",
-    "subject": "check: a building comes down in pieces of itself"
+    "subject": "more older one-offs in four versions: church, factory, hangar, shop, barn, windmill, watermill, monastery, castle"
    },
    {
-    "sha": "0108fb5a",
+    "sha": "88315b36",
     "date": "2026-11-27",
-    "subject": "buildfall: broken pieces, a lower standing corner; the settled pieces are the heap (no bake)"
+    "subject": "log: the public gallery rebuilt"
    },
    {
-    "sha": "dde855bd",
+    "sha": "6080a170",
     "date": "2026-11-27",
-    "subject": "buildfall pics: a map to start from"
+    "subject": "site: the gallery rebuilt -- every new building, version and vehicle on the page (428 files)"
    }
   ]
  }

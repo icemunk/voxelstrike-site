@@ -29,6 +29,6 @@ export function renderTrailer(frame, links, site, trailer, label = "VoxelStrike 
     links.append(h("a", {href: site.trailer.youtube_url, rel: "noopener"}, "Watch in 1080p60 on YouTube"));
   }
   if (trailer && trailer.video) {
-    links.append(" ", h("a", {href: trailer.video, download: true}, "Download (720p, MP4)"));
+    links.append(" ", h("a", {href: trailer.video, download: true}, `Download (${trailer.size || "720p"}, MP4)`));
   }
 }

@@ -6,6 +6,7 @@
 //   data/explosions.json the short film of the explosions (optional)
 //   data/kilotons.json the film of the kiloton explosions (optional)
 //   data/blasts.json  five clips of explosions (optional)
+//   data/ladder.json  the explosions from small to large (optional)
 //   data/draft.json    the newest draft of that film (optional)
 
 import {sections} from "./sections.js";
@@ -17,11 +18,12 @@ import {fmt} from "./ui.js";
 const load = (url) => fetch(url, {cache: "no-cache"}).then((r) => (r.ok ? r.json() : null)).catch(() => null);
 
 async function boot() {
-  const [site, data, trailer, showcase, draft, boom, kilo, blasts] = await Promise.all([load("site.json"), load("data/game.json"),
+  const [site, data, trailer, showcase, draft, boom, kilo, blasts, ladder] = await Promise.all([load("site.json"), load("data/game.json"),
                                                    load("data/trailer.json"), load("data/showcase.json"),
                                                    load("data/draft.json"), load("data/explosions.json"),
                                                    load("data/kilotons.json"),
-                                                   load("data/blasts.json")]);
+                                                   load("data/blasts.json"),
+                                                   load("data/ladder.json")]);
   const cfg = site || {};
   for (const id of cfg.hide_sections || []) {
     const s = document.getElementById(id);
@@ -39,6 +41,8 @@ async function boot() {
                 document.querySelector('[data-render="trailer-boom-links"]'), {}, boom, "VoxelStrike: explosions");
   renderTrailer(document.querySelector('[data-render="trailer-kt"]'),
                 document.querySelector('[data-render="trailer-kt-links"]'), {}, kilo, "VoxelStrike: from 1 kiloton to 1 megaton");
+  renderTrailer(document.querySelector('[data-render="trailer-ladder"]'),
+                document.querySelector('[data-render="trailer-ladder-links"]'), {}, ladder, "VoxelStrike: from 200 tons to 500 megatons");
   for (const c of (blasts && blasts.clips) || []) {
     const f = document.querySelector(`[data-render="blast-${c.key}"]`), l = document.querySelector(`[data-render="blast-${c.key}-links"]`);
     if (f && l) renderTrailer(f, l, {}, c, "VoxelStrike: " + c.title);

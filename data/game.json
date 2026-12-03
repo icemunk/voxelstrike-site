@@ -1,22 +1,22 @@
 {
  "build": {
-  "stamp": "built 2026-11-27",
-  "commit": "c06c0932"
+  "stamp": "built 2026-11-28",
+  "commit": "cecc40ae"
  },
  "counts": {
   "vehicles": 66,
   "mechs": 14,
   "weapons": 104,
   "missions": 26,
-  "models": 854,
-  "props": 198,
+  "models": 982,
+  "props": 230,
   "biomes": 14,
   "presets": 26,
   "enemies": 60,
   "ordnance": 12,
   "flora": 30,
-  "scenery": 220,
-  "carded": 383
+  "scenery": 252,
+  "carded": 415
  },
  "clips": [
   {
@@ -5940,6 +5940,20 @@
      ]
     },
     {
+     "key": "prop_amphitheatre",
+     "name": "AMPHITHEATRE",
+     "desc": "Ancient ruins, version 1: a Roman amphitheatre, broken open.",
+     "media": "media/prop_amphitheatre_sheet.png",
+     "tags": [
+      "300 hp",
+      "concrete",
+      "pancakes",
+      "24u hull",
+      "13u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
      "key": "prop_bank",
      "name": "BANK",
      "desc": "Bank, version 1: a classical temple front.",
@@ -5992,6 +6006,34 @@
       "topples",
       "6u hull",
       "17u tall"
+     ]
+    },
+    {
+     "key": "prop_buddhist_temple",
+     "name": "BUDDHIST TEMPLE",
+     "desc": "Buddhist temple, version 1: a great white dagoba.",
+     "media": "media/prop_buddhist_temple_sheet.png",
+     "tags": [
+      "150 hp",
+      "concrete",
+      "pancakes",
+      "22u hull",
+      "28u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
+     "key": "prop_cable_car_station",
+     "name": "CABLE CAR STATION",
+     "desc": "Cable car station, version 1: a gondola valley station.",
+     "media": "media/prop_cable_car_station_sheet.png",
+     "tags": [
+      "130 hp",
+      "metal",
+      "pancakes",
+      "22u hull",
+      "10u tall",
+      "4 rolls shown"
      ]
     },
     {
@@ -6144,6 +6186,20 @@
       "topples",
       "4u hull",
       "42u tall"
+     ]
+    },
+    {
+     "key": "prop_container_terminal",
+     "name": "CONTAINER TERMINAL",
+     "desc": "Container terminal, version 1: a quay under two ship-to-shore cranes.",
+     "media": "media/prop_container_terminal_sheet.png",
+     "tags": [
+      "230 hp",
+      "metal",
+      "pancakes",
+      "26u hull",
+      "27u tall",
+      "4 rolls shown"
      ]
     },
     {
@@ -6474,6 +6530,34 @@
      ]
     },
     {
+     "key": "prop_hydro_station",
+     "name": "HYDRO STATION",
+     "desc": "Hydro power station, version 1: a gravity dam and its spillway.",
+     "media": "media/prop_hydro_station_sheet.png",
+     "tags": [
+      "420 hp",
+      "concrete",
+      "pancakes",
+      "25u hull",
+      "25u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
+     "key": "prop_launch_pad",
+     "name": "LAUNCH PAD",
+     "desc": "Rocket launch pad, version 1: a rocket under its service tower.",
+     "media": "media/prop_launch_pad_sheet.png",
+     "tags": [
+      "200 hp",
+      "concrete",
+      "pancakes",
+      "24u hull",
+      "43u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
      "key": "prop_lighthouse",
      "name": "LIGHTHOUSE",
      "desc": "Coastal lighthouse: a banded tapering tower, a gallery rail, a glazed lantern room and the keeper's building at the base. It is slim and tall, so it topples.",
@@ -6502,6 +6586,34 @@
      ]
     },
     {
+     "key": "prop_mine_headframe",
+     "name": "MINE HEADFRAME",
+     "desc": "Colliery, version 1: a steel lattice headframe.",
+     "media": "media/prop_mine_headframe_sheet.png",
+     "tags": [
+      "200 hp",
+      "concrete",
+      "pancakes",
+      "22u hull",
+      "22u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
+     "key": "prop_missile_silo",
+     "name": "MISSILE SILO",
+     "desc": "Missile silo, version 1: a closed silo under its sliding door.",
+     "media": "media/prop_missile_silo_sheet.png",
+     "tags": [
+      "640 hp",
+      "concrete",
+      "pancakes",
+      "23u hull",
+      "8u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
      "key": "prop_monument",
      "name": "MONUMENT",
      "desc": "Stone monument, or obelisk.",
@@ -6512,6 +6624,20 @@
       "topples",
       "4u hull",
       "23u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
+     "key": "prop_mosque",
+     "name": "MOSQUE",
+     "desc": "Mosque, version 1: a great dome and four minarets.",
+     "media": "media/prop_mosque_sheet.png",
+     "tags": [
+      "170 hp",
+      "concrete",
+      "pancakes",
+      "23u hull",
+      "30u tall",
       "4 rolls shown"
      ]
     },
@@ -6554,6 +6680,34 @@
       "pancakes",
       "27u hull",
       "28u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
+     "key": "prop_observatory",
+     "name": "OBSERVATORY",
+     "desc": "Observatory, version 1: a great dome on its drum.",
+     "media": "media/prop_observatory_sheet.png",
+     "tags": [
+      "170 hp",
+      "concrete",
+      "pancakes",
+      "19u hull",
+      "17u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
+     "key": "prop_oil_well",
+     "name": "OIL WELL",
+     "desc": "Oil well, version 1: a pumpjack and its tank battery.",
+     "media": "media/prop_oil_well_sheet.png",
+     "tags": [
+      "90 hp",
+      "metal",
+      "pancakes",
+      "19u hull",
+      "7u tall",
       "4 rolls shown"
      ]
     },
@@ -6788,6 +6942,20 @@
      ]
     },
     {
+     "key": "prop_sewage_works",
+     "name": "SEWAGE WORKS",
+     "desc": "Sewage works, version 1: settling tanks with turning bridges.",
+     "media": "media/prop_sewage_works_sheet.png",
+     "tags": [
+      "180 hp",
+      "concrete",
+      "pancakes",
+      "23u hull",
+      "6u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
      "key": "prop_shed",
      "name": "SHED",
      "desc": "Small outbuilding or tractor shelter, with a mono-pitch roof so it reads differently from the peaked dwellings.",
@@ -6798,6 +6966,20 @@
       "pancakes",
       "3u hull",
       "3u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
+     "key": "prop_shipyard",
+     "name": "SHIPYARD",
+     "desc": "Shipyard, version 1: a dry dock under a goliath crane.",
+     "media": "media/prop_shipyard_sheet.png",
+     "tags": [
+      "240 hp",
+      "metal",
+      "pancakes",
+      "27u hull",
+      "29u tall",
       "4 rolls shown"
      ]
     },
@@ -6840,6 +7022,20 @@
       "topples",
       "7u hull",
       "22u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
+     "key": "prop_ski_jump",
+     "name": "SKI JUMP",
+     "desc": "Ski jump, version 1: a large hill under floodlights.",
+     "media": "media/prop_ski_jump_sheet.png",
+     "tags": [
+      "140 hp",
+      "concrete",
+      "pancakes",
+      "24u hull",
+      "31u tall",
       "4 rolls shown"
      ]
     },
@@ -6956,6 +7152,20 @@
      ]
     },
     {
+     "key": "prop_tv_mast",
+     "name": "TV MAST",
+     "desc": "Broadcast mast, version 1: a guyed mast in red and white.",
+     "media": "media/prop_tv_mast_sheet.png",
+     "tags": [
+      "120 hp",
+      "metal",
+      "pancakes",
+      "23u hull",
+      "59u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
      "key": "prop_university",
      "name": "UNIVERSITY",
      "desc": "University, version 1: a sandstone quad with a gothic tower.",
@@ -7062,6 +7272,20 @@
       "topples",
       "7u hull",
       "32u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
+     "key": "prop_windpump",
+     "name": "WINDPUMP",
+     "desc": "Windpump farm, version 1: one windpump over its stock tank.",
+     "media": "media/prop_windpump_sheet.png",
+     "tags": [
+      "60 hp",
+      "metal",
+      "pancakes",
+      "20u hull",
+      "15u tall",
       "4 rolls shown"
      ]
     },
@@ -7187,6 +7411,20 @@
      ]
     },
     {
+     "key": "prop_baggage_tug",
+     "name": "BAGGAGE TUG",
+     "desc": "Airport tug, version 1: a baggage tug towing three carts.",
+     "media": "media/prop_baggage_tug_sheet.png",
+     "tags": [
+      "24 hp",
+      "metal",
+      "shreds",
+      "4u hull",
+      "2u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
      "key": "prop_bollard_row",
      "name": "BOLLARD ROW",
      "desc": "Bollard row: five short steel bollards with orange reflective caps, linked by a chain.",
@@ -7290,6 +7528,20 @@
      ]
     },
     {
+     "key": "prop_bulldozer",
+     "name": "BULLDOZER",
+     "desc": "Bulldozer, version 1: a crawler dozer with its ripper.",
+     "media": "media/prop_bulldozer_sheet.png",
+     "tags": [
+      "80 hp",
+      "metal",
+      "shreds",
+      "3u hull",
+      "3u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
      "key": "prop_bus",
      "name": "BUS",
      "desc": "Single-deck bus: long and flat-sided, and brightly painted so it shows from the air.",
@@ -7349,6 +7601,20 @@
      "media": "media/prop_car_transporter_sheet.png",
      "tags": [
       "62 hp",
+      "metal",
+      "shreds",
+      "4u hull",
+      "4u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
+     "key": "prop_cement_mixer",
+     "name": "CEMENT MIXER",
+     "desc": "Cement mixer, version 1: an eight-wheeler with its orange drum.",
+     "media": "media/prop_cement_mixer_sheet.png",
+     "tags": [
+      "64 hp",
       "metal",
       "shreds",
       "4u hull",
@@ -7490,6 +7756,20 @@
      ]
     },
     {
+     "key": "prop_excavator",
+     "name": "EXCAVATOR",
+     "desc": "Excavator, version 1: a crawler excavator.",
+     "media": "media/prop_excavator_sheet.png",
+     "tags": [
+      "72 hp",
+      "metal",
+      "shreds",
+      "3u hull",
+      "4u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
      "key": "prop_farm_rig",
      "name": "FARM RIG",
      "desc": "Tractor and trailer, version 1: a trailer of hay bales.",
@@ -7619,6 +7899,34 @@
      ]
     },
     {
+     "key": "prop_forklift",
+     "name": "FORKLIFT",
+     "desc": "Forklift, version 1: a warehouse forklift with a pallet.",
+     "media": "media/prop_forklift_sheet.png",
+     "tags": [
+      "26 hp",
+      "metal",
+      "shreds",
+      "2u hull",
+      "2u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
+     "key": "prop_forwarder",
+     "name": "FORWARDER",
+     "desc": "Forestry machine, version 1: a forwarder with its load of logs.",
+     "media": "media/prop_forwarder_sheet.png",
+     "tags": [
+      "60 hp",
+      "metal",
+      "shreds",
+      "3u hull",
+      "3u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
      "key": "prop_freight_car",
      "name": "FREIGHT CAR",
      "desc": "Freight wagon: a covered boxcar, repeated down a train.",
@@ -7643,6 +7951,20 @@
       "topples",
       "1u hull",
       "9u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
+     "key": "prop_fuel_bowser",
+     "name": "FUEL BOWSER",
+     "desc": "Fuel bowser, version 1: an olive six-wheel bowser.",
+     "media": "media/prop_fuel_bowser_sheet.png",
+     "tags": [
+      "56 hp",
+      "metal",
+      "shreds",
+      "4u hull",
+      "4u tall",
       "4 rolls shown"
      ]
     },
@@ -7750,6 +8072,20 @@
      ]
     },
     {
+     "key": "prop_jeep",
+     "name": "JEEP",
+     "desc": "Patrol jeep, version 1: an open patrol jeep.",
+     "media": "media/prop_jeep_sheet.png",
+     "tags": [
+      "34 hp",
+      "metal",
+      "shreds",
+      "2u hull",
+      "3u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
      "key": "prop_lamppost",
      "name": "LAMPPOST",
      "desc": "Street lamp: a slim tapered pole, a curved arm and a warm glowing lamp head. It topples.",
@@ -7801,6 +8137,20 @@
       "shreds",
       "4u hull",
       "3u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
+     "key": "prop_microcar",
+     "name": "MICROCAR",
+     "desc": "Microcar, version 1: a bubble car.",
+     "media": "media/prop_microcar_sheet.png",
+     "tags": [
+      "16 hp",
+      "metal",
+      "shreds",
+      "1u hull",
+      "1u tall",
       "4 rolls shown"
      ]
     },
@@ -8008,6 +8358,20 @@
      ]
     },
     {
+     "key": "prop_post_van",
+     "name": "POST VAN",
+     "desc": "Post van, version 1: a red high-roofed post van.",
+     "media": "media/prop_post_van_sheet.png",
+     "tags": [
+      "32 hp",
+      "metal",
+      "shreds",
+      "2u hull",
+      "2u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
      "key": "prop_pressure_ridge",
      "name": "PRESSURE RIDGE",
      "desc": "Pressure ridge: a broken wall of ice thrown up where floes collide.",
@@ -8085,6 +8449,20 @@
       "pancakes",
       "5u hull",
       "8u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
+     "key": "prop_road_roller",
+     "name": "ROAD ROLLER",
+     "desc": "Road roller, version 1: a tandem asphalt roller.",
+     "media": "media/prop_road_roller_sheet.png",
+     "tags": [
+      "60 hp",
+      "metal",
+      "shreds",
+      "2u hull",
+      "3u tall",
       "4 rolls shown"
      ]
     },
@@ -8182,6 +8560,20 @@
      ]
     },
     {
+     "key": "prop_site_dumper",
+     "name": "SITE DUMPER",
+     "desc": "Dumper, version 1: a front-tip site dumper.",
+     "media": "media/prop_site_dumper_sheet.png",
+     "tags": [
+      "56 hp",
+      "metal",
+      "shreds",
+      "3u hull",
+      "2u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
      "key": "prop_snow_drift",
      "name": "SNOW DRIFT",
      "desc": "Snow drift (sastruga): a wind-carved crescent with a scoured face and a soft lee.",
@@ -8260,6 +8652,20 @@
      ]
     },
     {
+     "key": "prop_street_sweeper",
+     "name": "STREET SWEEPER",
+     "desc": "Street sweeper, version 1: a lorry sweeper with its gutter brushes.",
+     "media": "media/prop_street_sweeper_sheet.png",
+     "tags": [
+      "48 hp",
+      "metal",
+      "shreds",
+      "3u hull",
+      "3u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
      "key": "prop_suv",
      "name": "SUV",
      "desc": "SUV, version 1: a boxy four-by-four with its spare wheel.",
@@ -8329,6 +8735,20 @@
      ]
     },
     {
+     "key": "prop_technical",
+     "name": "TECHNICAL",
+     "desc": "Technical, version 1: a pickup with a heavy machine gun.",
+     "media": "media/prop_technical_sheet.png",
+     "tags": [
+      "36 hp",
+      "metal",
+      "shreds",
+      "2u hull",
+      "3u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
      "key": "prop_tent",
      "name": "TENT",
      "desc": "Military ridge tent, 6 x 4.4 u: olive canvas walls and a roof stepped up to the ridge line, end poles, guy lines pegged out, the door open with its flap tied back, and a stove pipe through the roof. It stands behind a FARP's pad, in a depot or at an outpost.",
@@ -8363,6 +8783,20 @@
       "metal",
       "shreds",
       "9u tall"
+     ]
+    },
+    {
+     "key": "prop_tuk_tuk",
+     "name": "TUK TUK",
+     "desc": "Tuk-tuk, version 1: an auto rickshaw with its driver.",
+     "media": "media/prop_tuk_tuk_sheet.png",
+     "tags": [
+      "14 hp",
+      "metal",
+      "shreds",
+      "1u hull",
+      "2u tall",
+      "4 rolls shown"
      ]
     },
     {
@@ -8401,6 +8835,20 @@
       "wood",
       "shreds",
       "0u tall"
+     ]
+    },
+    {
+     "key": "prop_wheel_loader",
+     "name": "WHEEL LOADER",
+     "desc": "Wheel loader, version 1: a big wheel loader.",
+     "media": "media/prop_wheel_loader_sheet.png",
+     "tags": [
+      "64 hp",
+      "metal",
+      "shreds",
+      "3u hull",
+      "3u tall",
+      "4 rolls shown"
      ]
     },
     {
@@ -8846,8 +9294,8 @@
  ],
  "numbers": {
   "facts": {
-   "models": 854,
-   "props": 198,
+   "models": 982,
+   "props": 230,
    "vehicles": 66,
    "mechs": 14,
    "weapons": 104,
@@ -8856,14 +9304,14 @@
    "scenarios": 7,
    "biomes": 14,
    "presets": 26,
-   "engine_loc": 182292,
-   "modules": 106,
+   "engine_loc": 188986,
+   "modules": 110,
    "checks": 1088,
    "checks_pass": 1086,
    "checks_secs": 7241.236816883087,
    "checks_partial": false,
-   "lessons": 1803,
-   "log_lines": 41192,
+   "lessons": 1815,
+   "log_lines": 41914,
    "perf": {
     "terrain": {
      "kernel_ms": 0.292,
@@ -8936,74 +9384,74 @@
   ],
   "work": [
    {
-    "sha": "c06c0932",
-    "date": "2026-11-27",
-    "subject": "site rebuild: clear replaced pictures and stamp shared sources after the stale stages"
+    "sha": "bbb9ab05",
+    "date": "2026-11-28",
+    "subject": "docs: the seventh traffic round -- log, lessons, board row, try line, archive"
    },
    {
-    "sha": "b20a6ede",
-    "date": "2026-11-27",
-    "subject": "docs: emergency vehicles in versions; the fifth traffic round"
+    "sha": "95849841",
+    "date": "2026-11-28",
+    "subject": "witness: round 7's unlisted-wreck row by its shell class"
    },
    {
-    "sha": "4fd3b876",
-    "date": "2026-11-27",
-    "subject": "wreck check: a heavy traffic vehicle is blasted till it goes, then its hull is asked for"
+    "sha": "e735cc09",
+    "date": "2026-11-28",
+    "subject": "crush: a ram judges the vehicle's full strength, not what a first hit left of it"
    },
    {
-    "sha": "a819bb21",
-    "date": "2026-11-27",
-    "subject": "docs: eight new kinds, airports to checkpoints"
+    "sha": "826bc0eb",
+    "date": "2026-11-28",
+    "subject": "docs: the seventh round of buildings -- log, lesson, counts"
    },
    {
-    "sha": "5d042528",
-    "date": "2026-11-27",
-    "subject": "eight new kinds in four versions: airport, freight yard, nuclear plant, services, data centre, scrapyard, field hospital, checkpoint"
+    "sha": "4ccf4199",
+    "date": "2026-11-28",
+    "subject": "checks: the instanced picture on every row; the buggy check names what it flattened"
    },
    {
-    "sha": "5a9bacfc",
-    "date": "2026-11-27",
-    "subject": "turnaround pics: the fifth round and the emergency versions as sets; versions pics back as main has it"
+    "sha": "5c4e230a",
+    "date": "2026-11-28",
+    "subject": "round 7: a lifting part rests at clock 0 (parked machines stand at rest); witness rows"
    },
    {
-    "sha": "b4e40dd1",
-    "date": "2026-11-27",
-    "subject": "emergency vehicles in four versions each, lights flashing; the fifth traffic round: limos, horseboxes, tankers, pickups, quads, crane rigs"
+    "sha": "1e4ca25c",
+    "date": "2026-11-28",
+    "subject": "content: the dams' banks detailed on every face; the seventh round's check and witnesses"
    },
    {
-    "sha": "5aed977d",
-    "date": "2026-11-27",
-    "subject": "full 3D detail on today's models: filmed on every side, backs/roofs/ends detailed, weak spots fixed"
+    "sha": "7595c1f0",
+    "date": "2026-11-28",
+    "subject": "vehicles round 7: working machines -- models_civ7, wired, checks extended, TEST RANGE row"
    },
    {
-    "sha": "2926a1ee",
-    "date": "2026-11-27",
-    "subject": "docs: more older one-offs in four versions"
+    "sha": "44d34a46",
+    "date": "2026-11-28",
+    "subject": "content: eight new building kinds in four versions (launch pads to ski jumps), moving parts drawn live"
    },
    {
-    "sha": "dce4eb9a",
-    "date": "2026-11-27",
-    "subject": "destruction registry: a version stated as built otherwise is not drift"
+    "sha": "a5869be6",
+    "date": "2026-11-28",
+    "subject": "docs: the final gate and witness runs"
    },
    {
-    "sha": "29e08879",
-    "date": "2026-11-27",
-    "subject": "civilian vehicles, round four: sports cars, motorbikes, army trucks, tank transporters, armoured vans, snowploughs"
+    "sha": "c142014b",
+    "date": "2026-11-28",
+    "subject": "witness: the rows' turns at the flat build"
    },
    {
-    "sha": "5dec643a",
-    "date": "2026-11-27",
-    "subject": "more older one-offs in four versions: church, factory, hangar, shop, barn, windmill, watermill, monastery, castle"
+    "sha": "c51e36c5",
+    "date": "2026-11-28",
+    "subject": "docs: the instanced draw for the cars too -- log, lesson, playbook row, board row, try line"
    },
    {
-    "sha": "88315b36",
-    "date": "2026-11-27",
-    "subject": "log: the public gallery rebuilt"
+    "sha": "f481820e",
+    "date": "2026-11-28",
+    "subject": "drop the batch smoke harness (diag_vehicles.py vox_batch runs the same)"
    },
    {
-    "sha": "6080a170",
-    "date": "2026-11-27",
-    "subject": "site: the gallery rebuilt -- every new building, version and vehicle on the page (428 files)"
+    "sha": "70b31ee3",
+    "date": "2026-11-28",
+    "subject": "perf: the batch's rows in one flat conversion, its table-served parts by identity; gpu_lab scene traffic6"
    }
   ]
  }

@@ -8,7 +8,7 @@
   "replay_air": "clip_replay_air.mp4",
   "strike": "clip_strike.mp4"
  },
- "commit": "c06c0932",
+ "commit": "cecc40ae",
  "facts": {
   "biomes": 14,
   "check_names": [
@@ -1104,13 +1104,13 @@
   "checks_pass": 1086,
   "checks_secs": 7241.236816883087,
   "enemies": 60,
-  "engine_loc": 182292,
-  "lessons": 1803,
-  "log_lines": 41192,
+  "engine_loc": 188986,
+  "lessons": 1815,
+  "log_lines": 41914,
   "mechs": 14,
   "missions": 26,
-  "models": 854,
-  "modules": 106,
+  "models": 982,
+  "modules": 110,
   "perf": {
    "billboard_draw": {
     "billboards": 9000,
@@ -1167,7 +1167,7 @@
    }
   },
   "presets": 26,
-  "props": 198,
+  "props": 230,
   "scenarios": 7,
   "vehicles": 66,
   "weapons": 104
@@ -1265,7 +1265,7 @@
   "replay_air": "clip_replay_air.jpg",
   "strike": "clip_strike.jpg"
  },
- "readme_counts": "  <sub><b>66</b> machines and <b>14</b> battlemechs &middot; <b>104</b> weapons &middot; <b>60</b> hostile types &middot; <b>26</b> missions &middot; <b>854</b> voxel models &middot; <b>198</b> destructible props &middot; <b>26</b> worlds &middot; <b>1088</b> automated checks</sub>",
+ "readme_counts": "  <sub><b>66</b> machines and <b>14</b> battlemechs &middot; <b>104</b> weapons &middot; <b>60</b> hostile types &middot; <b>26</b> missions &middot; <b>982</b> voxel models &middot; <b>230</b> destructible props &middot; <b>26</b> worlds &middot; <b>1088</b> automated checks</sub>",
  "scenery": {
   "enemy_soldier": "enemy_soldier.png",
   "enemy_soldier_at": "enemy_soldier_at.png",
@@ -1287,9 +1287,11 @@
   "prop_ambulance_v3_f": "prop_ambulance_v3_f.png",
   "prop_ammo_crate": "prop_ammo_crate.png",
   "prop_ammo_depot": "prop_ammo_depot_sheet.png",
+  "prop_amphitheatre": "prop_amphitheatre_sheet.png",
   "prop_apartment_walkup": "prop_apartment_walkup_sheet.png",
   "prop_armoured_van": "prop_armoured_van_sheet.png",
   "prop_army_truck": "prop_army_truck_sheet.png",
+  "prop_baggage_tug": "prop_baggage_tug_sheet.png",
   "prop_bank": "prop_bank_sheet.png",
   "prop_barn": "prop_barn_sheet.png",
   "prop_barracks": "prop_barracks_sheet.png",
@@ -1311,8 +1313,11 @@
   "prop_boulder6": "prop_boulder6.png",
   "prop_boulder7": "prop_boulder7.png",
   "prop_box_truck": "prop_box_truck_sheet.png",
+  "prop_buddhist_temple": "prop_buddhist_temple_sheet.png",
+  "prop_bulldozer": "prop_bulldozer_sheet.png",
   "prop_bus": "prop_bus_sheet.png",
   "prop_bus_stop": "prop_bus_stop.png",
+  "prop_cable_car_station": "prop_cable_car_station_sheet.png",
   "prop_cactus": "prop_cactus.png",
   "prop_camper": "prop_camper_sheet.png",
   "prop_campsite": "prop_campsite_sheet.png",
@@ -1320,6 +1325,7 @@
   "prop_car_transporter": "prop_car_transporter_sheet.png",
   "prop_cathedral": "prop_cathedral_sheet.png",
   "prop_celltower": "prop_celltower.gif",
+  "prop_cement_mixer": "prop_cement_mixer_sheet.png",
   "prop_cemetery": "prop_cemetery_sheet.png",
   "prop_checkpoint": "prop_checkpoint_sheet.png",
   "prop_chimney": "prop_chimney_sheet.png",
@@ -1329,6 +1335,7 @@
   "prop_combine": "prop_combine_sheet.png",
   "prop_command_bunker": "prop_command_bunker_sheet.png",
   "prop_commtower": "prop_commtower.gif",
+  "prop_container_terminal": "prop_container_terminal_sheet.png",
   "prop_cooling_tower": "prop_cooling_tower_sheet.png",
   "prop_cottage": "prop_cottage_sheet.png",
   "prop_crane": "prop_crane.gif",
@@ -1344,6 +1351,7 @@
   "prop_driftwood": "prop_driftwood_sheet.png",
   "prop_dump_truck": "prop_dump_truck_sheet.png",
   "prop_dumpster": "prop_dumpster.png",
+  "prop_excavator": "prop_excavator_sheet.png",
   "prop_factory": "prop_factory_sheet.png",
   "prop_fairground": "prop_fairground_sheet.png",
   "prop_farm_rig": "prop_farm_rig_sheet.png",
@@ -1361,9 +1369,12 @@
   "prop_fire_station": "prop_fire_station_sheet.png",
   "prop_flagpole": "prop_flagpole.png",
   "prop_food_van": "prop_food_van_sheet.png",
+  "prop_forklift": "prop_forklift_sheet.png",
+  "prop_forwarder": "prop_forwarder_sheet.png",
   "prop_freight_car": "prop_freight_car_sheet.png",
   "prop_freight_yard": "prop_freight_yard_sheet.png",
   "prop_frozen_snag": "prop_frozen_snag_sheet.png",
+  "prop_fuel_bowser": "prop_fuel_bowser_sheet.png",
   "prop_fuel_depot": "prop_fuel_depot_sheet.png",
   "prop_fueltank": "prop_fueltank.gif",
   "prop_gas_holder": "prop_gas_holder.gif",
@@ -1381,24 +1392,33 @@
   "prop_horsebox": "prop_horsebox_sheet.png",
   "prop_hospital": "prop_hospital_sheet.png",
   "prop_hotel": "prop_hotel_sheet.png",
+  "prop_hydro_station": "prop_hydro_station_sheet.png",
   "prop_ice_floe": "prop_ice_floe_sheet.png",
+  "prop_jeep": "prop_jeep_sheet.png",
   "prop_lamppost": "prop_lamppost.png",
+  "prop_launch_pad": "prop_launch_pad_sheet.png",
   "prop_lighthouse": "prop_lighthouse_sheet.png",
   "prop_limousine": "prop_limousine_sheet.png",
   "prop_locomotive": "prop_locomotive_sheet.png",
   "prop_log_cabin": "prop_log_cabin_sheet.png",
   "prop_logging_truck": "prop_logging_truck_sheet.png",
+  "prop_microcar": "prop_microcar_sheet.png",
   "prop_milk_tanker": "prop_milk_tanker_sheet.png",
   "prop_mine": "prop_mine.png",
+  "prop_mine_headframe": "prop_mine_headframe_sheet.png",
+  "prop_missile_silo": "prop_missile_silo_sheet.png",
   "prop_monastery": "prop_monastery_sheet.png",
   "prop_monument": "prop_monument_sheet.png",
   "prop_mooring_buoy": "prop_mooring_buoy.png",
+  "prop_mosque": "prop_mosque_sheet.png",
   "prop_motel": "prop_motel_sheet.png",
   "prop_motorbike": "prop_motorbike_sheet.png",
   "prop_motorway_services": "prop_motorway_services_sheet.png",
   "prop_museum": "prop_museum_sheet.png",
   "prop_news_box": "prop_news_box.png",
   "prop_nuclear_plant": "prop_nuclear_plant_sheet.png",
+  "prop_observatory": "prop_observatory_sheet.png",
+  "prop_oil_well": "prop_oil_well_sheet.png",
   "prop_orchard_tree": "prop_orchard_tree_sheet.png",
   "prop_pad_light": "prop_pad_light.png",
   "prop_park_bench": "prop_park_bench.png",
@@ -1413,6 +1433,7 @@
   "prop_police_car_v2_f": "prop_police_car_v2_f.png",
   "prop_police_car_v3_f": "prop_police_car_v3_f.png",
   "prop_police_station": "prop_police_station_sheet.png",
+  "prop_post_van": "prop_post_van_sheet.png",
   "prop_power_plant": "prop_power_plant_sheet.png",
   "prop_pressure_ridge": "prop_pressure_ridge_sheet.png",
   "prop_prison": "prop_prison_sheet.png",
@@ -1428,6 +1449,7 @@
   "prop_refinery": "prop_refinery_sheet.png",
   "prop_refuse_truck": "prop_refuse_truck_sheet.png",
   "prop_research_hut": "prop_research_hut_sheet.png",
+  "prop_road_roller": "prop_road_roller_sheet.png",
   "prop_road_sign": "prop_road_sign_sheet.png",
   "prop_rock_cluster": "prop_rock_cluster_sheet.png",
   "prop_rubble": "prop_rubble.gif",
@@ -1439,10 +1461,14 @@
   "prop_scrapyard": "prop_scrapyard_sheet.png",
   "prop_scree": "prop_scree.png",
   "prop_semi_truck": "prop_semi_truck_sheet.png",
+  "prop_sewage_works": "prop_sewage_works_sheet.png",
   "prop_shed": "prop_shed_sheet.png",
+  "prop_shipyard": "prop_shipyard_sheet.png",
   "prop_shop": "prop_shop_sheet.png",
   "prop_shopping_mall": "prop_shopping_mall_sheet.png",
   "prop_silos": "prop_silos_sheet.png",
+  "prop_site_dumper": "prop_site_dumper_sheet.png",
+  "prop_ski_jump": "prop_ski_jump_sheet.png",
   "prop_snow_drift": "prop_snow_drift_sheet.png",
   "prop_snowplough": "prop_snowplough_sheet.png",
   "prop_solar_farm": "prop_solar_farm_sheet.png",
@@ -1452,6 +1478,7 @@
   "prop_stilt_hut": "prop_stilt_hut_sheet.png",
   "prop_stone_circle": "prop_stone_circle.png",
   "prop_street_planter": "prop_street_planter.png",
+  "prop_street_sweeper": "prop_street_sweeper_sheet.png",
   "prop_substation": "prop_substation_sheet.png",
   "prop_supermarket": "prop_supermarket_sheet.png",
   "prop_suv": "prop_suv_sheet.png",
@@ -1459,12 +1486,15 @@
   "prop_tank_transporter": "prop_tank_transporter_sheet.png",
   "prop_tanker_truck": "prop_tanker_truck_sheet.png",
   "prop_taxi": "prop_taxi_sheet.png",
+  "prop_technical": "prop_technical_sheet.png",
   "prop_tent": "prop_tent.png",
   "prop_town_hall": "prop_town_hall_sheet.png",
   "prop_tractor": "prop_tractor_sheet.png",
   "prop_trafficlight": "prop_trafficlight.png",
   "prop_train_station": "prop_train_station_sheet.png",
   "prop_transformer": "prop_transformer.png",
+  "prop_tuk_tuk": "prop_tuk_tuk_sheet.png",
+  "prop_tv_mast": "prop_tv_mast_sheet.png",
   "prop_university": "prop_university_sheet.png",
   "prop_valve_cluster": "prop_valve_cluster.png",
   "prop_van": "prop_van_sheet.png",
@@ -1475,7 +1505,9 @@
   "prop_water_works": "prop_water_works_sheet.png",
   "prop_watermill": "prop_watermill_sheet.png",
   "prop_watertower": "prop_watertower_sheet.png",
+  "prop_wheel_loader": "prop_wheel_loader_sheet.png",
   "prop_windmill": "prop_windmill_sheet.png",
+  "prop_windpump": "prop_windpump_sheet.png",
   "prop_windsock": "prop_windsock.png",
   "prop_windturbine": "prop_windturbine.gif",
   "prop_works_truck": "prop_works_truck_sheet.png",
@@ -1569,6 +1601,10 @@
    "h": 6.0,
    "rolls": 4
   },
+  "prop_amphitheatre": {
+   "h": 13.4,
+   "rolls": 4
+  },
   "prop_apartment_walkup": {
    "h": 12.1,
    "rolls": 4
@@ -1579,6 +1615,10 @@
   },
   "prop_army_truck": {
    "h": 3.3,
+   "rolls": 4
+  },
+  "prop_baggage_tug": {
+   "h": 2.5,
    "rolls": 4
   },
   "prop_bank": {
@@ -1665,6 +1705,14 @@
    "h": 4.0,
    "rolls": 4
   },
+  "prop_buddhist_temple": {
+   "h": 28.2,
+   "rolls": 4
+  },
+  "prop_bulldozer": {
+   "h": 3.3,
+   "rolls": 4
+  },
   "prop_bus": {
    "h": 4.1,
    "rolls": 4
@@ -1672,6 +1720,10 @@
   "prop_bus_stop": {
    "h": 3.3,
    "rolls": 1
+  },
+  "prop_cable_car_station": {
+   "h": 10.9,
+   "rolls": 4
   },
   "prop_cactus": {
    "h": 8.0,
@@ -1700,6 +1752,10 @@
   "prop_celltower": {
    "h": 40.3,
    "rolls": 1
+  },
+  "prop_cement_mixer": {
+   "h": 4.2,
+   "rolls": 4
   },
   "prop_cemetery": {
    "h": 11.8,
@@ -1736,6 +1792,10 @@
   "prop_commtower": {
    "h": 42.5,
    "rolls": 1
+  },
+  "prop_container_terminal": {
+   "h": 27.1,
+   "rolls": 4
   },
   "prop_cooling_tower": {
    "h": 64.0,
@@ -1796,6 +1856,10 @@
   "prop_dumpster": {
    "h": 1.7,
    "rolls": 1
+  },
+  "prop_excavator": {
+   "h": 4.5,
+   "rolls": 4
   },
   "prop_factory": {
    "h": 29.4,
@@ -1865,6 +1929,14 @@
    "h": 4.7,
    "rolls": 4
   },
+  "prop_forklift": {
+   "h": 2.8,
+   "rolls": 4
+  },
+  "prop_forwarder": {
+   "h": 3.5,
+   "rolls": 4
+  },
   "prop_freight_car": {
    "h": 5.5,
    "rolls": 4
@@ -1875,6 +1947,10 @@
   },
   "prop_frozen_snag": {
    "h": 9.2,
+   "rolls": 4
+  },
+  "prop_fuel_bowser": {
+   "h": 4.5,
    "rolls": 4
   },
   "prop_fuel_depot": {
@@ -1945,13 +2021,25 @@
    "h": 45.7,
    "rolls": 4
   },
+  "prop_hydro_station": {
+   "h": 25.2,
+   "rolls": 4
+  },
   "prop_ice_floe": {
    "h": 1.0,
+   "rolls": 4
+  },
+  "prop_jeep": {
+   "h": 3.5,
    "rolls": 4
   },
   "prop_lamppost": {
    "h": 10.8,
    "rolls": 1
+  },
+  "prop_launch_pad": {
+   "h": 43.4,
+   "rolls": 4
   },
   "prop_lighthouse": {
    "h": 39.8,
@@ -1973,6 +2061,10 @@
    "h": 3.7,
    "rolls": 4
   },
+  "prop_microcar": {
+   "h": 1.5,
+   "rolls": 4
+  },
   "prop_milk_tanker": {
    "h": 3.6,
    "rolls": 4
@@ -1980,6 +2072,14 @@
   "prop_mine": {
    "h": 0.7,
    "rolls": 1
+  },
+  "prop_mine_headframe": {
+   "h": 22.7,
+   "rolls": 4
+  },
+  "prop_missile_silo": {
+   "h": 8.3,
+   "rolls": 4
   },
   "prop_monastery": {
    "h": 38.0,
@@ -1992,6 +2092,10 @@
   "prop_mooring_buoy": {
    "h": 4.6,
    "rolls": 1
+  },
+  "prop_mosque": {
+   "h": 30.6,
+   "rolls": 4
   },
   "prop_motel": {
    "h": 9.6,
@@ -2015,6 +2119,14 @@
   },
   "prop_nuclear_plant": {
    "h": 28.6,
+   "rolls": 4
+  },
+  "prop_observatory": {
+   "h": 17.1,
+   "rolls": 4
+  },
+  "prop_oil_well": {
+   "h": 7.5,
    "rolls": 4
   },
   "prop_orchard_tree": {
@@ -2071,6 +2183,10 @@
   },
   "prop_police_station": {
    "h": 15.4,
+   "rolls": 4
+  },
+  "prop_post_van": {
+   "h": 2.8,
    "rolls": 4
   },
   "prop_power_plant": {
@@ -2133,6 +2249,10 @@
    "h": 8.4,
    "rolls": 4
   },
+  "prop_road_roller": {
+   "h": 3.3,
+   "rolls": 4
+  },
   "prop_road_sign": {
    "h": 3.4,
    "rolls": 4
@@ -2177,8 +2297,16 @@
    "h": 4.7,
    "rolls": 4
   },
+  "prop_sewage_works": {
+   "h": 6.3,
+   "rolls": 4
+  },
   "prop_shed": {
    "h": 3.8,
+   "rolls": 4
+  },
+  "prop_shipyard": {
+   "h": 29.1,
    "rolls": 4
   },
   "prop_shop": {
@@ -2191,6 +2319,14 @@
   },
   "prop_silos": {
    "h": 22.9,
+   "rolls": 4
+  },
+  "prop_site_dumper": {
+   "h": 2.9,
+   "rolls": 4
+  },
+  "prop_ski_jump": {
+   "h": 31.2,
    "rolls": 4
   },
   "prop_snow_drift": {
@@ -2229,6 +2365,10 @@
    "h": 1.2,
    "rolls": 1
   },
+  "prop_street_sweeper": {
+   "h": 3.8,
+   "rolls": 4
+  },
   "prop_substation": {
    "h": 9.0,
    "rolls": 4
@@ -2257,6 +2397,10 @@
    "h": 2.2,
    "rolls": 4
   },
+  "prop_technical": {
+   "h": 3.7,
+   "rolls": 4
+  },
   "prop_tent": {
    "h": 3.5,
    "rolls": 1
@@ -2280,6 +2424,14 @@
   "prop_transformer": {
    "h": 9.0,
    "rolls": 1
+  },
+  "prop_tuk_tuk": {
+   "h": 2.2,
+   "rolls": 4
+  },
+  "prop_tv_mast": {
+   "h": 59.5,
+   "rolls": 4
   },
   "prop_university": {
    "h": 22.4,
@@ -2321,8 +2473,16 @@
    "h": 20.9,
    "rolls": 4
   },
+  "prop_wheel_loader": {
+   "h": 3.6,
+   "rolls": 4
+  },
   "prop_windmill": {
    "h": 32.2,
+   "rolls": 4
+  },
+  "prop_windpump": {
+   "h": 15.4,
    "rolls": 4
   },
   "prop_windsock": {
@@ -2406,19 +2566,19 @@
    "game/biomes.py"
   ]
  },
- "source": "fe14aa82ea553393",
+ "source": "a7f87a07d30da167",
  "sources": {
   "game/biomes.py": "cdb0db2759b63801",
-  "game/content.py": "d03fb8a2f93e7a9f",
+  "game/content.py": "6a1c44de04177799",
   "game/entities.py": "6b171960215241a6",
   "game/limbs.py": "b4886863b1dc48fb",
   "game/mapgen.py": "20536a38267bd4b1",
-  "game/models.py": "32545867985d7c06",
-  "game/props.py": "7d09a0bbc8a65d75",
-  "inventory.py": "caf7b16d9cceb085",
+  "game/models.py": "32e9dbaf2be010e7",
+  "game/props.py": "0c540e43ceea3220",
+  "inventory.py": "768903ee62e2ddeb",
   "sitegen.py": "cec482c8de76d436"
  },
- "stamp": "built 2026-11-27",
+ "stamp": "built 2026-11-28",
  "units": {
   "abrams": "abrams.gif",
   "ac130": "ac130.gif",
@@ -2563,74 +2723,74 @@
  },
  "work": [
   {
-   "date": "2026-11-27",
-   "sha": "c06c0932",
-   "subject": "site rebuild: clear replaced pictures and stamp shared sources after the stale stages"
+   "date": "2026-11-28",
+   "sha": "bbb9ab05",
+   "subject": "docs: the seventh traffic round -- log, lessons, board row, try line, archive"
   },
   {
-   "date": "2026-11-27",
-   "sha": "b20a6ede",
-   "subject": "docs: emergency vehicles in versions; the fifth traffic round"
+   "date": "2026-11-28",
+   "sha": "95849841",
+   "subject": "witness: round 7's unlisted-wreck row by its shell class"
   },
   {
-   "date": "2026-11-27",
-   "sha": "4fd3b876",
-   "subject": "wreck check: a heavy traffic vehicle is blasted till it goes, then its hull is asked for"
+   "date": "2026-11-28",
+   "sha": "e735cc09",
+   "subject": "crush: a ram judges the vehicle's full strength, not what a first hit left of it"
   },
   {
-   "date": "2026-11-27",
-   "sha": "a819bb21",
-   "subject": "docs: eight new kinds, airports to checkpoints"
+   "date": "2026-11-28",
+   "sha": "826bc0eb",
+   "subject": "docs: the seventh round of buildings -- log, lesson, counts"
   },
   {
-   "date": "2026-11-27",
-   "sha": "5d042528",
-   "subject": "eight new kinds in four versions: airport, freight yard, nuclear plant, services, data centre, scrapyard, field hospital, checkpoint"
+   "date": "2026-11-28",
+   "sha": "4ccf4199",
+   "subject": "checks: the instanced picture on every row; the buggy check names what it flattened"
   },
   {
-   "date": "2026-11-27",
-   "sha": "5a9bacfc",
-   "subject": "turnaround pics: the fifth round and the emergency versions as sets; versions pics back as main has it"
+   "date": "2026-11-28",
+   "sha": "5c4e230a",
+   "subject": "round 7: a lifting part rests at clock 0 (parked machines stand at rest); witness rows"
   },
   {
-   "date": "2026-11-27",
-   "sha": "b4e40dd1",
-   "subject": "emergency vehicles in four versions each, lights flashing; the fifth traffic round: limos, horseboxes, tankers, pickups, quads, crane rigs"
+   "date": "2026-11-28",
+   "sha": "1e4ca25c",
+   "subject": "content: the dams' banks detailed on every face; the seventh round's check and witnesses"
   },
   {
-   "date": "2026-11-27",
-   "sha": "5aed977d",
-   "subject": "full 3D detail on today's models: filmed on every side, backs/roofs/ends detailed, weak spots fixed"
+   "date": "2026-11-28",
+   "sha": "7595c1f0",
+   "subject": "vehicles round 7: working machines -- models_civ7, wired, checks extended, TEST RANGE row"
   },
   {
-   "date": "2026-11-27",
-   "sha": "2926a1ee",
-   "subject": "docs: more older one-offs in four versions"
+   "date": "2026-11-28",
+   "sha": "44d34a46",
+   "subject": "content: eight new building kinds in four versions (launch pads to ski jumps), moving parts drawn live"
   },
   {
-   "date": "2026-11-27",
-   "sha": "dce4eb9a",
-   "subject": "destruction registry: a version stated as built otherwise is not drift"
+   "date": "2026-11-28",
+   "sha": "a5869be6",
+   "subject": "docs: the final gate and witness runs"
   },
   {
-   "date": "2026-11-27",
-   "sha": "29e08879",
-   "subject": "civilian vehicles, round four: sports cars, motorbikes, army trucks, tank transporters, armoured vans, snowploughs"
+   "date": "2026-11-28",
+   "sha": "c142014b",
+   "subject": "witness: the rows' turns at the flat build"
   },
   {
-   "date": "2026-11-27",
-   "sha": "5dec643a",
-   "subject": "more older one-offs in four versions: church, factory, hangar, shop, barn, windmill, watermill, monastery, castle"
+   "date": "2026-11-28",
+   "sha": "c51e36c5",
+   "subject": "docs: the instanced draw for the cars too -- log, lesson, playbook row, board row, try line"
   },
   {
-   "date": "2026-11-27",
-   "sha": "88315b36",
-   "subject": "log: the public gallery rebuilt"
+   "date": "2026-11-28",
+   "sha": "f481820e",
+   "subject": "drop the batch smoke harness (diag_vehicles.py vox_batch runs the same)"
   },
   {
-   "date": "2026-11-27",
-   "sha": "6080a170",
-   "subject": "site: the gallery rebuilt -- every new building, version and vehicle on the page (428 files)"
+   "date": "2026-11-28",
+   "sha": "70b31ee3",
+   "subject": "perf: the batch's rows in one flat conversion, its table-served parts by identity; gpu_lab scene traffic6"
   }
  ],
  "worlds": {

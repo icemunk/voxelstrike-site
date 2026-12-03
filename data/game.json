@@ -1,7 +1,7 @@
 {
  "build": {
-  "stamp": "built 2026-11-28",
-  "commit": "cecc40ae"
+  "stamp": "built 2026-12-03",
+  "commit": "ca14fb43"
  },
  "counts": {
   "vehicles": 66,
@@ -2072,7 +2072,7 @@
     "accent": "#78c8a0",
     "tall": true,
     "tags": [
-     "71u tall"
+     "70u tall"
     ]
    },
    {
@@ -2083,7 +2083,7 @@
     "accent": "#56b0d0",
     "tall": true,
     "tags": [
-     "59u tall"
+     "61u tall"
     ]
    },
    {
@@ -2094,7 +2094,7 @@
     "accent": "#96803e",
     "tall": true,
     "tags": [
-     "60u tall"
+     "61u tall"
     ]
    },
    {
@@ -2105,7 +2105,7 @@
     "accent": "#b08434",
     "tall": true,
     "tags": [
-     "72u tall"
+     "74u tall"
     ]
    },
    {
@@ -2116,7 +2116,7 @@
     "accent": "#e6963c",
     "tall": true,
     "tags": [
-     "68u tall"
+     "70u tall"
     ]
    },
    {
@@ -2127,7 +2127,7 @@
     "accent": "#b078c8",
     "tall": true,
     "tags": [
-     "70u tall"
+     "72u tall"
     ]
    },
    {
@@ -2138,7 +2138,7 @@
     "accent": "#946034",
     "tall": true,
     "tags": [
-     "73u tall"
+     "74u tall"
     ]
    },
    {
@@ -2149,7 +2149,7 @@
     "accent": "#d25a46",
     "tall": true,
     "tags": [
-     "78u tall"
+     "77u tall"
     ]
    },
    {
@@ -2160,7 +2160,7 @@
     "accent": "#9e6c34",
     "tall": true,
     "tags": [
-     "56u tall"
+     "58u tall"
     ]
    },
    {
@@ -2182,7 +2182,7 @@
     "accent": "#9e5c2c",
     "tall": true,
     "tags": [
-     "48u tall"
+     "47u tall"
     ]
    },
    {
@@ -2215,7 +2215,7 @@
     "accent": "#c4802c",
     "tall": true,
     "tags": [
-     "51u tall"
+     "54u tall"
     ]
    }
   ],
@@ -9304,69 +9304,14 @@
    "scenarios": 7,
    "biomes": 14,
    "presets": 26,
-   "engine_loc": 188986,
-   "modules": 110,
+   "engine_loc": 197904,
+   "modules": 120,
+   "lessons": 1866,
+   "log_lines": 42526,
    "checks": 1088,
    "checks_pass": 1086,
    "checks_secs": 7241.236816883087,
-   "checks_partial": false,
-   "lessons": 1815,
-   "log_lines": 41914,
-   "perf": {
-    "terrain": {
-     "kernel_ms": 0.292,
-     "res": 230400
-    },
-    "stream_scroll": {
-     "gen_ms": 4.476,
-     "far_lod_ms": 1.126,
-     "scroll_ms": 5.601,
-     "buf": 2048,
-     "strip_cells": 16384
-    },
-    "billboard_draw": {
-     "draw_ms": 5.049,
-     "billboards": 9000,
-     "blits": 1046,
-     "tree_keys": 3,
-     "prop_keys": 3
-    },
-    "entity_fan": {
-     "render_ms": 1.231,
-     "math_ms": 0.903,
-     "draw_ms": 0.432,
-     "authored_voxels": 32004
-    },
-    "combat_update": {
-     "update_ms": 1.233,
-     "particles": 2917,
-     "enemies": 24,
-     "projectiles": 0
-    },
-    "combat_draw": {
-     "render_ms": 3.71,
-     "particles": 3062,
-     "enemies": 24,
-     "projectiles": 0
-    },
-    "particles_peak": {
-     "update_ms": 0.21,
-     "particles": 1916,
-     "cap": 3500
-    },
-    "warhead_spike": {
-     "worst_update_ms": 208.797,
-     "carve_cells": 78961,
-     "particles": 3457
-    },
-    "sustained_fire": {
-     "sustained_worst_ms": 31.093,
-     "sustained_mean_ms": 20.068,
-     "sustained_pair_tests": 2,
-     "sustained_scenery_calls": 62,
-     "sustained_rounds": 1542
-    }
-   }
+   "checks_partial": false
   },
   "sample_checks": [
    "RWR means something",
@@ -9384,74 +9329,74 @@
   ],
   "work": [
    {
-    "sha": "bbb9ab05",
-    "date": "2026-11-28",
-    "subject": "docs: the seventh traffic round -- log, lessons, board row, try line, archive"
+    "sha": "ca14fb43",
+    "date": "2026-12-03",
+    "subject": "sitegen_fleet: rebuild stale site sections on the fleet, one section per box, only written files return"
    },
    {
-    "sha": "95849841",
-    "date": "2026-11-28",
-    "subject": "witness: round 7's unlisted-wreck row by its shell class"
+    "sha": "cee30d56",
+    "date": "2026-12-03",
+    "subject": "site: WHAT'S NEW -- the new 5-minute showcase (all-new takes, 12-03), 720p 24 MB, and its words"
    },
    {
-    "sha": "e735cc09",
-    "date": "2026-11-28",
-    "subject": "crush: a ram judges the vehicle's full strength, not what a first hit left of it"
+    "sha": "d3895107",
+    "date": "2026-12-03",
+    "subject": "showcase5: a new 5-minute showcase cut from all-new takes; flash_at (blast in-points); review of staged takes in windows"
    },
    {
-    "sha": "826bc0eb",
-    "date": "2026-11-28",
-    "subject": "docs: the seventh round of buildings -- log, lesson, counts"
+    "sha": "95ff6818",
+    "date": "2026-12-03",
+    "subject": "Placed buildings solid to enemy hulls, by mass (tanks fell sheds, crush cars; concrete stops all); one wall rule on hull extent; film units only where they drive, STUCK flagged"
    },
    {
-    "sha": "4ccf4199",
-    "date": "2026-11-28",
-    "subject": "checks: the instanced picture on every row; the buggy check names what it flattened"
+    "sha": "27a2e5cb",
+    "date": "2026-12-03",
+    "subject": "solid_lab: each solid-machines fix filmed before and after, side by side"
    },
    {
-    "sha": "5c4e230a",
-    "date": "2026-11-28",
-    "subject": "round 7: a lifting part rests at clock 0 (parked machines stand at rest); witness rows"
+    "sha": "dda38f16",
+    "date": "2026-12-03",
+    "subject": "Solid machines, second pass: wall face in the outline (hills free), away/along a face, spawn clear of buildings, artillery obeys orders, TEST RANGE list scrolls"
    },
    {
-    "sha": "1e4ca25c",
-    "date": "2026-11-28",
-    "subject": "content: the dams' banks detailed on every face; the seventh round's check and witnesses"
+    "sha": "ca5af2b5",
+    "date": "2026-12-03",
+    "subject": "Solid machines: no part of a hull in a building, turrets forward, artillery through the drive, no thrown walkers; motion_probe"
    },
    {
-    "sha": "7595c1f0",
-    "date": "2026-11-28",
-    "subject": "vehicles round 7: working machines -- models_civ7, wired, checks extended, TEST RANGE row"
+    "sha": "3806a986",
+    "date": "2026-12-02",
+    "subject": "log: long_v14, an entirely new film; the vanish detector, witnessed; the MCP snapshot gap"
    },
    {
-    "sha": "44d34a46",
-    "date": "2026-11-28",
-    "subject": "content: eight new building kinds in four versions (launch pads to ski jumps), moving parts drawn live"
+    "sha": "542f37b0",
+    "date": "2026-12-02",
+    "subject": "long_v14: an entirely new film -- 119 shots, all refilmed today; fallbacks (night DARK by design; longest clean >= 5 s; else drop), never old footage"
    },
    {
-    "sha": "a5869be6",
-    "date": "2026-11-28",
-    "subject": "docs: the final gate and witness runs"
+    "sha": "86a7997e",
+    "date": "2026-12-02",
+    "subject": "long_v14 takes the battles from new_bat2 (the draw-distance guard)"
    },
    {
-    "sha": "c142014b",
-    "date": "2026-11-28",
-    "subject": "witness: the rows' turns at the flat build"
+    "sha": "7128fa53",
+    "date": "2026-12-02",
+    "subject": "film_battle: the tidy-up never removes what the renderer could draw (guard = draw distance); the vanish detector reaches the draw distance"
    },
    {
-    "sha": "c51e36c5",
-    "date": "2026-11-28",
-    "subject": "docs: the instanced draw for the cars too -- log, lesson, playbook row, board row, try line"
+    "sha": "9697b5dc",
+    "date": "2026-12-02",
+    "subject": "film_cuts/long_v14: an entirely new film -- every shot from today's refilm, by the rule (VANISH excluded)"
    },
    {
-    "sha": "f481820e",
-    "date": "2026-11-28",
-    "subject": "drop the batch smoke harness (diag_vehicles.py vox_batch runs the same)"
+    "sha": "9f2f4929",
+    "date": "2026-12-02",
+    "subject": "film_battle: a vanish detector (a unit gone alive and on screen -> ev VANISH); film_review flags it"
    },
    {
-    "sha": "70b31ee3",
-    "date": "2026-11-28",
-    "subject": "perf: the batch's rows in one flat conversion, its table-served parts by identity; gpu_lab scene traffic6"
+    "sha": "023e347a",
+    "date": "2026-12-02",
+    "subject": "long_v13: sea battles refilmed with the film tool fixed; log"
    }
   ]
  }

@@ -8,7 +8,7 @@
   "replay_air": "clip_replay_air.mp4",
   "strike": "clip_strike.mp4"
  },
- "commit": "cecc40ae",
+ "commit": "ca14fb43",
  "facts": {
   "biomes": 14,
   "check_names": [
@@ -1104,68 +1104,13 @@
   "checks_pass": 1086,
   "checks_secs": 7241.236816883087,
   "enemies": 60,
-  "engine_loc": 188986,
-  "lessons": 1815,
-  "log_lines": 41914,
+  "engine_loc": 197904,
+  "lessons": 1866,
+  "log_lines": 42526,
   "mechs": 14,
   "missions": 26,
   "models": 982,
-  "modules": 110,
-  "perf": {
-   "billboard_draw": {
-    "billboards": 9000,
-    "blits": 1046,
-    "draw_ms": 5.049,
-    "prop_keys": 3,
-    "tree_keys": 3
-   },
-   "combat_draw": {
-    "enemies": 24,
-    "particles": 3062,
-    "projectiles": 0,
-    "render_ms": 3.71
-   },
-   "combat_update": {
-    "enemies": 24,
-    "particles": 2917,
-    "projectiles": 0,
-    "update_ms": 1.233
-   },
-   "entity_fan": {
-    "authored_voxels": 32004,
-    "draw_ms": 0.432,
-    "math_ms": 0.903,
-    "render_ms": 1.231
-   },
-   "particles_peak": {
-    "cap": 3500,
-    "particles": 1916,
-    "update_ms": 0.21
-   },
-   "stream_scroll": {
-    "buf": 2048,
-    "far_lod_ms": 1.126,
-    "gen_ms": 4.476,
-    "scroll_ms": 5.601,
-    "strip_cells": 16384
-   },
-   "sustained_fire": {
-    "sustained_mean_ms": 20.068,
-    "sustained_pair_tests": 2,
-    "sustained_rounds": 1542,
-    "sustained_scenery_calls": 62,
-    "sustained_worst_ms": 31.093
-   },
-   "terrain": {
-    "kernel_ms": 0.292,
-    "res": 230400
-   },
-   "warhead_spike": {
-    "carve_cells": 78961,
-    "particles": 3457,
-    "worst_update_ms": 208.797
-   }
-  },
+  "modules": 120,
   "presets": 26,
   "props": 230,
   "scenarios": 7,
@@ -2566,19 +2511,19 @@
    "game/biomes.py"
   ]
  },
- "source": "a7f87a07d30da167",
+ "source": "4eeb763a64788740",
  "sources": {
   "game/biomes.py": "cdb0db2759b63801",
   "game/content.py": "6a1c44de04177799",
-  "game/entities.py": "6b171960215241a6",
-  "game/limbs.py": "b4886863b1dc48fb",
-  "game/mapgen.py": "20536a38267bd4b1",
-  "game/models.py": "32e9dbaf2be010e7",
-  "game/props.py": "0c540e43ceea3220",
+  "game/entities.py": "1e8200d6f93d5012",
+  "game/limbs.py": "11172f2ccdd6f8a3",
+  "game/mapgen.py": "7668a62031edb12e",
+  "game/models.py": "4ab529884156e5c1",
+  "game/props.py": "b1e4afb68e304d6e",
   "inventory.py": "768903ee62e2ddeb",
   "sitegen.py": "cec482c8de76d436"
  },
- "stamp": "built 2026-11-28",
+ "stamp": "built 2026-12-03",
  "units": {
   "abrams": "abrams.gif",
   "ac130": "ac130.gif",
@@ -2723,74 +2668,74 @@
  },
  "work": [
   {
-   "date": "2026-11-28",
-   "sha": "bbb9ab05",
-   "subject": "docs: the seventh traffic round -- log, lessons, board row, try line, archive"
+   "date": "2026-12-03",
+   "sha": "ca14fb43",
+   "subject": "sitegen_fleet: rebuild stale site sections on the fleet, one section per box, only written files return"
   },
   {
-   "date": "2026-11-28",
-   "sha": "95849841",
-   "subject": "witness: round 7's unlisted-wreck row by its shell class"
+   "date": "2026-12-03",
+   "sha": "cee30d56",
+   "subject": "site: WHAT'S NEW -- the new 5-minute showcase (all-new takes, 12-03), 720p 24 MB, and its words"
   },
   {
-   "date": "2026-11-28",
-   "sha": "e735cc09",
-   "subject": "crush: a ram judges the vehicle's full strength, not what a first hit left of it"
+   "date": "2026-12-03",
+   "sha": "d3895107",
+   "subject": "showcase5: a new 5-minute showcase cut from all-new takes; flash_at (blast in-points); review of staged takes in windows"
   },
   {
-   "date": "2026-11-28",
-   "sha": "826bc0eb",
-   "subject": "docs: the seventh round of buildings -- log, lesson, counts"
+   "date": "2026-12-03",
+   "sha": "95ff6818",
+   "subject": "Placed buildings solid to enemy hulls, by mass (tanks fell sheds, crush cars; concrete stops all); one wall rule on hull extent; film units only where they drive, STUCK flagged"
   },
   {
-   "date": "2026-11-28",
-   "sha": "4ccf4199",
-   "subject": "checks: the instanced picture on every row; the buggy check names what it flattened"
+   "date": "2026-12-03",
+   "sha": "27a2e5cb",
+   "subject": "solid_lab: each solid-machines fix filmed before and after, side by side"
   },
   {
-   "date": "2026-11-28",
-   "sha": "5c4e230a",
-   "subject": "round 7: a lifting part rests at clock 0 (parked machines stand at rest); witness rows"
+   "date": "2026-12-03",
+   "sha": "dda38f16",
+   "subject": "Solid machines, second pass: wall face in the outline (hills free), away/along a face, spawn clear of buildings, artillery obeys orders, TEST RANGE list scrolls"
   },
   {
-   "date": "2026-11-28",
-   "sha": "1e4ca25c",
-   "subject": "content: the dams' banks detailed on every face; the seventh round's check and witnesses"
+   "date": "2026-12-03",
+   "sha": "ca5af2b5",
+   "subject": "Solid machines: no part of a hull in a building, turrets forward, artillery through the drive, no thrown walkers; motion_probe"
   },
   {
-   "date": "2026-11-28",
-   "sha": "7595c1f0",
-   "subject": "vehicles round 7: working machines -- models_civ7, wired, checks extended, TEST RANGE row"
+   "date": "2026-12-02",
+   "sha": "3806a986",
+   "subject": "log: long_v14, an entirely new film; the vanish detector, witnessed; the MCP snapshot gap"
   },
   {
-   "date": "2026-11-28",
-   "sha": "44d34a46",
-   "subject": "content: eight new building kinds in four versions (launch pads to ski jumps), moving parts drawn live"
+   "date": "2026-12-02",
+   "sha": "542f37b0",
+   "subject": "long_v14: an entirely new film -- 119 shots, all refilmed today; fallbacks (night DARK by design; longest clean >= 5 s; else drop), never old footage"
   },
   {
-   "date": "2026-11-28",
-   "sha": "a5869be6",
-   "subject": "docs: the final gate and witness runs"
+   "date": "2026-12-02",
+   "sha": "86a7997e",
+   "subject": "long_v14 takes the battles from new_bat2 (the draw-distance guard)"
   },
   {
-   "date": "2026-11-28",
-   "sha": "c142014b",
-   "subject": "witness: the rows' turns at the flat build"
+   "date": "2026-12-02",
+   "sha": "7128fa53",
+   "subject": "film_battle: the tidy-up never removes what the renderer could draw (guard = draw distance); the vanish detector reaches the draw distance"
   },
   {
-   "date": "2026-11-28",
-   "sha": "c51e36c5",
-   "subject": "docs: the instanced draw for the cars too -- log, lesson, playbook row, board row, try line"
+   "date": "2026-12-02",
+   "sha": "9697b5dc",
+   "subject": "film_cuts/long_v14: an entirely new film -- every shot from today's refilm, by the rule (VANISH excluded)"
   },
   {
-   "date": "2026-11-28",
-   "sha": "f481820e",
-   "subject": "drop the batch smoke harness (diag_vehicles.py vox_batch runs the same)"
+   "date": "2026-12-02",
+   "sha": "9f2f4929",
+   "subject": "film_battle: a vanish detector (a unit gone alive and on screen -> ev VANISH); film_review flags it"
   },
   {
-   "date": "2026-11-28",
-   "sha": "70b31ee3",
-   "subject": "perf: the batch's rows in one flat conversion, its table-served parts by identity; gpu_lab scene traffic6"
+   "date": "2026-12-02",
+   "sha": "023e347a",
+   "subject": "long_v13: sea battles refilmed with the film tool fixed; log"
   }
  ],
  "worlds": {

@@ -15,18 +15,18 @@ import {sections} from "./sections.js";
 import {renderTrailer} from "./trailer.js";
 import {initFilter} from "./filter.js";
 import {initLightbox} from "./lightbox.js";
-import {fmt} from "./ui.js";
+import {fmt, h} from "./ui.js";
 
 const load = (url) => fetch(url, {cache: "no-cache"}).then((r) => (r.ok ? r.json() : null)).catch(() => null);
 
 async function boot() {
-  const [site, data, trailer, showcase, draft, boom, kilo, blasts, ladder, delta, north] = await Promise.all([load("site.json"), load("data/game.json"),
+  const [site, data, trailer, showcase, draft, boom, kilo, blasts, ladder, delta, north, upclose] = await Promise.all([load("site.json"), load("data/game.json"),
                                                    load("data/trailer.json"), load("data/showcase.json"),
                                                    load("data/draft.json"), load("data/explosions.json"),
                                                    load("data/kilotons.json"),
                                                    load("data/blasts.json"),
                                                    load("data/ladder.json"), load("data/delta.json"),
-                                                   load("data/north.json")]);
+                                                   load("data/north.json"), load("data/upclose.json")]);
   const cfg = site || {};
   for (const id of cfg.hide_sections || []) {
     const s = document.getElementById(id);
@@ -54,6 +54,13 @@ async function boot() {
     const f = document.querySelector(`[data-render="blast-${c.key}"]`), l = document.querySelector(`[data-render="blast-${c.key}-links"]`);
     if (f && l) renderTrailer(f, l, {}, c, "VoxelStrike: " + c.title);
   }
+  const up = document.querySelector('[data-render="upclose"]');       // the filmed loops (film_cuts/upclose.py)
+  if (up && upclose) for (const c of upclose.loops) {
+    const v = h("video", {src: c.video, poster: c.poster, autoplay: true, muted: true, loop: true, playsinline: true,
+      preload: "metadata", "data-full": c.video, "aria-label": c.title});
+    v.muted = true;
+    up.append(h("figure", {class: "clip"}, v, h("figcaption", {class: "cap"}, h("b", {}, c.title), h("span", {}, c.line))));
+  } else if (up) up.closest("section").hidden = true;
   if (document.body.dataset.page === "explosions") return;   // explosions.html: the films only, no lists
   if (!data) {
     document.body.insertAdjacentHTML("afterbegin",
@@ -68,15 +75,35 @@ async function boot() {
   for (const el of document.querySelectorAll("[data-render]")) {
     const name = el.dataset.render;
     if (name.startsWith("trailer")) continue;
+    if (el.closest("section[hidden]")) continue;              // (hide_sections: nothing in it is loaded)
     const fn = sections[name];
     if (!fn) { console.warn("no section renderer for", name); continue; }
     try { fn(el, data, {site: cfg, trailer}); }
     catch (e) { console.error("section", name, "failed:", e); }
   }
+  foldGrids();
   const q = document.getElementById("q");
   if (q) q.placeholder = `Filter ${fmt.int(data.counts.carded)} models: try topple, torpedo, arctic, mech`;
   initFilter(q, document.getElementById("qn"));
   initLightbox(document.getElementById("lb"));
+}
+
+// THE CATALOGUE FOLDS (12-04, the owner: "the videos are the main so maybe not as many game animations"): every card grid
+// shows its first row and a button for the rest; typing in the filter opens them all.
+function foldGrids() {
+  for (const g of document.querySelectorAll("section:not([hidden]) .grid, section:not([hidden]) .strips, section:not([hidden]) .worlds")) {
+    const n = g.children.length;
+    if (n <= 6) continue;
+    g.classList.add("folded");
+    const b = h("button", {class: "more", type: "button"}, `Show all ${n}`);
+    b.addEventListener("click", () => { g.classList.remove("folded"); b.remove(); });
+    g.after(b);
+  }
+  const q = document.getElementById("q");
+  if (q) q.addEventListener("input", () => {
+    for (const g of document.querySelectorAll(".folded")) g.classList.remove("folded");
+    for (const b of document.querySelectorAll("button.more")) b.remove();
+  }, {once: true});
 }
 
 boot();

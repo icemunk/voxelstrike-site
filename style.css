@@ -214,3 +214,11 @@ ol.log time{font-family:var(--mono);font-size:11px;color:var(--faint);min-width:
 .notes-link{margin:.9rem 0 0}
 .notes-link a{display:inline-block;padding:.45rem .8rem;border:1px solid var(--hot);color:var(--hot);border-radius:4px;font-weight:600}
 nav.sticky a.ext{color:var(--hot)}
+
+/* the catalogue folds to its first six cards (main.js foldGrids) */
+.folded > :nth-child(n+7){display:none}
+button.more{display:block;margin:14px auto 0;padding:9px 18px;background:var(--panel);color:inherit;border:1px solid var(--line);
+  border-radius:3px;font:500 13px/1 "IBM Plex Mono",monospace;letter-spacing:.04em;cursor:pointer}
+button.more:hover{border-color:currentColor}
+#upclose .wrap{max-width:1380px}
+#upclose .clips{grid-template-columns:repeat(auto-fit,minmax(400px,1fr))}

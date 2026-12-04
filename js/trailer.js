@@ -5,7 +5,7 @@
 import {h} from "./ui.js";
 
 export function renderTrailer(frame, links, site, trailer, label = "VoxelStrike trailer") {
-  if (!frame || !links) return;   // a page without this film (explosions.html has only the explosion films)
+  if (!frame || !links || frame.closest("section[hidden]")) return;   // (a hidden section loads no video)   // a page without this film (explosions.html has only the explosion films)
   const yt = site.trailer && site.trailer.youtube;
   if (!yt && !(trailer && trailer.video)) {
     frame.closest("section").hidden = true;

@@ -1,0 +1,54 @@
+{
+ "built": "2026-12-04",
+ "loops": [
+  {
+   "key": "walker_falls",
+   "title": "A walker goes down",
+   "line": "A heavy battlemech hit in the valley, and what is left of it.",
+   "video": "media/up_walker_falls.mp4",
+   "poster": "media/up_walker_falls.jpg"
+  },
+  {
+   "key": "walkers",
+   "title": "Walkers in the town",
+   "line": "An assault mech striding through the streets.",
+   "video": "media/up_walkers.mp4",
+   "poster": "media/up_walkers.jpg"
+  },
+  {
+   "key": "stride",
+   "title": "A walker's stride",
+   "line": "Seen from the side: the weight going from leg to leg.",
+   "video": "media/up_stride.mp4",
+   "poster": "media/up_stride.jpg"
+  },
+  {
+   "key": "bridge",
+   "title": "A bridge comes down",
+   "line": "A strike on a cable-stayed bridge, and the deck falling.",
+   "video": "media/up_bridge.mp4",
+   "poster": "media/up_bridge.jpg"
+  },
+  {
+   "key": "gunships",
+   "title": "Gunships",
+   "line": "Attack helicopters over a landing on a fjord shore.",
+   "video": "media/up_gunships.mp4",
+   "poster": "media/up_gunships.jpg"
+  },
+  {
+   "key": "destroyer",
+   "title": "A destroyer at dusk",
+   "line": "Hit, burning, still fighting.",
+   "video": "media/up_destroyer.mp4",
+   "poster": "media/up_destroyer.jpg"
+  },
+  {
+   "key": "jets",
+   "title": "Jets",
+   "line": "A pair of jets through a canyon, seen from the side.",
+   "video": "media/up_jets.mp4",
+   "poster": "media/up_jets.jpg"
+  }
+ ]
+}

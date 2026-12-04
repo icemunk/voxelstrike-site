@@ -2,25 +2,46 @@
  "built": "2026-12-04",
  "loops": [
   {
-   "key": "walker_falls",
-   "title": "A walker goes down",
-   "line": "A heavy battlemech hit in the valley, and what is left of it.",
-   "video": "media/up_walker_falls.mp4",
-   "poster": "media/up_walker_falls.jpg"
+   "key": "column",
+   "title": "Armour",
+   "line": "A tank column on the move, the lens low beside the lead tank.",
+   "video": "media/up_column.mp4",
+   "poster": "media/up_column.jpg"
   },
   {
-   "key": "walkers",
-   "title": "Walkers in the town",
-   "line": "An assault mech striding through the streets.",
-   "video": "media/up_walkers.mp4",
-   "poster": "media/up_walkers.jpg"
+   "key": "squad",
+   "title": "Infantry",
+   "line": "A squad advancing under fire.",
+   "video": "media/up_squad.mp4",
+   "poster": "media/up_squad.jpg"
   },
   {
-   "key": "stride",
-   "title": "A walker's stride",
-   "line": "Seen from the side: the weight going from leg to leg.",
-   "video": "media/up_stride.mp4",
-   "poster": "media/up_stride.jpg"
+   "key": "rockets",
+   "title": "Rocket artillery",
+   "line": "A launcher firing its salvo, and where it lands.",
+   "video": "media/up_rockets.mp4",
+   "poster": "media/up_rockets.jpg"
+  },
+  {
+   "key": "street",
+   "title": "A street is hit",
+   "line": "Two strikes on a city street; the blocks come down.",
+   "video": "media/up_street.mp4",
+   "poster": "media/up_street.jpg"
+  },
+  {
+   "key": "tower",
+   "title": "A tower falls",
+   "line": "A strike at the foot of a tower block, and the fall.",
+   "video": "media/up_tower.mp4",
+   "poster": "media/up_tower.jpg"
+  },
+  {
+   "key": "block",
+   "title": "An apartment block",
+   "line": "Hit twice, it sheds its walls and goes over.",
+   "video": "media/up_block.mp4",
+   "poster": "media/up_block.jpg"
   },
   {
    "key": "bridge",
@@ -30,18 +51,46 @@
    "poster": "media/up_bridge.jpg"
   },
   {
-   "key": "gunships",
-   "title": "Gunships",
-   "line": "Attack helicopters over a landing on a fjord shore.",
-   "video": "media/up_gunships.mp4",
-   "poster": "media/up_gunships.jpg"
+   "key": "transform",
+   "title": "A tank stands up",
+   "line": "It unfolds from a tank into a walking machine.",
+   "video": "media/up_transform.mp4",
+   "poster": "media/up_transform.jpg"
   },
   {
-   "key": "destroyer",
-   "title": "A destroyer at dusk",
-   "line": "Hit, burning, still fighting.",
-   "video": "media/up_destroyer.mp4",
-   "poster": "media/up_destroyer.jpg"
+   "key": "walk",
+   "title": "A walker advancing",
+   "line": "Low under an assault mech as it walks and fires.",
+   "video": "media/up_walk.mp4",
+   "poster": "media/up_walk.jpg"
+  },
+  {
+   "key": "knock",
+   "title": "Knocked down",
+   "line": "A heavy mech thrown off its feet, and getting up again.",
+   "video": "media/up_knock.mp4",
+   "poster": "media/up_knock.jpg"
+  },
+  {
+   "key": "dusk",
+   "title": "At dusk",
+   "line": "A heavy mech under fire in the last light.",
+   "video": "media/up_dusk.mp4",
+   "poster": "media/up_dusk.jpg"
+  },
+  {
+   "key": "walker_falls",
+   "title": "A walker goes down",
+   "line": "From NORTHLIGHT: a heavy battlemech hit in the valley.",
+   "video": "media/up_walker_falls.mp4",
+   "poster": "media/up_walker_falls.jpg"
+  },
+  {
+   "key": "gunship",
+   "title": "A gunship",
+   "line": "Close beside an attack helicopter as it goes in.",
+   "video": "media/up_gunship.mp4",
+   "poster": "media/up_gunship.jpg"
   },
   {
    "key": "jets",
@@ -49,6 +98,20 @@
    "line": "A pair of jets through a canyon, seen from the side.",
    "video": "media/up_jets.mp4",
    "poster": "media/up_jets.jpg"
+  },
+  {
+   "key": "destroyer",
+   "title": "A destroyer",
+   "line": "Under way, the lens low on the water.",
+   "video": "media/up_destroyer.mp4",
+   "poster": "media/up_destroyer.jpg"
+  },
+  {
+   "key": "sinks",
+   "title": "A ship goes down",
+   "line": "Hit, burning, and settling into the sea.",
+   "video": "media/up_sinks.mp4",
+   "poster": "media/up_sinks.jpg"
   }
  ]
 }

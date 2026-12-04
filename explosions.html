@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VoxelStrike: explosions and destruction</title>
+<meta name="description" content="A voxel combat sim: helicopters, jets, armour, warships and battlemechs over destructible terrain.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600&family=Inter:wght@400;500&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="js/main.js"></script>
+</head>
+<!--
+  THE PAGE SHELL. Hand-edited: headings, copy and layout live here.
+  Lists (cards, tables) are filled by js/sections.js from data/game.json -- a container says which list it
+  wants with data-render="<name>" (and data-cls / data-group for a sub-list). Numbers come in through
+  data-count="<name>" / data-fact="<name>". Settings (YouTube id, hidden sections) are in site.json.
+  Preview: python -m http.server --directory site   (modules do not load from file://)
+-->
+<body>
+
+<body data-page="explosions">
+
+<header class="top"><div class="wrap">
+  <p class="eyebrow"><a href="index.html">&larr; VoxelStrike</a></p>
+  <h1>Explosions and destruction</h1>
+  <p class="lede">Every blast here is worked out as it happens, in the game's own engine: the shockwave, the cloud, what
+    the sea and the ground do, and what falls down. From a fuel tanker to 500 megatons.</p>
+</div></header>
+
+<section class="trailer" id="ladder"><div class="wrap">
+  <div class="frame" data-render="trailer-ladder"></div>
+  <div class="meta"><b>From 200 tons to 500 megatons</b>
+    <span>A work in progress: one explosion after another, from small to large, in different places, each with its name on
+      it. The shockwave, the cloud, the sea and the ground are all worked out as it happens. Filmed in the game's own engine.</span>
+    <span data-render="trailer-ladder-links"></span>
+  </div>
+</div></section>
+
+<section class="trailer" id="blasts"><div class="wrap">
+  <div class="meta"><b>Five explosions, up close</b>
+    <span>The newest work in progress: each one in real time, on a different generated map, filmed in the game's own engine.</span>
+  </div>
+  <div class="frame" data-render="blast-sea"></div>
+  <div class="meta"><b>5 kilotons into the sea</b>
+    <span>Morning. The sea goes up in a white column and the waves run out from it.</span>
+    <span data-render="blast-sea-links"></span>
+  </div>
+  <div class="frame" data-render="blast-cliff"></div>
+  <div class="meta"><b>5 kilotons into a cliff</b>
+    <span>Morning. It bites a hole out of the rock face.</span>
+    <span data-render="blast-cliff-links"></span>
+  </div>
+  <div class="frame" data-render="blast-forest"></div>
+  <div class="meta"><b>200 kilotons over a forest</b>
+    <span>Dawn. The shockwave and the vapour dome, then the cloud.</span>
+    <span data-render="blast-forest-links"></span>
+  </div>
+  <div class="frame" data-render="blast-city"></div>
+  <div class="meta"><b>5 kilotons on a city</b>
+    <span>Day. The shockwave crosses the streets and the buildings fall away from it.</span>
+    <span data-render="blast-city-links"></span>
+  </div>
+  <div class="frame" data-render="blast-megaton"></div>
+  <div class="meta"><b>1 megaton</b>
+    <span>Day. The wave reaches a city, and the cloud climbs past ten kilometres.</span>
+    <span data-render="blast-megaton-links"></span>
+  </div>
+</div></section>
+
+<section class="trailer" id="kilotons"><div class="wrap">
+  <div class="frame" data-render="trailer-kt"></div>
+  <div class="meta"><b>From 1 kiloton to 1 megaton</b>
+    <span>A work in progress: five nuclear explosions, each bigger than the last, on one large generated map. Everything
+      plays in real time, with a clock and the height of the cloud on screen. Filmed in the game's own engine.</span>
+    <span data-render="trailer-kt-links"></span>
+  </div>
+</div></section>
+
+<section class="trailer" id="explosions"><div class="wrap">
+  <div class="frame" data-render="trailer-boom"></div>
+  <div class="meta"><b>Explosions</b>
+    <span>A work in progress: from a fuel tanker to a rocket on its launch pad, each blast billows or mushrooms by its size
+      and what is burning. Filmed in the game itself, with the game's own sound.</span>
+    <span data-render="trailer-boom-links"></span>
+  </div>
+</div></section>
+
+<footer class="foot"><div class="wrap"><a href="index.html">&larr; Back to VoxelStrike</a></div></footer>
+</body>
+</html>

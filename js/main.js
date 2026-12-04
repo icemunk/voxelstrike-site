@@ -8,6 +8,8 @@
 //   data/blasts.json  five clips of explosions (optional)
 //   data/ladder.json  the explosions from small to large (optional)
 //   data/draft.json    the newest draft of that film (optional)
+//   data/delta.json, data/north.json  the story films (optional)
+// explosions.html (body data-page="explosions") is the explosion films' own page: the same script, trailers only.
 
 import {sections} from "./sections.js";
 import {renderTrailer} from "./trailer.js";
@@ -18,12 +20,13 @@ import {fmt} from "./ui.js";
 const load = (url) => fetch(url, {cache: "no-cache"}).then((r) => (r.ok ? r.json() : null)).catch(() => null);
 
 async function boot() {
-  const [site, data, trailer, showcase, draft, boom, kilo, blasts, ladder] = await Promise.all([load("site.json"), load("data/game.json"),
+  const [site, data, trailer, showcase, draft, boom, kilo, blasts, ladder, delta, north] = await Promise.all([load("site.json"), load("data/game.json"),
                                                    load("data/trailer.json"), load("data/showcase.json"),
                                                    load("data/draft.json"), load("data/explosions.json"),
                                                    load("data/kilotons.json"),
                                                    load("data/blasts.json"),
-                                                   load("data/ladder.json")]);
+                                                   load("data/ladder.json"), load("data/delta.json"),
+                                                   load("data/north.json")]);
   const cfg = site || {};
   for (const id of cfg.hide_sections || []) {
     const s = document.getElementById(id);
@@ -35,6 +38,10 @@ async function boot() {
                 document.querySelector('[data-render="trailer-links"]'), cfg, trailer);
   renderTrailer(document.querySelector('[data-render="trailer-new"]'),
                 document.querySelector('[data-render="trailer-new-links"]'), {}, showcase, "VoxelStrike: what's new");
+  renderTrailer(document.querySelector('[data-render="trailer-north"]'),
+                document.querySelector('[data-render="trailer-north-links"]'), {}, north, "VoxelStrike: Northlight");
+  renderTrailer(document.querySelector('[data-render="trailer-delta"]'),
+                document.querySelector('[data-render="trailer-delta-links"]'), {}, delta, "VoxelStrike: The Delta");
   renderTrailer(document.querySelector('[data-render="trailer-draft"]'),
                 document.querySelector('[data-render="trailer-draft-links"]'), {}, draft, "VoxelStrike: the newest draft");
   renderTrailer(document.querySelector('[data-render="trailer-boom"]'),
@@ -47,6 +54,7 @@ async function boot() {
     const f = document.querySelector(`[data-render="blast-${c.key}"]`), l = document.querySelector(`[data-render="blast-${c.key}-links"]`);
     if (f && l) renderTrailer(f, l, {}, c, "VoxelStrike: " + c.title);
   }
+  if (document.body.dataset.page === "explosions") return;   // explosions.html: the films only, no lists
   if (!data) {
     document.body.insertAdjacentHTML("afterbegin",
       '<p class="note">data/game.json did not load -- run python sitegen.py --data</p>');

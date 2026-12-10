@@ -20,13 +20,14 @@ import {fmt, h} from "./ui.js";
 const load = (url) => fetch(url, {cache: "no-cache"}).then((r) => (r.ok ? r.json() : null)).catch(() => null);
 
 async function boot() {
-  const [site, data, trailer, showcase, draft, boom, kilo, blasts, ladder, delta, north, upclose] = await Promise.all([load("site.json"), load("data/game.json"),
+  const [site, data, trailer, showcase, draft, boom, kilo, blasts, ladder, delta, north, upclose, battles] = await Promise.all([load("site.json"), load("data/game.json"),
                                                    load("data/trailer.json"), load("data/showcase.json"),
                                                    load("data/draft.json"), load("data/explosions.json"),
                                                    load("data/kilotons.json"),
                                                    load("data/blasts.json"),
                                                    load("data/ladder.json"), load("data/delta.json"),
-                                                   load("data/north.json"), load("data/upclose.json")]);
+                                                   load("data/north.json"), load("data/upclose.json"),
+                                                   load("data/battles.json")]);
   const cfg = site || {};
   for (const id of cfg.hide_sections || []) {
     const s = document.getElementById(id);
@@ -52,6 +53,10 @@ async function boot() {
                 document.querySelector('[data-render="trailer-ladder-links"]'), {}, ladder, "VoxelStrike: from 200 tons to 500 megatons");
   for (const c of (blasts && blasts.clips) || []) {
     const f = document.querySelector(`[data-render="blast-${c.key}"]`), l = document.querySelector(`[data-render="blast-${c.key}-links"]`);
+    if (f && l) renderTrailer(f, l, {}, c, "VoxelStrike: " + c.title);
+  }
+  for (const c of (battles && battles.clips) || []) {                  // the filmed battles (film_battle.py)
+    const f = document.querySelector(`[data-render="battle-${c.key}"]`), l = document.querySelector(`[data-render="battle-${c.key}-links"]`);
     if (f && l) renderTrailer(f, l, {}, c, "VoxelStrike: " + c.title);
   }
   const up = document.querySelector('[data-render="upclose"]');       // the filmed loops (film_cuts/upclose.py)

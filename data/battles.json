@@ -1,0 +1,8 @@
+{
+ "built": "2026-12-09",
+ "clips": [
+  {"key": "town", "title": "The town", "video": "media/battle_town.mp4", "poster": "media/battle_town.jpg", "secs": 92.0, "size": "720p"},
+  {"key": "mechs", "title": "The giants at the falls", "video": "media/battle_mechs.mp4", "poster": "media/battle_mechs.jpg", "secs": 92.0, "size": "720p"},
+  {"key": "column", "title": "The column", "video": "media/battle_column.mp4", "poster": "media/battle_column.jpg", "secs": 92.0, "size": "720p"}
+ ]
+}

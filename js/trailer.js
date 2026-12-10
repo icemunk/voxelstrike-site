@@ -8,7 +8,12 @@ export function renderTrailer(frame, links, site, trailer, label = "VoxelStrike 
   if (!frame || !links || frame.closest("section[hidden]")) return;   // (a hidden section loads no video)   // a page without this film (explosions.html has only the explosion films)
   const yt = site.trailer && site.trailer.youtube;
   if (!yt && !(trailer && trailer.video)) {
-    frame.closest("section").hidden = true;
+    // (a section of several films loses only this one and its caption, 12-10; a section of one film goes)
+    const sec = frame.closest("section");
+    if (sec.querySelectorAll(".frame").length > 1) {
+      frame.hidden = true;
+      if (frame.nextElementSibling && frame.nextElementSibling.classList.contains("meta")) frame.nextElementSibling.hidden = true;
+    } else sec.hidden = true;
     return;
   }
   if (yt) {

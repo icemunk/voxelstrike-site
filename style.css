@@ -222,3 +222,16 @@ button.more{display:block;margin:14px auto 0;padding:9px 18px;background:var(--p
 button.more:hover{border-color:currentColor}
 #upclose .wrap{max-width:1380px}
 #upclose .clips{grid-template-columns:repeat(auto-fit,minmax(400px,1fr))}
+
+/* THE FILM PAGES (12-10, H-1101): the main page's picks, a row of sub-pages, and when each film was made */
+.trailer .frame + .meta{margin-bottom:30px}
+.trailer .meta .built{font-family:var(--mono);font-size:12px;color:var(--cool)}
+#upclose .built{font-family:var(--mono);font-size:12px;color:var(--cool);margin:-18px 0 18px}
+.pages{font-family:var(--mono);font-size:13px}
+.pages a{color:var(--hot)}
+.more-pages{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+.more-pages a{display:flex;flex-direction:column;gap:6px;padding:16px 18px;border:1px solid var(--line);border-radius:10px;
+  background:var(--panel);text-decoration:none;color:var(--text)}
+.more-pages a:hover,.more-pages a:focus-visible{border-color:var(--hot)}
+.more-pages b{font-family:var(--disp);font-weight:500;font-size:18px;color:var(--hot)}
+.more-pages span{color:var(--dim);font-size:14px}

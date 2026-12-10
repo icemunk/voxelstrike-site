@@ -1,13 +1,5 @@
 {
- "clips": {
-  "armour": "clip_armour.mp4",
-  "battle": "clip_battle.mp4",
-  "dogfight": "clip_dogfight.mp4",
-  "mech_fight": "clip_mech_fight.mp4",
-  "naval": "clip_naval.mp4",
-  "replay_air": "clip_replay_air.mp4",
-  "strike": "clip_strike.mp4"
- },
+ "clips": {},
  "commit": "ca14fb43",
  "facts": {
   "biomes": 14,
@@ -1201,15 +1193,7 @@
    "h": 1.8
   }
  },
- "posters": {
-  "armour": "clip_armour.jpg",
-  "battle": "clip_battle.jpg",
-  "dogfight": "clip_dogfight.jpg",
-  "mech_fight": "clip_mech_fight.jpg",
-  "naval": "clip_naval.jpg",
-  "replay_air": "clip_replay_air.jpg",
-  "strike": "clip_strike.jpg"
- },
+ "posters": {},
  "readme_counts": "  <sub><b>66</b> machines and <b>14</b> battlemechs &middot; <b>104</b> weapons &middot; <b>60</b> hostile types &middot; <b>26</b> missions &middot; <b>982</b> voxel models &middot; <b>230</b> destructible props &middot; <b>26</b> worlds &middot; <b>1088</b> automated checks</sub>",
  "scenery": {
   "enemy_soldier": "enemy_soldier.png",

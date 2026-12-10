@@ -1,7 +1,9 @@
 {
  "video": "media/ladder.mp4",
  "poster": "media/ladder.jpg",
- "secs": 181,
+ "secs": 244.0,
  "size": "720p",
- "built": "2026-12-01"
+ "built": "2026-12-10",
+ "commit": "3d4aae7e",
+ "title": "From 200 tons to 500 megatons"
 }

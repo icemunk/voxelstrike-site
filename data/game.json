@@ -18,64 +18,7 @@
   "scenery": 252,
   "carded": 415
  },
- "clips": [
-  {
-   "key": "battle",
-   "title": "A combined-arms fight, full size",
-   "note": "One machine, one pass, no cuts, and no camera written for this page. This is the game&rsquo;s own chase camera over the city it generated, with everything in the frame doing what it does: armour manoeuvring, air defence tracking, a hundred-tonne machine walking into the fight, and buildings coming down when something hits them.",
-   "hero": true,
-   "video": "media/clip_battle.mp4",
-   "poster": "media/clip_battle.jpg"
-  },
-  {
-   "key": "naval",
-   "title": "Guns and missiles at sea",
-   "note": "A displacement hull with a rudder that only bites while water is flowing past it, and a gun house that turns independently of the bow. The enemy line is doing the same thing back. The sea state, the wake and the shell splashes are drawn by the same renderer that draws the land.",
-   "hero": false,
-   "video": "media/clip_naval.mp4",
-   "poster": "media/clip_naval.jpg"
-  },
-  {
-   "key": "dogfight",
-   "title": "Fighters, and a wing that can stall",
-   "note": "Each wing is a 3-DOF point-mass model. Banking tilts the lift so you pull back to turn, and a V-n limit means a slow aeroplane cannot pull the g a fast one can. The missiles lose energy in a hard turn exactly as yours do. The hostiles hold a cruise altitude and climb only as fast as their airframe allows.",
-   "hero": false,
-   "video": "media/clip_dogfight.mp4",
-   "poster": "media/clip_dogfight.jpg"
-  },
-  {
-   "key": "strike",
-   "title": "A strike, and the hole it leaves",
-   "note": "Ordnance going into a defended position. Every detonation carves a real crater into the heightmap rather than painting a scorch mark on it. The rim slumps so a vehicle can still climb out, and whatever was standing over the hole comes down with it. The air defence shoots back the whole way in.",
-   "hero": false,
-   "video": "media/clip_strike.mp4",
-   "poster": "media/clip_strike.jpg"
-  },
-  {
-   "key": "replay_air",
-   "title": "The death replay, uncut",
-   "note": "This is not a camera script written for this page. It is the game&rsquo;s own director, filmed end to end at the speed you see it. Your machine comes apart on your own camera, and the replay holds on what killed you and says what it was and from how far. Then it winds the last five seconds back and plays them forward, standing off the line the round is travelling down, so that you and the thing that killed you are both in frame as it arrives. Finally it cuts between shots that each carry a move.",
-   "hero": false,
-   "video": "media/clip_replay_air.mp4",
-   "poster": "media/clip_replay_air.jpg"
-  },
-  {
-   "key": "mech_fight",
-   "title": "A hundred tonnes, walking",
-   "note": "Each leg has two segments and a real knee, and the length of the stride is what actually carries the machine forward. A waist lets the torso turn while the legs keep walking. It is a machine, not a tall tank: it wades rather than swims, it loses the limb you shot, and a heavy round staggers it.",
-   "hero": false,
-   "video": "media/clip_mech_fight.mp4",
-   "poster": "media/clip_mech_fight.jpg"
-  },
-  {
-   "key": "armour",
-   "title": "Armour on the deck",
-   "note": "A land vehicle rides on springs over four wheel stations, and its track bridges a hollow rather than dropping into it. The hull steers while the turret turns independently. Every round leaves along the boresight, the line the barrel is pointing down, so the crosshair can be trusted at any range without a lock.",
-   "hero": false,
-   "video": "media/clip_armour.mp4",
-   "poster": "media/clip_armour.jpg"
-  }
- ],
+ "clips": [],
  "fleet": [
   {
    "cls": "rotor",

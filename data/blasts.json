@@ -5,8 +5,10 @@
    "title": "5 kilotons into the sea",
    "video": "media/blast_sea.mp4",
    "poster": "media/blast_sea.jpg",
-   "secs": 29.9,
-   "size": "720p"
+   "secs": 30.0,
+   "size": "720p",
+   "built": "2026-12-10",
+   "commit": "3d4aae7e"
   },
   {
    "key": "cliff",
@@ -14,32 +16,41 @@
    "video": "media/blast_cliff.mp4",
    "poster": "media/blast_cliff.jpg",
    "secs": 33.9,
-   "size": "720p"
+   "size": "720p",
+   "built": "2026-12-10",
+   "commit": "3d4aae7e"
   },
   {
    "key": "forest",
    "title": "200 kilotons over a forest",
    "video": "media/blast_forest.mp4",
    "poster": "media/blast_forest.jpg",
-   "secs": 45.0,
-   "size": "720p"
+   "secs": 37.9,
+   "size": "720p",
+   "built": "2026-12-10",
+   "commit": "3d4aae7e"
   },
   {
    "key": "city",
-   "title": "5 kilotons on a city",
+   "title": "5 kilotons on a town",
    "video": "media/blast_city.mp4",
    "poster": "media/blast_city.jpg",
-   "secs": 51.6,
-   "size": "720p"
+   "secs": 33.9,
+   "size": "720p",
+   "built": "2026-12-10",
+   "commit": "3d4aae7e"
   },
   {
    "key": "megaton",
-   "title": "1 megaton",
+   "title": "1 megaton on a town",
    "video": "media/blast_megaton.mp4",
    "poster": "media/blast_megaton.jpg",
-   "secs": 70.5,
-   "size": "720p"
+   "secs": 40.9,
+   "size": "720p",
+   "built": "2026-12-10",
+   "commit": "3d4aae7e"
   }
  ],
- "built": "2026-12-01"
+ "built": "2026-12-10",
+ "commit": "3d4aae7e"
 }

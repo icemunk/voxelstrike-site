@@ -1,7 +1,10 @@
 {
+ "title": "The Delta",
  "video": "media/delta.mp4",
  "poster": "media/delta.jpg",
  "secs": 256.0,
- "built": "2026-12-03",
- "shots": "THE DELTA: one day of war on one new world (delta preset, seed 1203), narrated"
+ "size": "720p",
+ "built": "2026-12-10",
+ "commit": "3d4aae7e",
+ "cut": "delta_m1"
 }

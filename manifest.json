@@ -907,8 +907,6 @@
    "model:viper",
    "model:warthog",
    "more land assets",
-   "mp coordinator (join by code)",
-   "multiplayer netcode",
    "naval swell motion",
    "no audio synth during play",
    "no compiled kernel loads during play",

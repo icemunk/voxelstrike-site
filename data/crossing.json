@@ -1,0 +1,10 @@
+{
+ "title": "The Crossing",
+ "video": "media/crossing.mp4",
+ "poster": "media/crossing.jpg",
+ "secs": 297.6,
+ "size": "720p",
+ "built": "2026-12-16",
+ "commit": "64ef0749",
+ "cut": "crossing_v2n"
+}

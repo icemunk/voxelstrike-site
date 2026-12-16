@@ -1,0 +1,10 @@
+{
+ "title": "Scorched Earth",
+ "video": "media/scorched.mp4",
+ "poster": "media/scorched.jpg",
+ "secs": 307.1,
+ "size": "720p",
+ "built": "2026-12-16",
+ "commit": "21fe6bab",
+ "cut": "scorched_v2n"
+}

@@ -1,22 +1,22 @@
 {
  "build": {
-  "stamp": "built 2026-12-03",
-  "commit": "ca14fb43"
+  "stamp": "built 2026-12-24",
+  "commit": "b4152e0f"
  },
  "counts": {
   "vehicles": 66,
   "mechs": 14,
-  "weapons": 104,
+  "weapons": 108,
   "missions": 26,
-  "models": 982,
-  "props": 230,
+  "models": 1032,
+  "props": 238,
   "biomes": 14,
   "presets": 26,
   "enemies": 60,
   "ordnance": 12,
   "flora": 30,
-  "scenery": 252,
-  "carded": 415
+  "scenery": 278,
+  "carded": 441
  },
  "clips": [],
  "fleet": [
@@ -530,7 +530,8 @@
       "cruise",
       "jdam",
       "bomb",
-      "cluster"
+      "cluster",
+      "carpet"
      ]
     },
     {
@@ -865,7 +866,8 @@
       "jdam",
       "cluster",
       "bomb",
-      "harpoon"
+      "harpoon",
+      "carpet"
      ]
     },
     {
@@ -951,7 +953,8 @@
      "tags": [
       "rockets",
       "minigun",
-      "bomb"
+      "bomb",
+      "carpet"
      ]
     },
     {
@@ -1029,8 +1032,8 @@
      "bars": [
       [
        "Speed",
-       8,
-       41
+       6,
+       34
       ],
       [
        "Hull",
@@ -1060,8 +1063,8 @@
      "bars": [
       [
        "Speed",
-       9,
-       44
+       7,
+       39
       ],
       [
        "Hull",
@@ -1090,7 +1093,7 @@
       [
        "Speed",
        9,
-       46
+       44
       ],
       [
        "Hull",
@@ -1118,8 +1121,8 @@
      "bars": [
       [
        "Speed",
-       9,
-       47
+       7,
+       36
       ],
       [
        "Hull",
@@ -1149,8 +1152,8 @@
      "bars": [
       [
        "Speed",
-       7,
-       36
+       6,
+       32
       ],
       [
        "Hull",
@@ -1179,8 +1182,8 @@
      "bars": [
       [
        "Speed",
-       25,
-       105
+       18,
+       79
       ],
       [
        "Hull",
@@ -1207,8 +1210,8 @@
      "bars": [
       [
        "Speed",
-       20,
-       88
+       15,
+       67
       ],
       [
        "Hull",
@@ -1238,8 +1241,8 @@
      "bars": [
       [
        "Speed",
-       10,
-       50
+       7,
+       39
       ],
       [
        "Hull",
@@ -1267,8 +1270,8 @@
      "bars": [
       [
        "Speed",
-       12,
-       56
+       8,
+       41
       ],
       [
        "Hull",
@@ -1295,8 +1298,8 @@
      "bars": [
       [
        "Speed",
-       12,
-       58
+       9,
+       46
       ],
       [
        "Hull",
@@ -1325,8 +1328,8 @@
      "bars": [
       [
        "Speed",
-       20,
-       88
+       15,
+       67
       ],
       [
        "Hull",
@@ -1356,8 +1359,8 @@
      "bars": [
       [
        "Speed",
-       9,
-       44
+       7,
+       37
       ],
       [
        "Hull",
@@ -1418,8 +1421,8 @@
      "bars": [
       [
        "Speed",
-       7,
-       37
+       6,
+       34
       ],
       [
        "Hull",
@@ -1447,8 +1450,8 @@
      "bars": [
       [
        "Speed",
-       7,
-       38
+       6,
+       32
       ],
       [
        "Hull",
@@ -1476,8 +1479,8 @@
      "bars": [
       [
        "Speed",
-       8,
-       40
+       7,
+       37
       ],
       [
        "Hull",
@@ -1505,8 +1508,8 @@
      "bars": [
       [
        "Speed",
-       6,
-       35
+       4,
+       27
       ],
       [
        "Hull",
@@ -1533,8 +1536,8 @@
      "bars": [
       [
        "Speed",
-       7,
-       37
+       6,
+       32
       ],
       [
        "Hull",
@@ -1562,8 +1565,8 @@
      "bars": [
       [
        "Speed",
-       19,
-       82
+       14,
+       64
       ],
       [
        "Hull",
@@ -1593,8 +1596,8 @@
      "bars": [
       [
        "Speed",
-       11,
-       54
+       8,
+       42
       ],
       [
        "Hull",
@@ -2302,6 +2305,32 @@
    ]
   },
   {
+   "key": "b61",
+   "name": "B61 NUCLEAR BOMB",
+   "kind": "bomb",
+   "guidance": "unguided",
+   "dps": 80,
+   "reach": 3600,
+   "blast": 150,
+   "ammo": 2,
+   "engages": [
+    "any"
+   ]
+  },
+  {
+   "key": "b83",
+   "name": "B83 MEGATON BOMB",
+   "kind": "bomb",
+   "guidance": "unguided",
+   "dps": 80,
+   "reach": 3600,
+   "blast": 150,
+   "ammo": 2,
+   "engages": [
+    "any"
+   ]
+  },
+  {
    "key": "bomb",
    "name": "BOMB",
    "kind": "bomb",
@@ -2323,6 +2352,19 @@
    "reach": 1350,
    "blast": 70,
    "ammo": 10,
+   "engages": [
+    "any"
+   ]
+  },
+  {
+   "key": "carpet",
+   "name": "STICK BOMBS",
+   "kind": "bomb",
+   "guidance": "unguided",
+   "dps": 283,
+   "reach": 3600,
+   "blast": 110,
+   "ammo": 24,
    "engages": [
     "any"
    ]
@@ -2359,7 +2401,7 @@
    "kind": "bomb",
    "guidance": "cmd",
    "dps": 250,
-   "reach": 1870,
+   "reach": 4080,
    "blast": 130,
    "ammo": 14,
    "engages": [
@@ -2836,6 +2878,19 @@
    "reach": 7150,
    "blast": 56,
    "ammo": 40,
+   "engages": [
+    "any"
+   ]
+  },
+  {
+   "key": "nuke_cruise",
+   "name": "NUCLEAR CRUISE MISSILE",
+   "kind": "missile",
+   "guidance": "cmd",
+   "dps": 82,
+   "reach": 6480,
+   "blast": 150,
+   "ammo": 2,
    "engages": [
     "any"
    ]
@@ -3607,8 +3662,11 @@
     "name": "BOMB",
     "media": "media/round_bomb.gif",
     "flown_by": [
+     "b61",
+     "b83",
      "bomb",
      "bunker_buster",
+     "carpet",
      "cluster",
      "depth_charge",
      "jdam",
@@ -3617,13 +3675,13 @@
      "thermobaric"
     ],
     "tags": [
+     "b61",
+     "b83",
      "bomb",
      "bunker_buster",
+     "carpet",
      "cluster",
-     "depth_charge",
-     "jdam",
-     "napalm",
-     "rod"
+     "depth_charge"
     ]
    },
    {
@@ -3701,13 +3759,15 @@
      "arsenal_vls",
      "ballistic",
      "cruise",
-     "loiter"
+     "loiter",
+     "nuke_cruise"
     ],
     "tags": [
      "arsenal_vls",
      "ballistic",
      "cruise",
-     "loiter"
+     "loiter",
+     "nuke_cruise"
     ]
    },
    {
@@ -4858,7 +4918,7 @@
    {
     "key": "alien",
     "media": "media/world_alien.jpg",
-    "label": "ALIEN: TOXIC WORLD (4K)",
+    "label": "TOXIC WORLD",
     "facts": {
      "size": 4096,
      "relief": 870.0,
@@ -4869,7 +4929,7 @@
    {
     "key": "alps",
     "media": "media/world_alps.jpg",
-    "label": "FLIGHT SIM: ALPINE (4K)",
+    "label": "HIGH ALPS",
     "facts": {
      "size": 4096,
      "relief": 1647.2,
@@ -4883,7 +4943,7 @@
    {
     "key": "archipelago",
     "media": "media/world_archipelago.jpg",
-    "label": "PROC: ARCHIPELAGO (4K)",
+    "label": "ARCHIPELAGO",
     "facts": {
      "size": 4096,
      "relief": 371.8,
@@ -4895,7 +4955,7 @@
    {
     "key": "arctic",
     "media": "media/world_arctic.jpg",
-    "label": "PROC: ARCTIC ICE (4K)",
+    "label": "ARCTIC ICE",
     "facts": {
      "size": 4096,
      "relief": 672.6,
@@ -4909,7 +4969,7 @@
    {
     "key": "atoll",
     "media": "media/world_atoll.jpg",
-    "label": "PROC: TROPICAL ATOLLS (4K)",
+    "label": "TROPICAL ATOLLS",
     "facts": {
      "size": 4096,
      "relief": 182.8,
@@ -4921,7 +4981,7 @@
    {
     "key": "badlands",
     "media": "media/world_badlands.jpg",
-    "label": "PROC: BADLANDS MESA (4K)",
+    "label": "BADLANDS",
     "facts": {
      "size": 4096,
      "relief": 828.5,
@@ -4935,7 +4995,7 @@
    {
     "key": "canyons",
     "media": "media/world_canyons.jpg",
-    "label": "PROC: CANYONS (4K)",
+    "label": "CANYONS",
     "facts": {
      "size": 4096,
      "relief": 240.6,
@@ -4949,7 +5009,7 @@
    {
     "key": "delta",
     "media": "media/world_delta.jpg",
-    "label": "PROC: RIVER DELTA (4K)",
+    "label": "RIVER DELTA",
     "facts": {
      "size": 4096,
      "relief": 342.9,
@@ -4963,7 +5023,7 @@
    {
     "key": "dunes",
     "media": "media/world_dunes.jpg",
-    "label": "PROC: DESERT DUNES (4K)",
+    "label": "DESERT",
     "facts": {
      "size": 4096,
      "relief": 184.2,
@@ -4977,7 +5037,7 @@
    {
     "key": "highlands",
     "media": "media/world_highlands.jpg",
-    "label": "PROC: HIGHLAND VALLEYS (4K)",
+    "label": "HIGHLAND VALLEYS",
     "facts": {
      "size": 4096,
      "relief": 1164.0,
@@ -4991,7 +5051,7 @@
    {
     "key": "huge",
     "media": "media/world_huge.jpg",
-    "label": "FLIGHT SIM: HUGE CONTINENT (4K)",
+    "label": "MOUNTAIN CONTINENT",
     "facts": {
      "size": 4096,
      "relief": 1196.1,
@@ -5004,7 +5064,7 @@
    {
     "key": "islands",
     "media": "media/world_islands.jpg",
-    "label": "PROC: ISLANDS + CITY (4K)",
+    "label": "ISLANDS AND A CITY",
     "facts": {
      "size": 4096,
      "relief": 200.7,
@@ -5018,7 +5078,7 @@
    {
     "key": "jungle",
     "media": "media/world_jungle.jpg",
-    "label": "PROC: JUNGLE (4K)",
+    "label": "JUNGLE",
     "facts": {
      "size": 4096,
      "relief": 491.2,
@@ -5032,7 +5092,7 @@
    {
     "key": "lava",
     "media": "media/world_lava.jpg",
-    "label": "ALIEN: VOLCANIC HELL (4K)",
+    "label": "LAVA WORLD",
     "facts": {
      "size": 4096,
      "relief": 1299.0,
@@ -5043,7 +5103,7 @@
    {
     "key": "mars",
     "media": "media/world_mars.jpg",
-    "label": "ALIEN: MARS (4K)",
+    "label": "MARS",
     "facts": {
      "size": 4096,
      "relief": 1213.2,
@@ -5054,7 +5114,7 @@
    {
     "key": "megacity",
     "media": "media/world_megacity.jpg",
-    "label": "PROC: MEGACITY (4K)",
+    "label": "MEGACITY",
     "facts": {
      "size": 4096,
      "relief": 241.7,
@@ -5068,7 +5128,7 @@
    {
     "key": "moon",
     "media": "media/world_moon.jpg",
-    "label": "ALIEN: THE MOON (4K)",
+    "label": "THE MOON",
     "facts": {
      "size": 4096,
      "relief": 1013.0,
@@ -5079,7 +5139,7 @@
    {
     "key": "pacific",
     "media": "media/world_pacific.jpg",
-    "label": "FLIGHT SIM: PACIFIC ISLES (4K)",
+    "label": "PACIFIC ISLES",
     "facts": {
      "size": 4096,
      "relief": 938.3,
@@ -5091,7 +5151,7 @@
    {
     "key": "plains",
     "media": "media/world_plains.jpg",
-    "label": "PROC: GREAT PLAINS (4K)",
+    "label": "OPEN PLAINS",
     "facts": {
      "size": 4096,
      "relief": 329.2,
@@ -5105,7 +5165,7 @@
    {
     "key": "rivers",
     "media": "media/world_rivers.jpg",
-    "label": "PROC: INLAND RIVERS (no ocean) (4K)",
+    "label": "INLAND RIVERS (NO SEA)",
     "facts": {
      "size": 4096,
      "relief": 1055.3,
@@ -5119,7 +5179,7 @@
    {
     "key": "tundra",
     "media": "media/world_tundra.jpg",
-    "label": "PROC: ARCTIC TUNDRA (4K)",
+    "label": "TUNDRA",
     "facts": {
      "size": 4096,
      "relief": 852.8,
@@ -5133,7 +5193,7 @@
    {
     "key": "valley",
     "media": "media/world_valley.jpg",
-    "label": "PROC: RIVER VALLEY (4K)",
+    "label": "RIVER VALLEY",
     "facts": {
      "size": 4096,
      "relief": 211.8,
@@ -5147,7 +5207,7 @@
    {
     "key": "vast",
     "media": "media/world_vast.jpg",
-    "label": "PROC: VAST ISLANDS (4K)",
+    "label": "BIG ISLANDS",
     "facts": {
      "size": 4096,
      "relief": 789.8,
@@ -5161,7 +5221,7 @@
    {
     "key": "volcanic",
     "media": "media/world_volcanic.jpg",
-    "label": "PROC: VOLCANIC PEAKS (4K)",
+    "label": "VOLCANOES",
     "facts": {
      "size": 4096,
      "relief": 1010.1,
@@ -5952,6 +6012,20 @@
      ]
     },
     {
+     "key": "prop_brickworks",
+     "name": "BRICKWORKS",
+     "desc": "Brickworks, version 1: a Hoffmann kiln round its stack.",
+     "media": "media/prop_brickworks_sheet.png",
+     "tags": [
+      "200 hp",
+      "concrete",
+      "pancakes",
+      "22u hull",
+      "38u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
      "key": "prop_buddhist_temple",
      "name": "BUDDHIST TEMPLE",
      "desc": "Buddhist temple, version 1: a great white dagoba.",
@@ -6035,6 +6109,20 @@
      ]
     },
     {
+     "key": "prop_cement_works",
+     "name": "CEMENT WORKS",
+     "desc": "Cement works, version 1: a preheater tower and rotary kiln.",
+     "media": "media/prop_cement_works_sheet.png",
+     "tags": [
+      "280 hp",
+      "concrete",
+      "pancakes",
+      "26u hull",
+      "37u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
      "key": "prop_cemetery",
      "name": "CEMETERY",
      "desc": "Cemetery, version 1: a churchyard round its chapel.",
@@ -6084,7 +6172,7 @@
      "tags": [
       "130 hp",
       "concrete",
-      "topples",
+      "pancakes",
       "5u hull",
       "28u tall",
       "4 rolls shown"
@@ -6283,6 +6371,20 @@
      ]
     },
     {
+     "key": "prop_feedlot",
+     "name": "FEEDLOT",
+     "desc": "Cattle feedlot, version 1: pens round a feed mill.",
+     "media": "media/prop_feedlot_sheet.png",
+     "tags": [
+      "90 hp",
+      "wood",
+      "pancakes",
+      "25u hull",
+      "22u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
      "key": "prop_field_gate",
      "name": "FIELD GATE",
      "desc": "Five-bar field gate, set in a gap in a hedgerow run.",
@@ -6319,6 +6421,20 @@
       "pancakes",
       "4u hull",
       "24u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
+     "key": "prop_fish_harbour",
+     "name": "FISH HARBOUR",
+     "desc": "Fishing harbour, version 1: a quay, auction hall and ice house.",
+     "media": "media/prop_fish_harbour_sheet.png",
+     "tags": [
+      "150 hp",
+      "wood",
+      "pancakes",
+      "24u hull",
+      "11u tall",
       "4 rolls shown"
      ]
     },
@@ -6397,7 +6513,7 @@
      "tags": [
       "190 hp",
       "concrete",
-      "topples",
+      "pancakes",
       "16u hull",
       "44u tall",
       "4 rolls shown"
@@ -6548,7 +6664,7 @@
      "desc": "Missile silo, version 1: a closed silo under its sliding door.",
      "media": "media/prop_missile_silo_sheet.png",
      "tags": [
-      "640 hp",
+      "620 hp",
       "concrete",
       "pancakes",
       "23u hull",
@@ -6664,6 +6780,20 @@
       "organic",
       "shreds",
       "5u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
+     "key": "prop_paper_mill",
+     "name": "PAPER MILL",
+     "desc": "Paper mill, version 1: a machine hall and wood yard.",
+     "media": "media/prop_paper_mill_sheet.png",
+     "tags": [
+      "240 hp",
+      "metal",
+      "pancakes",
+      "27u hull",
+      "38u tall",
       "4 rolls shown"
      ]
     },
@@ -6962,7 +7092,7 @@
      "tags": [
       "80 hp",
       "concrete",
-      "topples",
+      "pancakes",
       "7u hull",
       "22u tall",
       "4 rolls shown"
@@ -7011,6 +7141,20 @@
      ]
     },
     {
+     "key": "prop_steelworks",
+     "name": "STEELWORKS",
+     "desc": "Steelworks, version 1: a blast furnace and its stoves.",
+     "media": "media/prop_steelworks_sheet.png",
+     "tags": [
+      "300 hp",
+      "metal",
+      "pancakes",
+      "27u hull",
+      "40u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
      "key": "prop_stilt_hut",
      "name": "STILT HUT",
      "desc": "Wetland stilt hut: a thatched box lifted clear of the water on posts, with a ladder. A regional dwelling for wetland, coast and tropical country.",
@@ -7049,6 +7193,20 @@
       "pancakes",
       "20u hull",
       "7u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
+     "key": "prop_terrace",
+     "name": "TERRACE",
+     "desc": "Terraced houses, version 1: brick workers' cottages.",
+     "media": "media/prop_terrace_sheet.png",
+     "tags": [
+      "160 hp",
+      "concrete",
+      "pancakes",
+      "20u hull",
+      "10u tall",
       "4 rolls shown"
      ]
     },
@@ -7119,6 +7277,20 @@
       "pancakes",
       "21u hull",
       "22u tall",
+      "4 rolls shown"
+     ]
+    },
+    {
+     "key": "prop_village_market",
+     "name": "VILLAGE MARKET",
+     "desc": "Market square, version 1: stalls round a market cross.",
+     "media": "media/prop_village_market_sheet.png",
+     "tags": [
+      "80 hp",
+      "wood",
+      "pancakes",
+      "19u hull",
+      "10u tall",
       "4 rolls shown"
      ]
     },
@@ -8577,7 +8749,7 @@
      "tags": [
       "420 hp",
       "concrete",
-      "topples",
+      "pancakes",
       "17u hull",
       "11u tall"
      ]
@@ -8896,10 +9068,100 @@
      ]
     },
     {
+     "key": "enemy_soldier_at_l1",
+     "name": "ENEMY SOLDIER AT L1",
+     "desc": "",
+     "media": "media/enemy_soldier_at_l1.png",
+     "tags": [
+      "scenery",
+      "2u tall"
+     ]
+    },
+    {
+     "key": "enemy_soldier_at_l2",
+     "name": "ENEMY SOLDIER AT L2",
+     "desc": "",
+     "media": "media/enemy_soldier_at_l2.png",
+     "tags": [
+      "scenery",
+      "2u tall"
+     ]
+    },
+    {
+     "key": "enemy_soldier_at_l3",
+     "name": "ENEMY SOLDIER AT L3",
+     "desc": "",
+     "media": "media/enemy_soldier_at_l3.png",
+     "tags": [
+      "scenery",
+      "2u tall"
+     ]
+    },
+    {
+     "key": "enemy_soldier_l1",
+     "name": "ENEMY SOLDIER L1",
+     "desc": "",
+     "media": "media/enemy_soldier_l1.png",
+     "tags": [
+      "scenery",
+      "2u tall"
+     ]
+    },
+    {
+     "key": "enemy_soldier_l2",
+     "name": "ENEMY SOLDIER L2",
+     "desc": "",
+     "media": "media/enemy_soldier_l2.png",
+     "tags": [
+      "scenery",
+      "2u tall"
+     ]
+    },
+    {
+     "key": "enemy_soldier_l3",
+     "name": "ENEMY SOLDIER L3",
+     "desc": "",
+     "media": "media/enemy_soldier_l3.png",
+     "tags": [
+      "scenery",
+      "2u tall"
+     ]
+    },
+    {
      "key": "enemy_soldier_mg",
      "name": "MACHINE GUNNER",
      "desc": "Enemy machine gunner: the rifleman's kit with a PKM-style gun (skeleton stock, long fluted barrel, carrying handle, the green ammunition box feeding a brass belt, folded bipod) and an ammunition pack.",
      "media": "media/enemy_soldier_mg.png",
+     "tags": [
+      "scenery",
+      "2u tall"
+     ]
+    },
+    {
+     "key": "enemy_soldier_mg_l1",
+     "name": "ENEMY SOLDIER MG L1",
+     "desc": "",
+     "media": "media/enemy_soldier_mg_l1.png",
+     "tags": [
+      "scenery",
+      "2u tall"
+     ]
+    },
+    {
+     "key": "enemy_soldier_mg_l2",
+     "name": "ENEMY SOLDIER MG L2",
+     "desc": "",
+     "media": "media/enemy_soldier_mg_l2.png",
+     "tags": [
+      "scenery",
+      "2u tall"
+     ]
+    },
+    {
+     "key": "enemy_soldier_mg_l3",
+     "name": "ENEMY SOLDIER MG L3",
+     "desc": "",
+     "media": "media/enemy_soldier_mg_l3.png",
      "tags": [
       "scenery",
       "2u tall"
@@ -8936,10 +9198,100 @@
      ]
     },
     {
+     "key": "soldier_at_l1",
+     "name": "SOLDIER AT L1",
+     "desc": "",
+     "media": "media/soldier_at_l1.png",
+     "tags": [
+      "scenery",
+      "2u tall"
+     ]
+    },
+    {
+     "key": "soldier_at_l2",
+     "name": "SOLDIER AT L2",
+     "desc": "",
+     "media": "media/soldier_at_l2.png",
+     "tags": [
+      "scenery",
+      "2u tall"
+     ]
+    },
+    {
+     "key": "soldier_at_l3",
+     "name": "SOLDIER AT L3",
+     "desc": "",
+     "media": "media/soldier_at_l3.png",
+     "tags": [
+      "scenery",
+      "2u tall"
+     ]
+    },
+    {
+     "key": "soldier_l1",
+     "name": "SOLDIER L1",
+     "desc": "",
+     "media": "media/soldier_l1.png",
+     "tags": [
+      "scenery",
+      "2u tall"
+     ]
+    },
+    {
+     "key": "soldier_l2",
+     "name": "SOLDIER L2",
+     "desc": "",
+     "media": "media/soldier_l2.png",
+     "tags": [
+      "scenery",
+      "2u tall"
+     ]
+    },
+    {
+     "key": "soldier_l3",
+     "name": "SOLDIER L3",
+     "desc": "",
+     "media": "media/soldier_l3.png",
+     "tags": [
+      "scenery",
+      "2u tall"
+     ]
+    },
+    {
      "key": "soldier_mg",
      "name": "MACHINE GUNNER",
      "desc": "Friendly machine gunner: the rifleman's kit with an M249-style belt-fed gun (heat shield, soft 200-round pouch, optic, folded bipod), an ammunition pack, and a spare-barrel bag on his back.",
      "media": "media/soldier_mg.png",
+     "tags": [
+      "scenery",
+      "2u tall"
+     ]
+    },
+    {
+     "key": "soldier_mg_l1",
+     "name": "SOLDIER MG L1",
+     "desc": "",
+     "media": "media/soldier_mg_l1.png",
+     "tags": [
+      "scenery",
+      "2u tall"
+     ]
+    },
+    {
+     "key": "soldier_mg_l2",
+     "name": "SOLDIER MG L2",
+     "desc": "",
+     "media": "media/soldier_mg_l2.png",
+     "tags": [
+      "scenery",
+      "2u tall"
+     ]
+    },
+    {
+     "key": "soldier_mg_l3",
+     "name": "SOLDIER MG L3",
+     "desc": "",
+     "media": "media/soldier_mg_l3.png",
      "tags": [
       "scenery",
       "2u tall"
@@ -9237,24 +9589,24 @@
  ],
  "numbers": {
   "facts": {
-   "models": 982,
-   "props": 230,
+   "models": 1032,
+   "props": 238,
    "vehicles": 66,
    "mechs": 14,
-   "weapons": 104,
+   "weapons": 108,
    "enemies": 60,
    "missions": 26,
    "scenarios": 7,
    "biomes": 14,
    "presets": 26,
-   "engine_loc": 197904,
-   "modules": 120,
-   "lessons": 1866,
-   "log_lines": 42526,
+   "engine_loc": 226070,
+   "modules": 147,
    "checks": 1088,
    "checks_pass": 1086,
    "checks_secs": 7241.236816883087,
-   "checks_partial": false
+   "checks_partial": false,
+   "lessons": 2399,
+   "log_lines": 46508
   },
   "sample_checks": [
    "RWR means something",
@@ -9268,78 +9620,78 @@
    "model:prop_hopper",
    "model:prop_tractor_v3",
    "model:viper",
-   "the minimap's range rings are one layer, under every blip"
+   "the mouse is a proportional stick, and each jet rolls its own way"
   ],
   "work": [
    {
-    "sha": "ca14fb43",
-    "date": "2026-12-03",
-    "subject": "sitegen_fleet: rebuild stale site sections on the fleet, one section per box, only written files return"
+    "sha": "b4152e0f",
+    "date": "2026-12-24",
+    "subject": "maps: every place lives by its land, one power station a district, eight new kinds of works"
    },
    {
-    "sha": "cee30d56",
-    "date": "2026-12-03",
-    "subject": "site: WHAT'S NEW -- the new 5-minute showcase (all-new takes, 12-03), 720p 24 MB, and its words"
+    "sha": "ffa5295b",
+    "date": "2026-12-24",
+    "subject": "twelve endless worlds, far land in its true colour, a map list in plain names"
    },
    {
-    "sha": "d3895107",
-    "date": "2026-12-03",
-    "subject": "showcase5: a new 5-minute showcase cut from all-new takes; flash_at (blast in-points); review of staged takes in windows"
+    "sha": "c994dd80",
+    "date": "2026-12-23",
+    "subject": "grass is blades, sand has stones, near clouds are soft, bare hills lose their camouflage blotches"
    },
    {
-    "sha": "95ff6818",
-    "date": "2026-12-03",
-    "subject": "Placed buildings solid to enemy hulls, by mass (tanks fell sheds, crush cars; concrete stops all); one wall rule on hull extent; film units only where they drive, STUCK flagged"
+    "sha": "dc47fe4c",
+    "date": "2026-12-23",
+    "subject": "a battle starts without a freeze: its installations, walls, roads and trains made behind the loading screen"
    },
    {
-    "sha": "27a2e5cb",
-    "date": "2026-12-03",
-    "subject": "solid_lab: each solid-machines fix filmed before and after, side by side"
+    "sha": "68a5304a",
+    "date": "2026-12-23",
+    "subject": "a fast jet does not freeze on its scenery: far chunks and their pictures wait for their process"
    },
    {
-    "sha": "dda38f16",
-    "date": "2026-12-03",
-    "subject": "Solid machines, second pass: wall face in the outline (hills free), away/along a face, spawn clear of buildings, artillery obeys orders, TEST RANGE list scrolls"
+    "sha": "2510ee0d",
+    "date": "2026-12-23",
+    "subject": "endless map: the death replay moves no ground; marks, strips and far scenery hold no frame"
    },
    {
-    "sha": "ca5af2b5",
-    "date": "2026-12-03",
-    "subject": "Solid machines: no part of a hull in a building, turrets forward, artillery through the drive, no thrown walkers; motion_probe"
+    "sha": "29417fc6",
+    "date": "2026-12-23",
+    "subject": "records: play sessions kept with their version, doc counts counted; a cabin builds from a held picture"
    },
    {
-    "sha": "3806a986",
-    "date": "2026-12-02",
-    "subject": "log: long_v14, an entirely new film; the vanish detector, witnessed; the MCP snapshot gap"
+    "sha": "52751779",
+    "date": "2026-12-23",
+    "subject": "collapse checks: the heap stays the same heap; the heap colour bars lie between the two measured"
    },
    {
-    "sha": "542f37b0",
-    "date": "2026-12-02",
-    "subject": "long_v14: an entirely new film -- 119 shots, all refilmed today; fallbacks (night DARK by design; longest clean >= 5 s; else drop), never old footage"
+    "sha": "d829eeb1",
+    "date": "2026-12-23",
+    "subject": "collapses: buildings fall like a weight, rubble rises under them; bombing runs send up only what changed"
    },
    {
-    "sha": "86a7997e",
-    "date": "2026-12-02",
-    "subject": "long_v14 takes the battles from new_bat2 (the draw-distance guard)"
+    "sha": "3d9359ee",
+    "date": "2026-12-23",
+    "subject": "auto graphics profile: tunes old settings, remembers what play settled on; slow CPU no longer blurs"
    },
    {
-    "sha": "7128fa53",
-    "date": "2026-12-02",
-    "subject": "film_battle: the tidy-up never removes what the renderer could draw (guard = draw distance); the vanish detector reaches the draw distance"
+    "sha": "deaa0ecb",
+    "date": "2026-12-23",
+    "subject": "a building at a negative place in the world falls: its heap's colour seed is never negative"
    },
    {
-    "sha": "9697b5dc",
-    "date": "2026-12-02",
-    "subject": "film_cuts/long_v14: an entirely new film -- every shot from today's refilm, by the rule (VANISH excluded)"
+    "sha": "8a5700d8",
+    "date": "2026-12-23",
+    "subject": "a salvo lands as a ripple: at most 6 landings a frame, a blast asks only the lines it reaches"
    },
    {
-    "sha": "9f2f4929",
-    "date": "2026-12-02",
-    "subject": "film_battle: a vanish detector (a unit gone alive and on screen -> ev VANISH); film_review flags it"
+    "sha": "6b4f34b4",
+    "date": "2026-12-23",
+    "subject": "performance pass: four hitches off the frame; M7's convoy road clear of houses, no cliff"
    },
    {
-    "sha": "023e347a",
-    "date": "2026-12-02",
-    "subject": "long_v13: sea battles refilmed with the film tool fixed; log"
+    "sha": "8c8601fc",
+    "date": "2026-12-22",
+    "subject": "one true scale: tanks, troops, traffic and roads on one ruler; soldiers each his own; clean roads"
    }
   ]
  }

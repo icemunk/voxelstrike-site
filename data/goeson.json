@@ -1,0 +1,10 @@
+{
+ "title": "The World Goes On",
+ "video": "media/goeson.mp4",
+ "poster": "media/goeson.jpg",
+ "secs": 234.2,
+ "size": "720p",
+ "built": "2026-12-26",
+ "commit": "a351e05a",
+ "cut": "goeson_v3"
+}

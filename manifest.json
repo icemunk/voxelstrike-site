@@ -1,6 +1,6 @@
 {
  "clips": {},
- "commit": "ca14fb43",
+ "commit": "b4152e0f",
  "facts": {
   "biomes": 14,
   "check_names": [
@@ -1094,18 +1094,18 @@
   "checks_pass": 1086,
   "checks_secs": 7241.236816883087,
   "enemies": 60,
-  "engine_loc": 197904,
-  "lessons": 1866,
-  "log_lines": 42526,
+  "engine_loc": 226070,
+  "lessons": 2399,
+  "log_lines": 46508,
   "mechs": 14,
   "missions": 26,
-  "models": 982,
-  "modules": 120,
+  "models": 1032,
+  "modules": 147,
   "presets": 26,
-  "props": 230,
+  "props": 238,
   "scenarios": 7,
   "vehicles": 66,
-  "weapons": 104
+  "weapons": 108
  },
  "flora": {
   "prop_agave": "prop_agave_strip.png",
@@ -1192,11 +1192,20 @@
   }
  },
  "posters": {},
- "readme_counts": "  <sub><b>66</b> machines and <b>14</b> battlemechs &middot; <b>104</b> weapons &middot; <b>60</b> hostile types &middot; <b>26</b> missions &middot; <b>982</b> voxel models &middot; <b>230</b> destructible props &middot; <b>26</b> worlds &middot; <b>1088</b> automated checks</sub>",
+ "readme_counts": "  <sub><b>66</b> machines and <b>14</b> battlemechs &middot; <b>108</b> weapons &middot; <b>60</b> hostile types &middot; <b>26</b> missions &middot; <b>1032</b> voxel models &middot; <b>238</b> destructible props &middot; <b>26</b> worlds &middot; <b>1088</b> automated checks</sub>",
  "scenery": {
   "enemy_soldier": "enemy_soldier.png",
   "enemy_soldier_at": "enemy_soldier_at.png",
+  "enemy_soldier_at_l1": "enemy_soldier_at_l1.png",
+  "enemy_soldier_at_l2": "enemy_soldier_at_l2.png",
+  "enemy_soldier_at_l3": "enemy_soldier_at_l3.png",
+  "enemy_soldier_l1": "enemy_soldier_l1.png",
+  "enemy_soldier_l2": "enemy_soldier_l2.png",
+  "enemy_soldier_l3": "enemy_soldier_l3.png",
   "enemy_soldier_mg": "enemy_soldier_mg.png",
+  "enemy_soldier_mg_l1": "enemy_soldier_mg_l1.png",
+  "enemy_soldier_mg_l2": "enemy_soldier_mg_l2.png",
+  "enemy_soldier_mg_l3": "enemy_soldier_mg_l3.png",
   "person": "person.png",
   "pickup_ammo": "pickup_ammo.png",
   "pickup_armour": "pickup_armour.png",
@@ -1240,6 +1249,7 @@
   "prop_boulder6": "prop_boulder6.png",
   "prop_boulder7": "prop_boulder7.png",
   "prop_box_truck": "prop_box_truck_sheet.png",
+  "prop_brickworks": "prop_brickworks_sheet.png",
   "prop_buddhist_temple": "prop_buddhist_temple_sheet.png",
   "prop_bulldozer": "prop_bulldozer_sheet.png",
   "prop_bus": "prop_bus_sheet.png",
@@ -1253,6 +1263,7 @@
   "prop_cathedral": "prop_cathedral_sheet.png",
   "prop_celltower": "prop_celltower.gif",
   "prop_cement_mixer": "prop_cement_mixer_sheet.png",
+  "prop_cement_works": "prop_cement_works_sheet.png",
   "prop_cemetery": "prop_cemetery_sheet.png",
   "prop_checkpoint": "prop_checkpoint_sheet.png",
   "prop_chimney": "prop_chimney_sheet.png",
@@ -1283,6 +1294,7 @@
   "prop_fairground": "prop_fairground_sheet.png",
   "prop_farm_rig": "prop_farm_rig_sheet.png",
   "prop_farmhouse": "prop_farmhouse_sheet.png",
+  "prop_feedlot": "prop_feedlot_sheet.png",
   "prop_fence_run": "prop_fence_run.png",
   "prop_field_gate": "prop_field_gate.gif",
   "prop_field_hospital": "prop_field_hospital_sheet.png",
@@ -1294,6 +1306,7 @@
   "prop_fire_hydrant": "prop_fire_hydrant.png",
   "prop_fire_lookout": "prop_fire_lookout_sheet.png",
   "prop_fire_station": "prop_fire_station_sheet.png",
+  "prop_fish_harbour": "prop_fish_harbour_sheet.png",
   "prop_flagpole": "prop_flagpole.png",
   "prop_food_van": "prop_food_van_sheet.png",
   "prop_forklift": "prop_forklift_sheet.png",
@@ -1348,6 +1361,7 @@
   "prop_oil_well": "prop_oil_well_sheet.png",
   "prop_orchard_tree": "prop_orchard_tree_sheet.png",
   "prop_pad_light": "prop_pad_light.png",
+  "prop_paper_mill": "prop_paper_mill_sheet.png",
   "prop_park_bench": "prop_park_bench.png",
   "prop_parking_garage": "prop_parking_garage_sheet.png",
   "prop_phone_booth": "prop_phone_booth.png",
@@ -1402,6 +1416,7 @@
   "prop_spool_rack": "prop_spool_rack.png",
   "prop_sports_car": "prop_sports_car_sheet.png",
   "prop_stadium": "prop_stadium_sheet.png",
+  "prop_steelworks": "prop_steelworks_sheet.png",
   "prop_stilt_hut": "prop_stilt_hut_sheet.png",
   "prop_stone_circle": "prop_stone_circle.png",
   "prop_street_planter": "prop_street_planter.png",
@@ -1415,6 +1430,7 @@
   "prop_taxi": "prop_taxi_sheet.png",
   "prop_technical": "prop_technical_sheet.png",
   "prop_tent": "prop_tent.png",
+  "prop_terrace": "prop_terrace_sheet.png",
   "prop_town_hall": "prop_town_hall_sheet.png",
   "prop_tractor": "prop_tractor_sheet.png",
   "prop_trafficlight": "prop_trafficlight.png",
@@ -1425,6 +1441,7 @@
   "prop_university": "prop_university_sheet.png",
   "prop_valve_cluster": "prop_valve_cluster.png",
   "prop_van": "prop_van_sheet.png",
+  "prop_village_market": "prop_village_market_sheet.png",
   "prop_vineyard": "prop_vineyard_sheet.png",
   "prop_warehouse": "prop_warehouse_sheet.png",
   "prop_water_trough": "prop_water_trough.png",
@@ -1445,7 +1462,16 @@
   "rail_tanker": "rail_tanker.png",
   "soldier": "soldier.png",
   "soldier_at": "soldier_at.png",
-  "soldier_mg": "soldier_mg.png"
+  "soldier_at_l1": "soldier_at_l1.png",
+  "soldier_at_l2": "soldier_at_l2.png",
+  "soldier_at_l3": "soldier_at_l3.png",
+  "soldier_l1": "soldier_l1.png",
+  "soldier_l2": "soldier_l2.png",
+  "soldier_l3": "soldier_l3.png",
+  "soldier_mg": "soldier_mg.png",
+  "soldier_mg_l1": "soldier_mg_l1.png",
+  "soldier_mg_l2": "soldier_mg_l2.png",
+  "soldier_mg_l3": "soldier_mg_l3.png"
  },
  "scenery_facts": {
   "enemy_soldier": {
@@ -1456,7 +1482,43 @@
    "h": 2.0,
    "rolls": 1
   },
+  "enemy_soldier_at_l1": {
+   "h": 2.0,
+   "rolls": 1
+  },
+  "enemy_soldier_at_l2": {
+   "h": 2.0,
+   "rolls": 1
+  },
+  "enemy_soldier_at_l3": {
+   "h": 2.0,
+   "rolls": 1
+  },
+  "enemy_soldier_l1": {
+   "h": 2.4,
+   "rolls": 1
+  },
+  "enemy_soldier_l2": {
+   "h": 2.0,
+   "rolls": 1
+  },
+  "enemy_soldier_l3": {
+   "h": 2.0,
+   "rolls": 1
+  },
   "enemy_soldier_mg": {
+   "h": 2.0,
+   "rolls": 1
+  },
+  "enemy_soldier_mg_l1": {
+   "h": 2.0,
+   "rolls": 1
+  },
+  "enemy_soldier_mg_l2": {
+   "h": 2.0,
+   "rolls": 1
+  },
+  "enemy_soldier_mg_l3": {
    "h": 2.0,
    "rolls": 1
   },
@@ -1632,6 +1694,10 @@
    "h": 4.0,
    "rolls": 4
   },
+  "prop_brickworks": {
+   "h": 38.5,
+   "rolls": 4
+  },
   "prop_buddhist_temple": {
    "h": 28.2,
    "rolls": 4
@@ -1682,6 +1748,10 @@
   },
   "prop_cement_mixer": {
    "h": 4.2,
+   "rolls": 4
+  },
+  "prop_cement_works": {
+   "h": 37.6,
    "rolls": 4
   },
   "prop_cemetery": {
@@ -1804,6 +1874,10 @@
    "h": 12.1,
    "rolls": 4
   },
+  "prop_feedlot": {
+   "h": 22.4,
+   "rolls": 4
+  },
   "prop_fence_run": {
    "h": 1.5,
    "rolls": 1
@@ -1846,6 +1920,10 @@
   },
   "prop_fire_station": {
    "h": 14.9,
+   "rolls": 4
+  },
+  "prop_fish_harbour": {
+   "h": 11.5,
    "rolls": 4
   },
   "prop_flagpole": {
@@ -2064,6 +2142,10 @@
    "h": 0.8,
    "rolls": 1
   },
+  "prop_paper_mill": {
+   "h": 38.5,
+   "rolls": 4
+  },
   "prop_park_bench": {
    "h": 1.1,
    "rolls": 1
@@ -2280,6 +2362,10 @@
    "h": 18.9,
    "rolls": 4
   },
+  "prop_steelworks": {
+   "h": 40.5,
+   "rolls": 4
+  },
   "prop_stilt_hut": {
    "h": 12.0,
    "rolls": 4
@@ -2332,6 +2418,10 @@
    "h": 3.5,
    "rolls": 1
   },
+  "prop_terrace": {
+   "h": 10.6,
+   "rolls": 4
+  },
   "prop_town_hall": {
    "h": 17.6,
    "rolls": 4
@@ -2370,6 +2460,10 @@
   },
   "prop_van": {
    "h": 3.1,
+   "rolls": 4
+  },
+  "prop_village_market": {
+   "h": 10.2,
    "rolls": 4
   },
   "prop_vineyard": {
@@ -2452,7 +2546,43 @@
    "h": 2.1,
    "rolls": 1
   },
+  "soldier_at_l1": {
+   "h": 2.1,
+   "rolls": 1
+  },
+  "soldier_at_l2": {
+   "h": 2.1,
+   "rolls": 1
+  },
+  "soldier_at_l3": {
+   "h": 2.1,
+   "rolls": 1
+  },
+  "soldier_l1": {
+   "h": 2.4,
+   "rolls": 1
+  },
+  "soldier_l2": {
+   "h": 2.1,
+   "rolls": 1
+  },
+  "soldier_l3": {
+   "h": 2.1,
+   "rolls": 1
+  },
   "soldier_mg": {
+   "h": 2.1,
+   "rolls": 1
+  },
+  "soldier_mg_l1": {
+   "h": 2.1,
+   "rolls": 1
+  },
+  "soldier_mg_l2": {
+   "h": 2.1,
+   "rolls": 1
+  },
+  "soldier_mg_l3": {
    "h": 2.1,
    "rolls": 1
   }
@@ -2493,19 +2623,19 @@
    "game/biomes.py"
   ]
  },
- "source": "4eeb763a64788740",
+ "source": "a4611736b5cbb464",
  "sources": {
   "game/biomes.py": "cdb0db2759b63801",
-  "game/content.py": "6a1c44de04177799",
-  "game/entities.py": "1e8200d6f93d5012",
-  "game/limbs.py": "11172f2ccdd6f8a3",
-  "game/mapgen.py": "7668a62031edb12e",
-  "game/models.py": "4ab529884156e5c1",
-  "game/props.py": "b1e4afb68e304d6e",
-  "inventory.py": "768903ee62e2ddeb",
-  "sitegen.py": "cec482c8de76d436"
+  "game/content.py": "131e142082735764",
+  "game/entities.py": "74079f9049a87876",
+  "game/limbs.py": "dd1de41b5a73082a",
+  "game/mapgen.py": "88e8fbb7de335286",
+  "game/models.py": "0752cc0a6b5a2916",
+  "game/props.py": "20d04945d119d875",
+  "inventory.py": "83caaa5f16c0bdf0",
+  "sitegen.py": "076089814df41a65"
  },
- "stamp": "built 2026-12-03",
+ "stamp": "built 2026-12-24",
  "units": {
   "abrams": "abrams.gif",
   "ac130": "ac130.gif",
@@ -2650,74 +2780,74 @@
  },
  "work": [
   {
-   "date": "2026-12-03",
-   "sha": "ca14fb43",
-   "subject": "sitegen_fleet: rebuild stale site sections on the fleet, one section per box, only written files return"
+   "date": "2026-12-24",
+   "sha": "b4152e0f",
+   "subject": "maps: every place lives by its land, one power station a district, eight new kinds of works"
   },
   {
-   "date": "2026-12-03",
-   "sha": "cee30d56",
-   "subject": "site: WHAT'S NEW -- the new 5-minute showcase (all-new takes, 12-03), 720p 24 MB, and its words"
+   "date": "2026-12-24",
+   "sha": "ffa5295b",
+   "subject": "twelve endless worlds, far land in its true colour, a map list in plain names"
   },
   {
-   "date": "2026-12-03",
-   "sha": "d3895107",
-   "subject": "showcase5: a new 5-minute showcase cut from all-new takes; flash_at (blast in-points); review of staged takes in windows"
+   "date": "2026-12-23",
+   "sha": "c994dd80",
+   "subject": "grass is blades, sand has stones, near clouds are soft, bare hills lose their camouflage blotches"
   },
   {
-   "date": "2026-12-03",
-   "sha": "95ff6818",
-   "subject": "Placed buildings solid to enemy hulls, by mass (tanks fell sheds, crush cars; concrete stops all); one wall rule on hull extent; film units only where they drive, STUCK flagged"
+   "date": "2026-12-23",
+   "sha": "dc47fe4c",
+   "subject": "a battle starts without a freeze: its installations, walls, roads and trains made behind the loading screen"
   },
   {
-   "date": "2026-12-03",
-   "sha": "27a2e5cb",
-   "subject": "solid_lab: each solid-machines fix filmed before and after, side by side"
+   "date": "2026-12-23",
+   "sha": "68a5304a",
+   "subject": "a fast jet does not freeze on its scenery: far chunks and their pictures wait for their process"
   },
   {
-   "date": "2026-12-03",
-   "sha": "dda38f16",
-   "subject": "Solid machines, second pass: wall face in the outline (hills free), away/along a face, spawn clear of buildings, artillery obeys orders, TEST RANGE list scrolls"
+   "date": "2026-12-23",
+   "sha": "2510ee0d",
+   "subject": "endless map: the death replay moves no ground; marks, strips and far scenery hold no frame"
   },
   {
-   "date": "2026-12-03",
-   "sha": "ca5af2b5",
-   "subject": "Solid machines: no part of a hull in a building, turrets forward, artillery through the drive, no thrown walkers; motion_probe"
+   "date": "2026-12-23",
+   "sha": "29417fc6",
+   "subject": "records: play sessions kept with their version, doc counts counted; a cabin builds from a held picture"
   },
   {
-   "date": "2026-12-02",
-   "sha": "3806a986",
-   "subject": "log: long_v14, an entirely new film; the vanish detector, witnessed; the MCP snapshot gap"
+   "date": "2026-12-23",
+   "sha": "52751779",
+   "subject": "collapse checks: the heap stays the same heap; the heap colour bars lie between the two measured"
   },
   {
-   "date": "2026-12-02",
-   "sha": "542f37b0",
-   "subject": "long_v14: an entirely new film -- 119 shots, all refilmed today; fallbacks (night DARK by design; longest clean >= 5 s; else drop), never old footage"
+   "date": "2026-12-23",
+   "sha": "d829eeb1",
+   "subject": "collapses: buildings fall like a weight, rubble rises under them; bombing runs send up only what changed"
   },
   {
-   "date": "2026-12-02",
-   "sha": "86a7997e",
-   "subject": "long_v14 takes the battles from new_bat2 (the draw-distance guard)"
+   "date": "2026-12-23",
+   "sha": "3d9359ee",
+   "subject": "auto graphics profile: tunes old settings, remembers what play settled on; slow CPU no longer blurs"
   },
   {
-   "date": "2026-12-02",
-   "sha": "7128fa53",
-   "subject": "film_battle: the tidy-up never removes what the renderer could draw (guard = draw distance); the vanish detector reaches the draw distance"
+   "date": "2026-12-23",
+   "sha": "deaa0ecb",
+   "subject": "a building at a negative place in the world falls: its heap's colour seed is never negative"
   },
   {
-   "date": "2026-12-02",
-   "sha": "9697b5dc",
-   "subject": "film_cuts/long_v14: an entirely new film -- every shot from today's refilm, by the rule (VANISH excluded)"
+   "date": "2026-12-23",
+   "sha": "8a5700d8",
+   "subject": "a salvo lands as a ripple: at most 6 landings a frame, a blast asks only the lines it reaches"
   },
   {
-   "date": "2026-12-02",
-   "sha": "9f2f4929",
-   "subject": "film_battle: a vanish detector (a unit gone alive and on screen -> ev VANISH); film_review flags it"
+   "date": "2026-12-23",
+   "sha": "6b4f34b4",
+   "subject": "performance pass: four hitches off the frame; M7's convoy road clear of houses, no cliff"
   },
   {
-   "date": "2026-12-02",
-   "sha": "023e347a",
-   "subject": "long_v13: sea battles refilmed with the film tool fixed; log"
+   "date": "2026-12-22",
+   "sha": "8c8601fc",
+   "subject": "one true scale: tanks, troops, traffic and roads on one ruler; soldiers each his own; clean roads"
   }
  ],
  "worlds": {
